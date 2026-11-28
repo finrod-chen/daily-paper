@@ -1,0 +1,420 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T06:41:11.514+08:00",
+  "us_market_date": "2026-11-27",
+  "market_date": "2026-11-27",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 11/27 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 6,
+    "bear": 0,
+    "neutral": 6
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7297.49,
+      "change_pct": 1.597,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.39,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "One Day Left: The S&P 500 Needs a Huge Monday to Avoid Its Worst November Since 2008",
+          "url": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.98,
+          "side": "skip"
+        },
+        {
+          "title": "Does the S&P 500 Really Deserve Its December Reputation?",
+          "url": "https://www.fool.com/investing/2026/11/28/does-the-s-and-p-500-really-deserve-its-december-reputation/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.94,
+          "side": "skip"
+        },
+        {
+          "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
+          "url": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.57,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24129.5,
+      "change_pct": 2.3052,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.346,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "輝達股價面臨劇烈波動！黃仁勳將出席國會聽證、Dan Ives：全世界都在關注",
+          "url": "https://news.cnyes.com/news/id/6674395",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "skip"
+        },
+        {
+          "title": "OpenAI反訴蘋果指共同供應商受壓、未公開硬體資料遭取得",
+          "url": "https://news.cnyes.com/news/id/6674468",
+          "source": "鉅亨",
+          "score": 0.8,
+          "side": "skip"
+        },
+        {
+          "title": "Alibaba Soars 11% in a Week Even as the U.S. Blacklists Its Singapore Unit. Is the Bottom In?",
+          "url": "https://www.tikr.com/blog/alibaba-soars-11-in-a-week-even-as-the-u-s-blacklists-its-singapore-unit-is-the-bottom-in?ref=yahoofinance&tlnk=yf-261128-p8hcxg7q&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.35,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50774.94,
+      "change_pct": 1.1797,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.999,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "The Dow Jones Just Had Its Best Week Since October 2022",
+          "url": "https://247wallst.com/investing/2026/11/28/the-dow-jones-just-had-its-best-week-since-october-2022/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.99,
+          "side": "skip"
+        },
+        {
+          "title": "科技股回神結束震盪一週! 美股主指全漲道瓊漲591點、台積電ADR漲3.21%",
+          "url": "https://tw.news.yahoo.com/%E7%A7%91%E6%8A%80%E8%82%A1%E5%9B%9E%E7%A5%9E%E7%B5%90%E6%9D%9F%E9%9C%87%E7%9B%AA-%E9%80%B1-%E7%BE%8E%E8%82%A1%E4%B8%BB%E6%8C%87%E5%85%A8%E6%BC%B2%E9%81%93%E7%93%8A%E6%BC%B2591%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B23-21-230352280.html",
+          "source": "Yahoo奇摩",
+          "score": 0.96,
+          "side": "long"
+        },
+        {
+          "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
+          "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-what-to-do.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.65,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9186.706,
+      "change_pct": 4.6935,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.613,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Nvidia's $950 billion comeback hides a 2028 retirement test",
+          "url": "https://www.thestreet.com/investing/nvidias-950-billion-comeback-hides-a-2028-retirement-test?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵",
+          "url": "https://news.cnyes.com/news/id/6674393",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "川普力挺黃仁勳重掌輝達 盼同行台積電亞利桑那擴廠典禮",
+          "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%8A%9B%E6%8C%BA%E9%BB%83%E4%BB%81%E5%8B%B3%E9%87%8D%E6%8E%8C%E8%BC%9D%E9%81%94-%E7%9B%BC%E5%90%8C%E8%A1%8C%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BA%9E%E5%88%A9%E6%A1%91%E9%82%A3%E6%93%B4%E5%BB%A0%E5%85%B8%E7%A6%AE-034900155.html",
+          "source": "Yahoo奇摩",
+          "score": 0.93,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 39308.08,
+      "change_pct": 0.4,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.125,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "黃仁勳回鍋輝達CEO台股噴漲3310點創紀錄、富邦006208分割投票、融資維持率120%上路 本周大事回顧",
+          "url": "https://news.cnyes.com/news/id/6674177",
+          "source": "鉅亨",
+          "score": 0.96,
+          "side": "long"
+        },
+        {
+          "title": "晶圓代工都中刀！外資減碼「這2檔」8萬張 連殺台積電9週捲走7182億元",
+          "url": "https://tw.stock.yahoo.com/news/%E6%99%B6%E5%9C%93%E4%BB%A3%E5%B7%A5%E9%83%BD%E4%B8%AD%E5%88%80-%E5%A4%96%E8%B3%87%E6%B8%9B%E7%A2%BC-%E9%80%992%E6%AA%94-8%E8%90%AC%E5%BC%B5-%E9%80%A3%E6%AE%BA%E5%8F%B0%E7%A9%8D%E9%9B%BB9%E9%80%B1%E6%8D%B2%E8%B5%B07182%E5%84%84%E5%85%83-120000707.html",
+          "source": "Yahoo奇摩",
+          "score": 0.96,
+          "side": "skip"
+        },
+        {
+          "title": "2027年殖利率上看8.6%！外資撤2818億元血洗台股股災「卻118億掃這檔」 國泰金、中租-KY也上榜",
+          "url": "https://tw.stock.yahoo.com/news/2027%E5%B9%B4%E6%AE%96%E5%88%A9%E7%8E%87%E4%B8%8A%E7%9C%8B8-6-%E5%A4%96%E8%B3%87%E6%92%A42818%E5%84%84%E5%85%83%E8%A1%80%E6%B4%97%E5%8F%B0%E8%82%A1%E8%82%A1%E7%81%BD-%E5%8D%BB118%E5%84%84%E6%8E%83%E9%80%99%E6%AA%94-%E5%9C%8B%E6%B3%B0%E9%87%91-133000917.html",
+          "source": "Yahoo奇摩",
+          "score": 0.93,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1344.32,
+      "change_pct": 1.09,
+      "decimals": 2,
+      "call": "bull",
+      "net": 1.242,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台積電A14製程就緒！1.4奈米晶片設計啟動 2028下半年量產",
+          "url": "https://news.cnyes.com/news/id/6674317",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "現在只能買台積電？杜金龍低檔首選「它」：股性更活、空間更大！欣興、台達電暴跌腰斬，現在能撿嗎？",
+          "url": "https://news.cnyes.com/news/id/6674562",
+          "source": "鉅亨",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
+          "url": "https://news.cnyes.com/news/id/6674396",
+          "source": "鉅亨",
+          "score": 0.98,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:光電",
+      "kind": "sector",
+      "market": "TW",
+      "name": "光電",
+      "price": 54.47,
+      "change_pct": -2.17,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.304,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "友達ADR27日上漲0.16美元漲幅2.22%折台股24.27元",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%8B%E9%81%94adr27%E6%97%A5%E4%B8%8A%E6%BC%B20-16%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%852-22-%E6%8A%98%E5%8F%B0%E8%82%A124-27%E5%85%83-224616035.html",
+          "source": "Yahoo奇摩",
+          "score": 0.85,
+          "side": "skip"
+        },
+        {
+          "title": "蘋果投入矽光子研發 進補台股14檔",
+          "url": "https://tw.news.yahoo.com/%E8%98%8B%E6%9E%9C%E6%8A%95%E5%85%A5%E7%9F%BD%E5%85%89%E5%AD%90%E7%A0%94%E7%99%BC-%E9%80%B2%E8%A3%9C%E5%8F%B0%E8%82%A114%E6%AA%94-020500337.html",
+          "source": "Yahoo奇摩",
+          "score": 0.68,
+          "side": "long"
+        },
+        {
+          "title": "聯電新加坡矽光子擴產推進亞翔集團承接367.64億元廠務工程及設備",
+          "url": "https://news.cnyes.com/news/id/6674466",
+          "source": "鉅亨",
+          "score": 0.27,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:通信網路",
+      "kind": "sector",
+      "market": "TW",
+      "name": "通信網路",
+      "price": 221.33,
+      "change_pct": -1.39,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.26,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "中華電信ADR27日上漲0.27美元漲幅0.54%折台股165.63元",
+          "url": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1adr27%E6%97%A5%E4%B8%8A%E6%BC%B20-27%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-54-%E6%8A%98%E5%8F%B0%E8%82%A1165-63%E5%85%83-224612498.html",
+          "source": "Yahoo奇摩",
+          "score": 0.76,
+          "side": "skip"
+        },
+        {
+          "title": "台股缺「成交量」東風！下周外資回歸定生死 6檔低軌衛星股發動",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%BC%BA-%E6%88%90%E4%BA%A4%E9%87%8F-%E6%9D%B1%E9%A2%A8-%E4%B8%8B%E5%91%A8%E5%A4%96%E8%B3%87%E5%9B%9E%E6%AD%B8%E5%AE%9A%E7%94%9F%E6%AD%BB-6%E6%AA%94%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F%E8%82%A1%E7%99%BC%E5%8B%95-230530553.html",
+          "source": "Yahoo奇摩",
+          "score": 0.59,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.979,
+      "change_pct": -0.6327,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.145,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "前高盛策略師警告：風險資產將全面崩跌 逼得Fed 12月放棄升息",
+          "url": "https://news.cnyes.com/news/id/6673731",
+          "source": "鉅亨",
+          "score": 0.48,
+          "side": "long"
+        },
+        {
+          "title": "美股命運系於一人！輝達成「大到不能倒」企業、Fed政策成後市關鍵",
+          "url": "https://news.cnyes.com/news/id/6674393",
+          "source": "鉅亨",
+          "score": 0.47,
+          "side": "skip"
+        },
+        {
+          "title": "台積電除息倒數 聯準會12月9日決議升息",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%99%A4%E6%81%AF%E5%80%92%E6%95%B8-%E8%81%AF%E6%BA%96%E6%9C%8312%E6%9C%889%E6%97%A5%E6%B1%BA%E8%AD%B0%E5%8D%87%E6%81%AF-%E5%B8%82%E5%A0%B4%E6%8A%BC99%E6%A9%9F%E7%8E%87%E5%86%8D%E5%8D%87%E4%B8%80%E7%A2%BC-ai%E4%BE%9B%E6%87%89%E9%8F%88%E9%9B%99%E6%B3%95%E8%AA%AA%EF%BC%81%E5%8F%B0%E9%81%94%E9%9B%BB%E5%92%8C%E5%BB%A3%E9%81%9412%E6%9C%889%E6%97%A5%E5%90%8C%E6%97%A5%E5%87%BA%E6%8B%9B-%E4%B8%AD%E6%B2%B9%E6%B2%B9%E5%83%B9%E9%80%A311%E5%91%A8%E5%87%8D%E6%BC%B2%EF%BD%9C%E6%8A%95%E8%B3%87%E6%97%A9%E7%9F%A5%E9%81%93-115216227.html",
+          "source": "Yahoo奇摩",
+          "score": 0.41,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2045,
+      "change_pct": -1.9171,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9631,
+      "change_pct": 0.2667,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 36.106,
+      "change_pct": -0.8681,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 394,
+    "long": {
+      "n": 159,
+      "hit": 76,
+      "avg": -0.1162
+    },
+    "short": {
+      "n": 87,
+      "hit": 37,
+      "avg": -0.9435
+    },
+    "skip": {
+      "n": 148,
+      "hit": 11
+    },
+    "base": {
+      "n": 394,
+      "hit": 200,
+      "avg": 0.0751
+    },
+    "kinds": {
+      "us": {
+        "n": 144,
+        "hit": 43
+      },
+      "index": {
+        "n": 50,
+        "hit": 21
+      },
+      "sector": {
+        "n": 136,
+        "hit": 35
+      },
+      "fx": {
+        "n": 64,
+        "hit": 25
+      }
+    },
+    "tokens": 360869,
+    "usd": 0.0108
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
