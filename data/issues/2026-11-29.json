@@ -1,0 +1,535 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:01:00.747+08:00",
+  "edition": 20,
+  "headline": {
+    "title": "NVIDIA 傳暫停向東南亞四國出貨 AI 伺服器",
+    "summary": "傳 NVIDIA 暫停對馬來西亞、新加坡、泰國及印尼出貨 AI 伺服器，以配合美國擴展至遠端算力的出口管制。此舉旨在防堵中國透過東南亞規避晶片禁令，直接衝擊當地資料中心投資與營運計畫。",
+    "why": "全球 AI 算力佈局被迫重新調整，跨國資料中心建設與合規成本顯著上升，供應鏈穩定性面臨重大變數。",
+    "importance": 5,
+    "source_name": "INSIDE",
+    "source_url": "https://www.inside.com.tw/article/43032-nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+    "original_title": "NVIDIA 傳暫停向東南亞四國出貨 AI 伺服器，美國出口管制延伸至遠端算力",
+    "original_lang": "zh",
+    "published_at": "2026-11-28T04:29:00.000Z",
+    "tags": [
+      "AI 晶片",
+      "出口管制",
+      "半導體供應鏈"
+    ]
+  },
+  "brief": "NVIDIA 暫停向東南亞四國出貨 AI 伺服器以配合美國出口管制，同時標普將其列入負向觀察名單，引發市場對其信用評等與融資成本的擔憂。\n\n九合一大選結果出爐，民進黨收復五席縣市首長使藍綠席次呈現十一對十，其中蔣萬安成功連任台北市長。\n\nHugging Face 平台偵測到逾兩千四百名使用者因下載含惡意軟體的 GGUF 模型檔案而受感染，與此同時標普亦因公司治理疑慮將 NVIDIA 列入負向觀察名單。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "標普考量調降 NVIDIA 信用評等",
+          "summary": "標普將 NVIDIA 列入負向觀察名單，主要源於對其公司治理結構與「關鍵人物風險」的疑慮。機構認為若評等調降，將影響 NVIDIA 的融資成本，並可能波及該公司對 AI 基礎設施與生態系的財務支持計畫。",
+          "why": "AI 基礎設施融資成本上升，可能影響大型 AI 生態系統夥伴與下游硬體部署的財務可持續性。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43033-sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
+          "original_title": "標普考慮調降 NVIDIA 信用評等，公司治理疑慮恐波及 AI 基礎設施融資",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T04:41:00.000Z",
+          "tags": [
+            "企業治理",
+            "AI 基礎設施",
+            "資本市場"
+          ]
+        },
+        {
+          "title": "OpenAI 整合 Chat 與 Work 介面共用額度",
+          "summary": "OpenAI 宣布將合併 ChatGPT 與 Codex 的使用額度，並統一改為以 Token 計算。此調整伴隨介面整合，引發付費用戶擔憂在相同訂閱費用下，實際可用額度可能縮水，尤其是高頻率使用者。",
+          "why": "開發者與企業級用戶需重新評估 API 成本效益，額度計算方式的改變可能影響自動化工作流的部署規模。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43037-openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work",
+          "original_title": "OpenAI 整合 ChatGPT 的 Chat 與 Work，12 月起共用 Token 使用額度，重度用戶恐受影響",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T08:10:00.000Z",
+          "tags": [
+            "OpenAI",
+            "API 計費",
+            "生產力工具"
+          ]
+        },
+        {
+          "title": "FCC 有條件批准 SpaceX 軌道 AI 資料中心",
+          "summary": "FCC 有條件核准 SpaceX 部署軌道資料中心，授權上限達一百萬顆衛星。審批附带部署時程、頻率使用與衛星退役處置等嚴格要求，目前其技術穩定性與商業可行性仍待市場驗證。",
+          "why": "若技術驗證成功，將提供不受地面電力與土地限制的算力選項，但當前仍處於極早期且不確定的發展階段。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43036-fcc-approves-spacex-plan-to-put-ai-data-centers-in-space",
+          "original_title": "FCC 有條件批准 SpaceX 太空 AI 資料中心計畫，最多可部署 100 萬顆 Starmind 衛星",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T07:12:00.000Z",
+          "tags": [
+            "太空科技",
+            "AI 算力",
+            "衛星網絡"
+          ]
+        },
+        {
+          "title": "歐盟純電動車市占逼近三成",
+          "summary": "2026年10月歐盟純電動車掛牌數年增 61.4%，單月市占率達 29.8%，首次超越汽油與柴油車總和。德國與法國為主要成長動力，顯示區域市場在政策支持下的電動化轉型已進入規模化階段。",
+          "why": "歐洲汽車產業供應鏈加速向電動車傾斜，相關的硬體規格、軟體整合及測試標準正發生結構性變化。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43035-eu-ev-sales-october-jump",
+          "original_title": "歐盟純電動車掛牌數年增 61.4%，10 月超越汽油與柴油車總和、市占逼近三成",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T06:42:00.000Z",
+          "tags": [
+            "電動車市場",
+            "歐洲",
+            "產業趨勢"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Google DeepCrossAttention 架構提升 Transformer 速度 3 倍",
+          "summary": "Google 研究人員提出 DeepCrossAttention 架構，用於加速 Transformer 殘差連結。該方法在保持模型品質的同時，將推理速度提升至原本的三倍。",
+          "why": "對於需要部署大型語言模型的研究團隊，降低推理成本與延遲是關鍵的優化指標。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+          "original_title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+          "original_lang": "en",
+          "published_at": "2026-11-27T23:06:29.000Z",
+          "tags": [
+            "Transformer",
+            "推理加速",
+            "Deep Learning"
+          ]
+        },
+        {
+          "title": "Hugging Face 上 GGUF 模型檔案發現隱含惡意軟體",
+          "summary": "研究人員發現 Hugging Face 平台上有大量 GGUF 格式模型檔案隱藏惡意軟體。此事件已導致超過 2400 名使用者電腦受感染。",
+          "why": "在使用開源模型進行自動化部署前，必須建立嚴格的資安掃描機制以防範供應鏈風險。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "original_title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "original_lang": "en",
+          "published_at": "2026-11-28T11:57:04.000Z",
+          "tags": [
+            "資安",
+            "LLM",
+            "供應鏈攻擊"
+          ]
+        },
+        {
+          "title": "研究顯示任務框架會顯著影響 Claude Code 效能",
+          "summary": "一項初步研究探討任務框架如何影響 Claude Code 的運作效能。該研究分析了不同提示結構對 AI 編碼代理任務完成精度的影響。",
+          "why": "了解 AI 工具的敏感性因素有助於團隊優化內部工作流程中的提示設計策略。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "original_title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "original_lang": "en",
+          "published_at": "2026-11-28T10:37:40.000Z",
+          "tags": [
+            "Claude Code",
+            "提示工程",
+            "AI Agent"
+          ]
+        },
+        {
+          "title": "Unkernel 專案成功將 Linux 核心編譯至 WebAssembly",
+          "summary": "Unkernel 專案將真正的 Linux 核心編譯為 WebAssembly 格式。此技術允許直接在瀏覽器環境中執行完整的 Linux 作業系統核心。",
+          "why": "此技術開創了在瀏覽器中執行高安全性隔離環境的可能性，適用於雲端邊緣運算。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://unkernel.dev",
+          "original_title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+          "original_lang": "en",
+          "published_at": "2026-11-28T03:19:20.000Z",
+          "tags": [
+            "WebAssembly",
+            "Linux",
+            "瀏覽器運算"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "藥廠轉向預防試驗，阿茲海默症或可降級為慢性病",
+          "summary": "阿茲海默症的治療策略正從延緩已發病者的病程，轉向在記憶退化發生前進行預防性干預。各大藥廠正集中資源於此類預防性試驗，試圖改寫大腦退化疾病的命運。",
+          "why": "若預防策略成功，將大幅改變神經退行性疾病的臨床管理指南與長期醫療成本結構。",
+          "importance": 5,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/28/alzheimers-disease-prevention-treatment-glimmer-hope/",
+          "original_title": "阿茲海默症有望降級慢性病？各大藥廠押注預防性試驗，有望改寫大腦退化命運",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T03:30:54.000Z",
+          "tags": [
+            "阿茲海默症",
+            "預防醫學",
+            "藥物研發"
+          ]
+        },
+        {
+          "title": "穩定調節性 T 細胞，可逆轉免疫療法引發的發炎反應",
+          "summary": "美國匹茲堡大學團隊發現，透過穩定調節性 T 細胞，可逆轉癌症免疫療法引發的嚴重副作用。此機制有助於解釋免疫系統攻擊健康組織的機制，並為治療相關毒性提供新方向。",
+          "why": "提升免疫療法的治療窗口，讓更多患者能安全接受高風險的癌症治療。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/29/cancer-immunotherapy-has-a-dangerous-side-effect-scientists-may-have-found-a-way-to-stop-it/",
+          "original_title": "穩定調節性 T 細胞，可逆轉免疫療法引發的發炎反應",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T16:00:48.000Z",
+          "tags": [
+            "免疫療法",
+            "副作用管理",
+            "癌症研究"
+          ]
+        },
+        {
+          "title": "奈米塑膠累積腸道，研究指其破壞內壁並削弱免疫力",
+          "summary": "中國中南大學透過小鼠實驗發現，長期暴露於聚苯乙烯奈米塑膠會破壞腸道內壁結構。研究指出此類微塑膠累積會削弱局部免疫力，推斷其可能成為致癌的推手。",
+          "why": "釐清環境污染物與癌症之間的具體生物學機制，對公共衛生與材料安全標準制定具影響。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/28/association-between-microplastics-and-colorectal-cancer/",
+          "original_title": "奈米塑膠累積腸道成致癌推手，研究：破壞內壁結構並削弱局部免疫力",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T06:00:19.000Z",
+          "tags": [
+            "微塑膠",
+            "腸道健康",
+            "致癌風險"
+          ]
+        },
+        {
+          "title": "諾貝爾得主坂口志文開講，探討免疫學與 AI 結合",
+          "summary": "2025年諾貝爾生醫獎得主坂口志文來台演講，探討免疫學與 AI 的結合。他勉勵學者應透過時間累積探究科學本質，避免盲目追求熱門技術。",
+          "why": "頂尖免疫學家提供 AI 在生物醫學中應避免的應用盲點與研究視角。",
+          "importance": 3,
+          "source_name": "中央社 生活健康",
+          "source_url": "https://www.cna.com.tw/news/ahel/202611280067.aspx",
+          "original_title": "諾貝爾生醫獎得主台大開講 坂口志文說免疫也談AI",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T06:11:08.000Z",
+          "tags": [
+            "免疫學",
+            "AI 應用",
+            "學術演講"
+          ]
+        },
+        {
+          "title": "大黃蜂神經元少卻具學習力，揭開智慧演化新線索",
+          "summary": "《科學》期刊觀點文章指出，大黃蜂雖神經元數目不到百萬，卻具備觀察學習能力。這為理解複雜智慧如何在小型大腦中演化提供新線索。",
+          "why": "挑戰對智能演化傳統認知的邊界，有助於發展更輕量化的生物啟發式 AI 架構。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/28/bumblebees-may-hold-the-secret-to-how-intelligence-evolved/",
+          "original_title": "神經元不到百萬卻會觀察學習，大黃蜂驚人認知能力揭開智慧演化新線索",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T07:00:23.000Z",
+          "tags": [
+            "認知科學",
+            "演化生物學",
+            "昆蟲研究"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "廢除非核家園公投通過 同意票逾743萬",
+          "summary": "「廢除非核家園」公投開票結果顯示，同意票達743萬4677票，多於不同意票455萬7768票。該案同意票佔投票權人總數37.17%，超過法定門檻，公投案正式通過。",
+          "why": "公投通過將改變能源政策方向，影響後續核電廠延役決策與電力供應結構。",
+          "importance": 4,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202611290009.aspx",
+          "original_title": "廢除非核家園公投通過 同意票743萬4677票",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T16:30:06.000Z",
+          "tags": [
+            "能源政策",
+            "公投",
+            "核能"
+          ]
+        },
+        {
+          "title": "九合一大選：綠營收復5席 藍綠11對10",
+          "summary": "2026年九合一大選結果出爐，民進黨拿下10席縣市首長，收復台中市、新竹縣等5個選區。國民黨則保住台北市等11席首長，兩黨在六都中各佔三席。",
+          "why": "地方首長政黨輪替將影響各項基礎建設與產業發展政策的執行方向。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/837805",
+          "original_title": "九合一大選／民進黨奪10縣市收復台中 國民黨守台北等11席首長",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T20:00:31.000Z",
+          "tags": [
+            "選舉",
+            "政治",
+            "縣市"
+          ]
+        },
+        {
+          "title": "OpenAI反告蘋果 控竊商業機密",
+          "summary": "OpenAI正式控告蘋果公司竊取商業機密，指其勸阻硬體供應商參與OpenAI未來裝置開發。此前，蘋果曾反控OpenAI挖角員工以獲取其技術。",
+          "why": "兩大科技巨頭的法律攻防將影響AI硬體生態系的供應商合作模式與技術整合進度。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202611280014.aspx",
+          "original_title": "OpenAI反告蘋果 控竊商業機密",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T01:31:08.000Z",
+          "tags": [
+            "科技",
+            "AI",
+            "訴訟"
+          ]
+        },
+        {
+          "title": "萬家福網購系統遭攻擊 無金融資料外洩",
+          "summary": "量販超市萬家福證實網購系統遭攻擊，部分會員及訂單個人資料可能遭不當擷取。公司暫未發現信用卡或銀行帳戶等金融資料外洩，官網已暫停使用進行維護。",
+          "why": "大型零售商系統遭駭顯示供應鏈資安風險，相關個人數據處理合規性需持續監控。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/ahel/202611280009.aspx",
+          "original_title": "萬家福網購系統遭攻擊 未發現信用卡等金融資料外洩",
+          "original_lang": "zh",
+          "published_at": "2026-11-27T23:57:56.000Z",
+          "tags": [
+            "資安",
+            "零售",
+            "資安事件"
+          ]
+        },
+        {
+          "title": "經部：核電議題依三原則審慎推動",
+          "summary": "經濟部表示尊重公投結果，將持續推動二次能源轉型以確保供電穩定。核能發電議題將遵循核安無虞、核廢有解及社會共識三原則，依專業與科學審慎處理。",
+          "why": "官方明確能源政策處理原則，為後續核電廠安全評估與廢棄物處理提供法規依歸。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202611280198.aspx",
+          "original_title": "廢除非核家園公投通過 經部：核電議題依3原則審慎推動",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T14:05:00.000Z",
+          "tags": [
+            "能源",
+            "政策",
+            "核廢料"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "蔣萬安連任台北市長 沈伯洋敗選",
+          "summary": "蔣萬安連任台北市長，沈伯洋承認敗選。全台約1.11萬名地方公職人員及能源政策公投結果出爐。",
+          "why": "地方政治版圖變化與能源政策走向，將影響後續產業發展與區域穩定性。",
+          "importance": 4,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/live/c60evlqlpx32t/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "台灣九合一選舉：沈伯洋承認敗選 蔣萬安連任台北市長",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T00:00:00.000Z",
+          "tags": [
+            "台灣選舉",
+            "地方政治",
+            "公投"
+          ]
+        },
+        {
+          "title": "OpenAI反訴Apple竊取商業機密",
+          "summary": "OpenAI指控Apple透過前員工竊取商業機密。OpenAI已對Apple提出反訴。",
+          "why": "此訴訟涉及AI核心技術與商業機密保護，將對產業知識產權規範產生影響。",
+          "importance": 4,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+          "original_title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "original_lang": "en",
+          "published_at": "2026-11-28T11:35:34.000Z",
+          "tags": [
+            "AI",
+            "法律訴訟",
+            "科技業界"
+          ]
+        },
+        {
+          "title": "英國福利服務遭網攻暫停線上功能",
+          "summary": "英國政府就業暨養老金事務部遭網路攻擊，暫停部分線上服務。該部門管理3300億英鎊社會福利體系。",
+          "why": "關鍵政府基礎設施資安漏洞事件，突顯雲端服務依賴的風險與韌性需求。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202611290017.aspx",
+          "original_title": "英國福利服務遭網攻 歐美資安事件接連傳出",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T21:31:28.000Z",
+          "tags": [
+            "資安",
+            "政府系統",
+            "英國"
+          ]
+        },
+        {
+          "title": "俄烏持續攻擊能源基礎設施",
+          "summary": "俄烏雙方持續攻擊能源基礎設施，造成人員傷亡。隨著入侵週年紀念日臨近，攻擊模式轉為常態化與混合式。",
+          "why": "能源基礎設施受損加劇區域不穩定，可能影響全球能源供應鏈與價格波動。",
+          "importance": 3,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+          "original_title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+          "original_lang": "en",
+          "published_at": "2026-11-28T18:06:10.000Z",
+          "tags": [
+            "戰爭",
+            "能源",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "「中間走廊」發展面臨成本與風險挑戰",
+          "summary": "「中間走廊」旨在連接歐亞，減少對俄羅斯依賴。面臨成本高昂、物流挑戰及安全風險等現實考驗。",
+          "why": "新貿易通道的可行性影響區域供應鏈多元化佈局，關註基礎建設投資回報與風險。",
+          "importance": 2,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/绕开俄罗斯？-中间走廊-既是新通道-也带来新依赖/a-80084265?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "绕开俄罗斯？“中间走廊”既是新通道 也带来新依赖",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T11:41:00.000Z",
+          "tags": [
+            "貿易",
+            "基礎建設",
+            "地緣經濟"
+          ]
+        },
+        {
+          "title": "越南大幅削減死刑適用罪名",
+          "summary": "越南國會通過刑法修正案，廢除六項罪名的死刑，僅保留叛國、謀殺、恐怖主義及非法制毒。專家認為這是改革而非完全廢除。",
+          "why": "反映區域刑事司法政策調整，影響當地企業合規環境與社會治理形象。",
+          "importance": 2,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/越南大幅削减死刑罪名-距离废死还有多远？/a-80084964?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "越南大幅削减死刑罪名 距离废死还有多远？",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T13:04:00.000Z",
+          "tags": [
+            "法律",
+            "越南",
+            "人權"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "藍鳥簽5年1.15億美元；伊藤大海加盟小熊",
+          "summary": "MLB藍鳥隊與投手摩雷森簽下5年1.15億美元合約。伊藤大海與芝加哥小熊達成加盟共識，將與佐藤輝明成為隊友。小熊隊近期一口氣網羅一打一投兩名日籍球星，強化陣容。",
+          "why": "影響球員市場薪資基準與球隊戰力結構，反映頂薪球員轉會趨勢。",
+          "importance": 4,
+          "source_name": "MLB.com",
+          "source_url": "https://www.mlb.com/news/adrian-morejon-blue-jays-contract",
+          "original_title": "Morejon agrees to 5-year, $115 million deal with Blue Jays (source)",
+          "original_lang": "en",
+          "published_at": "2026-11-28T21:58:52.000Z",
+          "tags": [
+            "MLB",
+            "球員合約"
+          ]
+        },
+        {
+          "title": "拉塞爾奪卡塔爾桿位，梅賽德斯包場前兩名",
+          "summary": "麥拉倫與梅賽德斯在卡塔爾大賽資格賽中佔據前兩名。喬治·拉塞爾擊敗衛冕車手韓·安東尼里取得桿位，梅賽德斯團隊展現優勢。",
+          "why": "顯示梅賽德斯引擎與底盤調校在該賽道具有顯著性能優勢。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Russell beats champion Antonelli to Qatar pole",
+          "original_lang": "en",
+          "published_at": "2026-11-28T19:17:57.000Z",
+          "tags": [
+            "F1",
+            "資卡塔爾大賽"
+          ]
+        },
+        {
+          "title": "曼聯三場失10球，波切蒂諾防線崩盤",
+          "summary": "曼聯主教練波切蒂諾上任前三場聯賽失10球，球隊連續兩場被對手以4分差擊敗。布蘭特福德在老特拉福德大勝曼聯，波切蒂諾面臨嚴峻的防線危機。",
+          "why": "反映教練更替後的戰術整合失敗與防務漏洞，影響聯賽積分戰。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+          "original_title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+          "original_lang": "en",
+          "published_at": "2026-11-28T19:36:59.000Z",
+          "tags": [
+            "英超",
+            "曼聯"
+          ]
+        },
+        {
+          "title": "詹姆斯率76人首闖NBA盃8強，尼克被淘汰",
+          "summary": "NBA盃賽中，費城76人由詹姆斯攻下21分，擊敗印第安納溜馬，隊史首度闖進8強。衛冕軍紐約尼克則在不敵邁阿密熱火後無緣晉級。",
+          "why": "打破76人歷史紀錄，同時顯示衛冕軍狀態下滑，影響季前賽排名。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202611280069.aspx",
+          "original_title": "詹姆斯率76人首闖NBA盃8強 衛冕軍尼克慘遭淘汰",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T06:24:12.000Z",
+          "tags": [
+            "NBA",
+            "NBA盃"
+          ]
+        },
+        {
+          "title": "鄭宗哲遭老虎隊DFA，與李灝宇同隊生變",
+          "summary": "底特律老虎隊為清出40人名單空間，將台灣球員鄭宗哲指定讓渡（DFA）。鄭宗哲未來動向未定，與同隊台灣球員李灝宇成為隊友的機會產生變數。",
+          "why": "影響台灣球員在美國職棒的發展路徑與球隊名單配置。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202611280041.aspx",
+          "original_title": "鄭宗哲遭美職老虎隊DFA 與李灝宇當隊友有變數",
+          "original_lang": "zh",
+          "published_at": "2026-11-28T02:57:07.000Z",
+          "tags": [
+            "MLB",
+            "台灣球員"
+          ]
+        },
+        {
+          "title": "英國隊進攻單調，全黑隊憑防守贏得勝利",
+          "summary": "英國隊在對戰全黑隊時表現單調，在惡劣天氣下無法調整攻擊軌跡，最終敗北。同時，MLB勇士隊與馬爾簽下2年4000萬美元合約。",
+          "why": "顯示頂級球隊在複雜環境下的戰術適應能力與防守效率。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss",
+          "original_title": "England's inability to switch attack tracks exposed by savvy All Blacks",
+          "original_lang": "en",
+          "published_at": "2026-11-28T21:27:40.000Z",
+          "tags": [
+            "橄欖球",
+            "全黑隊"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3079,
+    "kept": 31,
+    "jev_cost_usd": 0.003721,
+    "llm_cost_usd": 0.00116
+  }
+}
