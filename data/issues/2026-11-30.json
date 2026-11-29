@@ -1,0 +1,404 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:01:14.359+08:00",
+  "edition": 21,
+  "headline": {
+    "title": "SpaceX 出租算力收入超越自家 AI 產品",
+    "summary": "SpaceX 出租算力給 Anthropic 與 Google 的總收入已超過其自家 Grok AI 產品。報導指出，Anthropic 每月支付約 31 億美元，合約期限最長至 2029 年，雙方均保留 90 天提前終止合約的權利。",
+    "why": "揭示大型科技企業將算力基礎設施外部化的商業模式，顯示專業算力供給已形成獨立的規模經濟。",
+    "importance": 4,
+    "source_name": "INSIDE",
+    "source_url": "https://www.inside.com.tw/article/43031-spacex-compute-rental-revenue-tops-grok-anthropic-3-1-billion-monthly-google",
+    "original_title": "傳 SpaceX 出租算力賺得比自家 Grok 多，Anthropic 每月付約 31 億美元",
+    "original_lang": "zh",
+    "published_at": "2026-11-29T01:34:00.000Z",
+    "tags": [
+      "算力經濟",
+      "企業財務",
+      "AI 基礎設施"
+    ]
+  },
+  "brief": "太空時代的算力量產已超越自家 AI 產品，而德國行政機關則苦惱於 AI 撰寫的冗長陳情信。在醫療與健康領域，新式穿戴裝置能顯著縮短睡眠週期，且葛根萃取物被證實有助於減少暴飲。同時，德國身心障礙者的失業人數創下新高，突顯出科技轉型對弱勢群體就業平權的嚴峻挑戰。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "Nvidia CEO 本週赴美國國會證詞",
+          "summary": "Nvidia CEO Jensen Huang 本週將出席美國國會參眾兩院的聽證會。負責法律事務的高層 Tim Teter 也將參與週三 House 委員會的閉門會議，針對特定議題進行質詢。",
+          "why": "反映半導體產業面臨的政治審視與監管壓力，對供應鏈合規性具有重要影響。",
+          "importance": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "original_title": "Jensen Huang scheduled to testify before Congress this week",
+          "original_lang": "en",
+          "published_at": "2026-11-29T21:43:48.000Z",
+          "tags": [
+            "政策監管",
+            "半導體",
+            "立法動態"
+          ]
+        },
+        {
+          "title": "pnpm 修正封裝解析差異與權限問題",
+          "summary": "JavaScript 套件管理器 pnpm 發布 12.24 版本，統一與 npm 的封裝檔解析方式以防止安全漏洞，並修正權限過度授權問題。該版本新增稽核指令以檢查棄用或不相容套件，並支援透過全域安裝套件取得 AI 代理人技能。",
+          "why": "提升前端開發環境的安全性與穩定性，並強化 AI 開發工具鏈的整合能力。",
+          "importance": 2,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180861",
+          "original_title": "JavaScript套件管理器pnpm 12.24修正封裝檔解析與套件過度授權問題",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T05:11:48.000Z",
+          "tags": [
+            "開發工具",
+            "安全修補",
+            "AI 工具鏈"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "穿戴式超音波貼片實驗：提早 43 分鐘進入 REM",
+          "summary": "德州大學奧斯汀分校主導研發穿戴式超音波貼片。初步受試者數據顯示，使用該裝置可讓使用者提早 43 分鐘進入快速動眼期（REM）。",
+          "why": "提供非侵入式的物理手段改善睡眠品質，具備量化的生理指標變化。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/29/new-wearable-ultrasound-patch-boosts-rem-sleep-without-drugs-or-surgery/",
+          "original_title": "穿戴式超音波貼片能助眠？受試者提早 43 分鐘進入快速動眼期",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T03:30:22.000Z",
+          "tags": [
+            "醫療 device",
+            "睡眠醫學",
+            "穿戴式裝置"
+          ]
+        },
+        {
+          "title": "福寶科技發布消費型外骨骼機器人，搶攻長照市場",
+          "summary": "福寶科技發布台灣首款消費型外骨骼機器人，並獲得緯創投資。該產品旨在應用於長期照護 3.0 場景及全球市場，提供走路與爬樓梯的動力輔助。",
+          "why": "將醫療級輔助技術導入消費級產品，能實際解決高齡社會的行動力與照護人力缺口。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/29/gogo-tech-wistron-taiwaniacapital-exoskeleton-robots-long-term-care-3-0-global-markets/",
+          "original_title": "福寶科技獲緯創、台杉力挺，外骨骼機器人搶進長照 3.0 與全球市場",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T01:00:35.000Z",
+          "tags": [
+            "輔助科技",
+            "長期照護",
+            "機器人"
+          ]
+        },
+        {
+          "title": "研究：乳酸為受損心臟提供關鍵能量來源",
+          "summary": "猶他大學研究團隊指出，心臟受損時，代謝副產物乳酸可能轉化為關鍵的供能來源。此發現挑戰了傳統將乳酸僅視為廢物的觀點。",
+          "why": "揭示新的代謝途徑，對理解心臟病後的能量調節機制具潛在價值。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/29/lactic-acid-cardiometabolic-research/",
+          "original_title": "代謝副產物變救命能源，研究：乳酸成受損心臟關鍵供能來源",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T08:00:21.000Z",
+          "tags": [
+            "心血管",
+            "代謝生理",
+            "基礎研究"
+          ]
+        },
+        {
+          "title": "臨床試驗：葛根萃取物減少暴飲，停藥後仍見效",
+          "summary": "UCSF 臨床試驗顯示，飲酒前服用標準化葛根萃取物能減少暴飲。停藥三個月後，抑制效果在統計上仍具顯著性。",
+          "why": "提供基於東亞醫學的替代治療方案，且數據支持其長期持續效果。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/29/kudzu-extract-beneficial-alcohol-cessation/",
+          "original_title": "研究：飲酒前服用標準化「葛根萃取物」有助減少暴飲，停藥三個月仍見效",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T06:00:49.000Z",
+          "tags": [
+            "酒精依賴",
+            "臨床試驗",
+            "中醫"
+          ]
+        },
+        {
+          "title": "諾貝爾得主訪台，教部推動台日免疫學研究鏈結",
+          "summary": "2025 年諾貝爾生醫獎得主坂口志文來台交流。教育部計劃與日方建立制度化鏈結，重點在培育免疫學領域的年輕科研人才。",
+          "why": "強化合資方在免疫學前沿的科研合作，有助於提升本土學術研發能見度。",
+          "importance": 3,
+          "source_name": "中央社 生活健康",
+          "source_url": "https://www.cna.com.tw/news/ahel/202611290102.aspx",
+          "original_title": "諾貝爾生醫獎得主訪台 教部拚免疫學研究制度化鏈結",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T07:27:44.000Z",
+          "tags": [
+            "免疫學",
+            "政策",
+            "學術交流"
+          ]
+        },
+        {
+          "title": "電子梳技術促進小鼠毛髮再生，28 天達 100%",
+          "summary": "北京航空航天大學開發了利用「電子梳」原理促毛髮再生的裝置。在小鼠實驗中，28 天後毛髮再生率接近 100%。",
+          "why": "物理性干預顯示潛力，但尚需人體臨床數據驗證其在人類中的實際效果。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/29/detangle-electronic-hair-growth-comb/",
+          "original_title": "科學家打造禿頭救星「電子梳」，小鼠實驗 28 天毛髮再生率近 100%",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T05:30:47.000Z",
+          "tags": [
+            "皮膚醫學",
+            "再生醫學",
+            "動物實驗"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "雲林縣長選戰173票險勝 驗票程序啟動",
+          "summary": "雲林縣長選舉中，民進黨候選人劉建國以173票之微差勝出，對手國民黨候選人張嘉郡已正式聲請驗票。同時，斗六市長選舉結果也出現爭議，民進黨候選人尹令瑛以27票落敗並聲請驗票，地院已查封票匭，預計在法定20天內完成重新計票。",
+          "why": "選舉結果的極微小差距引發法律程序，可能影響地方行政資源分配與政策連續性。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/837835",
+          "original_title": "雲林法院查封選票 估20天內完成重新計票",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T06:05:14.000Z",
+          "tags": [
+            "政治",
+            "選舉"
+          ]
+        },
+        {
+          "title": "銀行搶進VASP市場 聚焦三大商機",
+          "summary": "金管會預告虛擬資產服務法相關子法，初期規劃僅開放銀行兼營交換商、移轉商、保管商及承銷商四類業務。銀行業者認為交換、移轉與保管業務商機較大，部分同業為爭取自然人市場，正考慮透過投資或併購虛擬資產服務商（VASP）來提升效益。",
+          "why": "監管框架明確化將加速資本市場整合，改變虛擬資產服務的商業模式與競爭格局。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202611290039.aspx",
+          "original_title": "銀行搶進VASP市場 看好保管、交換、移轉3大商機",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T02:06:22.000Z",
+          "tags": [
+            "金融科技",
+            "監管"
+          ]
+        },
+        {
+          "title": "技嘉澄清GB300流出中國 強調流程合規",
+          "summary": "彭博社報導指出輝達GB300人工智慧伺服器流入中國，並點名台灣伺服器大廠技嘉。技嘉澄清該序列號產品為2025年底出貨至馬來西亞客戶的樣本機器，強調相關流程完整且合法合規。",
+          "why": "高端AI硬體供應鏈的合規性審視加劇，可能影響相關廠商的國際供應鏈策略與審計標準。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202611290171.aspx",
+          "original_title": "彭博追查GB300流入中國 技嘉：流程合法合規",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T12:56:18.000Z",
+          "tags": [
+            "半導體",
+            "出口管制"
+          ]
+        },
+        {
+          "title": "三星展示人形機器人原型 擬CES發表",
+          "summary": "三星電子向董事會展示了1款人形機器人原型機，並計劃於明年1月對外發表。此舉顯示該公司正在記憶體晶片和智慧手機業務之外，尋求新的成長動力。",
+          "why": "大型半導體與電子企業進入人形機器人領域，可能推動該類型的量產技術標準與成本結構變化。",
+          "importance": 2,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202611290153.aspx",
+          "original_title": "路透：三星已向董事會展示人形機器人 擬1月CES發表",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T10:35:37.000Z",
+          "tags": [
+            "機器人",
+            "硬体"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "AI導致德國政府陳情信篇幅急增，官員憂行政超載",
+          "summary": "德國某邦公民申訴專員指出，該邦每5件陳情案中就有1件使用生成式AI撰寫，導致原本簡短的陳情信長度動輒數頁。官員擔憂此趨勢持續發展，將使公共行政機關面臨不堪負荷的工作量。",
+          "why": "展示生成式AI在降低用戶門檻的同時，對下游自動化處理與人工審查流程帶來具體的運維負載挑戰。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202611290176.aspx",
+          "original_title": "AI使陳情信愈寫愈長 德國官員憂行政機關超載",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T13:56:34.000Z",
+          "tags": [
+            "AI治理",
+            "公共行政",
+            "自動化"
+          ]
+        },
+        {
+          "title": "洛杉磯5.0級地震致機場玻璃破裂及多處損毀",
+          "summary": "洛杉磯發生規模5.0地震並伴有多次餘震，洛杉磯國際機場（LAX）玻璃窗破裂，部分商店與居民報告受損。",
+          "why": "揭示美國主要基礎設施在中等規模地震下的物理脆弱性，影響後續結構工程評估與保險風險。",
+          "importance": 3,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+          "original_lang": "en",
+          "published_at": "2026-11-29T02:00:28.000Z",
+          "tags": [
+            "地震",
+            "基礎設施",
+            "美國"
+          ]
+        },
+        {
+          "title": "剛果鈷礦开采污染致當地居民健康受損",
+          "summary": "全球強權爭奪剛果（金）鈷礦資源，當地社區指控開採活動導致有毒污染，嚴重摧毀居民健康並造成死亡。",
+          "why": "突顯關鍵電池金屬供應鏈背後的社会環境成本，影響科技硬體產業的供應鏈ESG風險評估。",
+          "importance": 3,
+          "source_name": "NPR World",
+          "source_url": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+          "original_title": "Communities say race for Congo's cobalt is poisoning their lives",
+          "original_lang": "en",
+          "published_at": "2026-11-29T22:20:49.000Z",
+          "tags": [
+            "資源倫理",
+            "鈷",
+            "環境污染"
+          ]
+        },
+        {
+          "title": "希臘克瑞特島週末接納2000名移民，為今年最艱難時刻",
+          "summary": "希臘官員表示自週五以來約有2,000名移民乘船抵達克瑞特島，官方稱此為今年最困難的時刻。希臘當局在過去48小時內從克瑞特島外海營救逾1,000位移民。",
+          "why": "反映歐盟南端邊境壓力加劇，可能影響歐洲物流通道穩定及跨國人道資源分配。",
+          "importance": 3,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+          "original_title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+          "original_lang": "en",
+          "published_at": "2026-11-29T17:36:28.000Z",
+          "tags": [
+            "移民危機",
+            "歐盟邊境",
+            "人道救援"
+          ]
+        },
+        {
+          "title": "德國身障者失業人數創新高，AI轉型阻礙就業平權",
+          "summary": "德國身心障礙者失業率連續3年上升，失業人數創13年來新高。研究指出製造業裁員、民間企業聘僱意願不足及AI帶來的職場轉型，正為身障者融入勞動市場帶來挑戰。",
+          "why": "量化AI職場轉型對特定弱勢群體就業機會的實際衝擊，提供勞動力結構變化的參考數據。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202611290170.aspx",
+          "original_title": "身障失業人數創新高 德國研究：經濟疲軟阻礙就業平權",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T12:49:16.000Z",
+          "tags": [
+            "勞動力市場",
+            "AI轉型",
+            "德國經濟"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "藍鳥隊簽下Morejon五年一點一五億美元",
+          "summary": "多倫多藍鳥隊與外野手Morejon簽下5年總額1.15億美元合約，成為自由球員市場中的高金額交易之一。此舉顯示藍鳥隊持續投入資源補強陣容，以維持其競爭實力。",
+          "why": "此交易顯著影響MLB自由球員市場的薪資基準，並對球隊長期薪資結構產生實質影響。",
+          "importance": 3,
+          "source_name": "MLB.com",
+          "source_url": "https://www.mlb.com/news/adrian-morejon-blue-jays-contract",
+          "original_title": "Blue Jays continue spree, add Morejon on 5-year, $115 million deal (source)",
+          "original_lang": "en",
+          "published_at": "2026-11-29T03:50:00.000Z",
+          "tags": [
+            "MLB",
+            "自由球員市場",
+            "多倫多藍鳥"
+          ]
+        },
+        {
+          "title": "洋基隊與三度打擊王Arraez達成三年合約",
+          "summary": "紐約洋基隊與三度打擊王Arraez達成3年總額4,500萬美元協議。根據來源，此合約旨在穩定洋基隊的打擊陣容，並鎖定其持續的產出能力。",
+          "why": "高績效球員的長期合約影響球隊戰力平衡與薪資空間分配，對聯盟競爭格局具有實質意義。",
+          "importance": 3,
+          "source_name": "MLB.com",
+          "source_url": "https://www.mlb.com/news/luis-arraez-yankees-contract",
+          "original_title": "Yanks reach 3-year, $45M deal with 3-time batting champ Arraez (sources)",
+          "original_lang": "en",
+          "published_at": "2026-11-29T21:58:52.000Z",
+          "tags": [
+            "MLB",
+            "洋基隊",
+            "球員交易"
+          ]
+        },
+        {
+          "title": "游騎兵隊簽下Imanaga三年合約加入投輪",
+          "summary": "德州遊騎兵隊與投手Imanaga簽下3年合約，加入其投球輪值。此交易旨在強化球隊先发投手深度，提供穩定的投球資源。",
+          "why": "投手輪值的穩定性直接影響球隊長期戰力與賽季規劃，此交易反映球隊對投球資源的戦略需求。",
+          "importance": 3,
+          "source_name": "MLB.com",
+          "source_url": "https://www.mlb.com/news/shota-imanaga-rangers-contract",
+          "original_title": "Rangers adding Imanaga to rotation on 3-year deal (sources)",
+          "original_lang": "en",
+          "published_at": "2026-11-29T20:45:00.000Z",
+          "tags": [
+            "MLB",
+            "游騎兵隊",
+            "投手交易"
+          ]
+        },
+        {
+          "title": "法國隊贏首屆橄欖球國家冠軍賽",
+          "summary": "法國隊在溫布利體育館擊敗南非Springboks，贏得 inaugural Nations Championship 冠軍。該比賽被描述為「史上經典」，標誌著新賽事的首屆冠軍產生。",
+          "why": "新賽事首屆冠軍的產生，為橄欖球國際競賽體系提供新數據點與競爭範式，影響後續賽事規劃與市場關注。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
+          "original_title": "France beat Springboks to win Nations Championship in all-time classic",
+          "original_lang": "en",
+          "published_at": "2026-11-29T19:20:51.000Z",
+          "tags": [
+            "橄欖球",
+            "Nations Championship",
+            "國際賽事"
+          ]
+        },
+        {
+          "title": "林逸凡深圳U型池挑戰賽獲銅牌",
+          "summary": "台灣滑板選手林逸凡在深圳U型池挑戰賽以77.83分獲得銅牌，為其年度賽季收尾。該比賽由世界滑輪總會主辦，成績反映選手在特定賽道的競技水準。",
+          "why": "國際賽事中的具體成績為選手表現提供可驗證數據，並影響訓練資源分配與國際競技定位。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202611290152.aspx",
+          "original_title": "深圳U型池挑戰賽 林逸凡獲銅牌為115年賽季完美結局",
+          "original_lang": "zh",
+          "published_at": "2026-11-29T10:32:35.000Z",
+          "tags": [
+            "滑板",
+            "國際賽事",
+            "台灣選手"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3048,
+    "kept": 23,
+    "jev_cost_usd": 0.003551,
+    "llm_cost_usd": 0.00094
+  }
+}
