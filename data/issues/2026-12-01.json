@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T07:01:03.646+08:00",
+  "edition": 22,
+  "headline": {
+    "title": "Linux核心12年未修漏洞NFS2Root評級9.8",
+    "summary": "資安公司OpenSec揭露Linux核心網路檔案系統（NFS）伺服器存在重大漏洞NFS2Root。攻擊者可透過連線至目標伺服器的TCP 2049連接埠，在未驗證帳號密碼的情況下觸發核心緩衝區溢位並取得root權限。此漏洞自Linux 3.16引入，CVSS評級達9.8分，直至今年才獲修復，影響範圍涵蓋過去約12年的Linux版本。",
+    "why": "廣泛的Linux基礎設施若未更新，面臨被攻擊者直接取得最高系統權限的極高風險。",
+    "importance": 5,
+    "source_name": "iThome",
+    "source_url": "https://www.ithome.com.tw/news/180900",
+    "original_title": "研究人員揭露重大漏洞NFS2Root，近12年Linux版本皆受影響",
+    "original_lang": "zh",
+    "published_at": "2026-11-30T04:11:25.000Z",
+    "tags": [
+      "資安",
+      "Linux",
+      "漏洞修復"
+    ]
+  },
+  "brief": "Linux核心NFS伺服器存在評級9.8的高風險漏洞，攻擊者可透過未驗證的TCP連線取得權限。金管會針對簡訊驗證遭攔截問題研議銀行改採生物辨識，預計2027年第一季推出新制。GitHub數據顯示私有弱點回報通道採用率創下新高，持續重塑開源軟體的安全協作生態。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "Mandiant揭露ASP.NET防CSRF函式庫重大漏洞",
+          "summary": "Mandiant揭露ASP.NET防跨網站請求偽造（CSRF）函式庫Idunno.AntiCsrf存在重大漏洞（CVE-2026-131914），CVSS 4.0評分為9.3。攻擊者只需傳送特製的HTTP POST請求，便能在未經驗證且無效CSRF權杖的情況下，於IIS工作處理程序中遠端執行任意程式碼。",
+          "why": "使用該函式庫的IIS環境面臨未授權遠端程式碼執行風險，開發者需立即進行安全性評估與更新。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180893",
+          "original_title": "Mandiant示警ASP.NET防CSRF函式庫重大漏洞遭利用，駭客可未經驗證遠端執行程式碼",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T01:11:43.000Z",
+          "tags": [
+            "資安",
+            "Web開發",
+            "漏洞"
+          ]
+        },
+        {
+          "title": "Vercel新版Workflow SDK大幅縮短步驟間延遲",
+          "summary": "Vercel發布持久化工作流程開發工具Workflow SDK 5.8，採用重新設計的執行引擎並導入推測執行機制。Vercel測試顯示，與5.2.0版相比，新版將步驟間延遲的第75百分位數從85毫秒大幅降至7毫秒，降幅約92%，同時顯著減少平行任務及AI代理人多輪執行的額外耗時。",
+          "why": "顯著降低工作流程執行延遲，能提升依賴AI代理與平行任務的自動化工具效率。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180903",
+          "original_title": "Vercel Workflow SDK 5.8重建工作流程引擎，步驟間延遲縮短至7毫秒",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T07:11:48.000Z",
+          "tags": [
+            "開發工具",
+            "效能優化",
+            "AI代理"
+          ]
+        },
+        {
+          "title": "Nvidia宣布建立新職位強化AI晶片出口管制",
+          "summary": "Nvidia執行長Jensen Huang宣布將針對先進AI晶片出口管制採取更嚴格的措施。Nvidia將建置三個新職位以強化合規、訓練與營運流程，包括Chief Compliance Officer、Chief Security Officer與Vice President of Global Intelligence/National Security。",
+          "why": "全球先進AI晶片供應鏈的合規要求將進一步收緊，直接影響硬體採購與出口策略。",
+          "importance": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+          "original_title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+          "original_lang": "en",
+          "published_at": "2026-11-30T15:03:11.000Z",
+          "tags": [
+            "半導體",
+            "出口管制",
+            "Nvidia"
+          ]
+        },
+        {
+          "title": "美國政府擬將AI主導照護模式納入給付制度",
+          "summary": "美國醫療保險與醫療補助服務中心（CMS）11月13日公布《臨床超級智慧藍圖》，探索將AI主導照護納入日常給付的新機制。CMS計畫針對AI在醫療中的新角色設計給付制度，評估重點將從單純的技術可靠度，轉向病人健康改善程度與醫療成本是否真正降低。",
+          "why": "美國政府開始正式探索AI照護的給付機制，將成為醫療AI商業化落地的關鍵指標與標準。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180896",
+          "original_title": "醫療AI如何融入日常照護？美國政府擬將AI主導的照護模式納入給付制度",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T02:11:59.000Z",
+          "tags": [
+            "醫療AI",
+            "政策",
+            "法規"
+          ]
+        },
+        {
+          "title": "The College Board指出SAT資料外洵攻擊涉AI",
+          "summary": "The College Board指出，其SAT與AP測驗相關系統遭受資料外洜，導致學生及相關專業人員的姓名與電子郵件地址外洩。該機構在聲明中指出，攻擊者可能使用了「複雜的AI工具」來存取這些系統。",
+          "why": "顯示攻擊者已開始利用AI工具自動化滲透大型機構系統，突顯AI在資安攻防兩端的能力擴散。",
+          "importance": 2,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "original_title": "The College Board says SAT test taker data was breached with help from AI",
+          "original_lang": "en",
+          "published_at": "2026-11-30T20:32:52.000Z",
+          "tags": [
+            "資料外洩",
+            "AI應用",
+            "教育"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "中國實施機器人及其核心技術出口管制",
+          "summary": "中國政府宣布對特定機器人、相關零部件、軟體及啟用技術實施出口管制。此舉旨在規範相關技術流出，預計將對全球機器人產業供應鏈造成重大干擾，並複雜化國際間在該領域的合作關係。",
+          "why": "全球機器人供應鏈將面臨重組，依賴中國核心部件的國際開發者需評估替代方案與合規風險。",
+          "importance": 5,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+          "original_title": "China imposes export controls on robotics",
+          "original_lang": "en",
+          "published_at": "2026-11-30T21:04:29.000Z",
+          "tags": [
+            "機器人產業",
+            "出口管制",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "GitHub 數據：私有弱點回報重塑開源安全生態",
+          "summary": "GitHub 發布數據顯示，更多開源儲存庫正開啟私有弱點回報通道，且研究人員的使用規模達到新高。此趨勢改變了軟體安全協作模式，數據涵蓋了採用率、回應時間及安全通告的詳細內容。",
+          "why": "私有安全協作機制成為標準作業流程，提升社群韌性並縮短漏洞修復週期。",
+          "importance": 4,
+          "source_name": "GitHub Blog",
+          "source_url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+          "original_title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "original_lang": "en",
+          "published_at": "2026-11-30T16:00:00.000Z",
+          "tags": [
+            "開源安全",
+            "資安",
+            "開發工具"
+          ]
+        },
+        {
+          "title": "Zapier 展示 AI 自動化軟體工廠實際運作流程",
+          "summary": "Zapier 工程團隊展示其內部「軟體工廠」AI 自動化系統案例。該系統接收設計師的雛形與文件後，兩小時內自動生成項目計畫、十六個堆疊式合併請求及十九個設計問題頁面，並透過留言即時回應。",
+          "why": "具象化 AI 在工程開發流程中的自主編排能力，縮短從概念到程式碼的交付時間。",
+          "importance": 4,
+          "source_name": "Zapier Blog",
+          "source_url": "https://zapier.com/blog/software-factory-every-engineer",
+          "original_title": "What happens when every engineer on the team runs their own software factory",
+          "original_lang": "en",
+          "published_at": "2026-11-30T05:00:00.000Z",
+          "tags": [
+            "AI 自動化",
+            "開發效率",
+            "工作流"
+          ]
+        },
+        {
+          "title": "Waffle House 新式鹽基冷氣系統節能達 40%",
+          "summary": "喬治亞州 Waffle House 採用新型鹽基冷氣系統，成功將空調能源使用量降低 40%。該系統運用化學反應原理調節室內溫度，展現非傳統冷媒的節能潛力。",
+          "why": "驗證化學反應式冷卻技術在大型商業場所的節能成效，提供替代傳統壓縮機方案。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+          "original_title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+          "original_lang": "en",
+          "published_at": "2026-11-30T15:30:16.000Z",
+          "tags": [
+            "節能技術",
+            "暖通空調",
+            "實體應用"
+          ]
+        },
+        {
+          "title": "人形機器人發展轉向：超越位置回傳導入力控",
+          "summary": "機器人開發專家指出，人形機器人僅依賴傳統位置回傳已不足以實現精準控制。未來發展必須整合直接受力與扭力感測，以提升機體行走、靈巧度、安全性及即時控制效能。",
+          "why": "定義下一代人形機器人的硬體感知架構方向，直接影響運動控制演算法的複雜度。",
+          "importance": 3,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+          "original_title": "Why humanoids need more than position feedback",
+          "original_lang": "en",
+          "published_at": "2026-11-30T18:22:07.000Z",
+          "tags": [
+            "人形機器人",
+            "感測器",
+            "運動控制"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "Summit ivonescimab 全球試驗勝 Keytruda",
+          "summary": "全球多中心試驗顯示，Summit Therapeutics 的 ivonescimab 搭配化療，在延緩疾病惡化方面勝過默沙東的 Keytruda 搭配化療。這是該藥首次在中國以外的地區對標 Keytruda 取得正面數據，但生存率益處目前仍未確定。",
+          "why": "正面數據可能重塑非小細胞肺癌的一線治療格局，影響後續藥廠的研發投入策略。",
+          "importance": 5,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+          "original_title": "Summit shares rebound with frontline lung cancer data",
+          "original_lang": "en",
+          "published_at": "2026-11-30T17:22:00.000Z",
+          "tags": [
+            "腫瘤免疫",
+            "臨床試驗",
+            "Summit Therapeutics"
+          ]
+        },
+        {
+          "title": "諾華 HS 藥物結果不佳引發核准疑慮",
+          "summary": "諾華（Novartis）針對化膿性汗腺炎（HS）的藥物 Rhapsido 發布臨床結果，數據呈現混合狀態。結果引發市場對該藥最終能否獲得 FDA 核准的疑慮，影響其預估達 40 億美元的峰值銷售目標。",
+          "why": "顯示高預期管線在特定適應症面臨監管與臨床門檻，影響資產定價。",
+          "importance": 4,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
+          "original_title": "Novartis pill posts mixed results against tough-to-treat skin disease",
+          "original_lang": "en",
+          "published_at": "2026-11-30T17:05:00.000Z",
+          "tags": [
+            "皮膚科",
+            "諾華",
+            "藥物開發"
+          ]
+        },
+        {
+          "title": "粒子加速器銷售額隨核醫熱潮上升",
+          "summary": "離子束應用公司（Ion Beam Applications）利用核醫市場熱潮，透過銷售製造同位素的粒子加速器實現獲利。數據顯示其銷售額正處於上升趨勢。",
+          "why": "基礎設施供應商從核醫治療（如 PSMA、Actinium-225）的快速增長中獲取穩定收益。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/11/30/biotech-news-particle-accelerator-sales-on-the-rise/",
+          "original_title": "STAT+: Particle accelerator sales on the rise",
+          "original_lang": "en",
+          "published_at": "2026-11-30T14:41:07.000Z",
+          "tags": [
+            "核醫",
+            "醫療器械",
+            "放射性同位素"
+          ]
+        },
+        {
+          "title": "中國臨床試驗占比全球第一",
+          "summary": "中國已成為全球最大的臨床實驗基地，且領先幅度持續擴大。歐洲藥廠擔憂新藥取得困難，並擔心未來研發投資可能因此流出。",
+          "why": "中國在臨床資源上的規模優勢，正在重塑全球新藥開發的地緣政治經濟版圖。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/11/30/china-widens-lead-in-clinical-trials-as-west-falls-behind/",
+          "original_title": "中國臨床實驗占比躍居全球第一，歐洲藥廠憂創新動能流失",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T08:10:44.000Z",
+          "tags": [
+            "臨床試驗",
+            "全球佈局",
+            "中國市場"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "金管會研議銀行改採生物辨識，取代簡訊OTP",
+          "summary": "金管會要求銀行公會檢討手機簡訊OTP遭木馬攔截問題，預計2027年第一季推出新制，可能改採生物辨識等高階數位認證。專家提醒需結合多因子驗證防深偽，並確保個資存取安全。",
+          "why": "生物辨識結合多因子驗證可顯著降低帳戶盜刷風險，並重塑數位金融身分驗證的標準。",
+          "importance": 5,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/838017",
+          "original_title": "OTP遭攔截金管會要求檢討 銀行公會研議改生物辨識認證",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T12:43:43.000Z",
+          "tags": [
+            "金融資安",
+            "生物辨識",
+            "銀行監管"
+          ]
+        },
+        {
+          "title": "輝達斥資建以色列AI設施，配置逾20萬顆GPU",
+          "summary": "輝達宣布與夥伴在以色列大規模興建AI基礎設施，計劃配置超過20萬顆GPU，並於2030年前陸續投入營運。公司同時擴大出口管制計畫，部署追蹤技術防止高階晶片遭非法轉運。",
+          "why": "大規模GPU部署將加速地區性AI運算能力發展，同時嚴格的出口管制反映在地緣政治下晶片供應鏈的安全化趨勢。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612010004.aspx",
+          "original_title": "輝達大規模布局以色列AI設施 計劃配置逾20萬顆GPU",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T20:37:57.000Z",
+          "tags": [
+            "AI基礎設施",
+            "晶片出口管制",
+            "輝達"
+          ]
+        },
+        {
+          "title": "AI熱潮推升台灣中位數年薪創新高",
+          "summary": "受AI產業熱潮推動，台灣2025年全民所得中位數年薪創下歷史新高。",
+          "why": "中位數薪資突破顯示AI產業紅利正從高階人才擴散至整體勞動市場，影響勞動成本結構與企業人力規劃。",
+          "importance": 3,
+          "source_name": "Taipei Times",
+          "source_url": "https://www.taipeitimes.com/News/front/archives/2026/12/01/2003868645",
+          "original_title": "AI boom pushes Taiwan’s 2025 median annual salary to record high",
+          "original_lang": "en",
+          "published_at": "2026-12-01T00:00:00.000Z",
+          "tags": [
+            "薪資",
+            "人工智慧",
+            "經濟趨勢"
+          ]
+        },
+        {
+          "title": "新莊工地磚牆倒塌2工人不治，涉違安全規定",
+          "summary": "新北市新莊一處新建案磚牆倒塌，2名工人被壓住送醫不治。初步認定施工單位違反作業安全規定，勞工局要求立即停工，依《職安法》最高可處300萬罰鍰。",
+          "why": "重大工安致死事故將引發建築業界對施工安全規範的檢討，可能導致工程監工標準與罰則執行趨嚴。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/838019",
+          "original_title": "新莊工地磚牆倒塌工人遭活埋 均已救出2人送醫不治",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T12:30:10.000Z",
+          "tags": [
+            "工安事故",
+            "違章建築",
+            "職安法"
+          ]
+        },
+        {
+          "title": "雲林、斗六選戰票數接近，落選方聲請驗票",
+          "summary": "雲林縣長及斗六市長選舉票數差距極小，落選方聲請驗票，雲林地方法院預計12月7日啟動驗票。其他如花蓮縣長等選務亦有接近票數案件進入驗票程序。",
+          "why": "極小票數差距的驗票結果可能改變地方政權輪替結果，影響後續地方政策執行與行政資源分配。",
+          "importance": 2,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/838025",
+          "original_title": "國民黨黃尤美27票險勝斗六市長 民進黨尹令瑛聲請驗票",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T12:26:05.000Z",
+          "tags": [
+            "九合一選舉",
+            "驗票",
+            "政治"
+          ]
+        },
+        {
+          "title": "中東供應回升致油價下跌，預警供應過剩",
+          "summary": "中東原油供應回升及俄羅斯出口維持高檔，導致國際油價走跌。分析師預測全球石油市場可能重現供應過剩。",
+          "why": "油價波動直接影響物流與製造業能源成本，供應過剩預期可能降低生產成本，改善企業營運利潤率。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612010007.aspx",
+          "original_title": "中東地區供應持續回升 國際油價下滑",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T22:04:05.000Z",
+          "tags": [
+            "油價",
+            "能源市場",
+            "供應鏈"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "美政府示警中國經商環境惡化",
+          "summary": "美國政府發布新規，警告北京近期頒布的法令擴大對外國企業活動的監管權限。此舉被視為中國經商環境顯著惡化的訊號，增加了企業在華運營的合規風險。",
+          "why": "對跨國企業的供應鏈審計與合規管理構成直接壓力，影響國際市場布局決策。",
+          "importance": 4,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+          "original_title": "US warns of ‘significant deterioration in China’s investment climate’",
+          "original_lang": "en",
+          "published_at": "2026-11-30T22:10:16.000Z",
+          "tags": [
+            "中美關係",
+            "投資風險",
+            "監管政策"
+          ]
+        },
+        {
+          "title": "黃仁勳赴美國會受質詢芯片議題",
+          "summary": "黃仁勳將於周二接受美國國會質詢，議題涉及芯片流向及與中國的安全關聯。同時，媒體披露特朗普家族與英偉達存在多處財務連結，引發兩黨對利益衝突的爭議。",
+          "why": "政治干預可能進一步擾動全球半導體供應鏈的不確定性，影響硬體產品出貨與研發路徑。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/黄仁勋周二赴国会受质询-特朗普家族英伟达利益引关注/a-80097958?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "黄仁勋周二赴国会受质询 特朗普家族英伟达利益引关注",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T13:14:00.000Z",
+          "tags": [
+            "半導體",
+            "地緣政治",
+            "公司治理"
+          ]
+        },
+        {
+          "title": "西班牙大選右翼過半 終結桑切斯",
+          "summary": "西班牙大選中，右翼人民黨奪得132席，與極右翼Vox合計184席過半，終結桑切斯八年執政。投票率逾78%創歷史新高，反映選民對移民政策的強烈關注。",
+          "why": "歐洲主要經濟體政治版圖變動，可能改變區域內的監管方向與公共支出重點。",
+          "importance": 3,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cmze76l62ewpo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "西班牙大選變天：右翼聯盟國會過半 終結桑切斯八年執政",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T09:29:55.000Z",
+          "tags": [
+            "歐洲政治",
+            "西班牙",
+            "移民政策"
+          ]
+        },
+        {
+          "title": "台「廢非核」公投通過 核電重啟待解",
+          "summary": "台灣「廢除非核家園」公投以逾743萬票同意通過，創下歷次核電公投新高。儘管民意支持重啟核能，但法律修正、核安標準及廢料處置等具體落實細節仍未明。",
+          "why": "能源結構長期規劃的變數增加，可能影響資料中心等高耗能基礎設施的穩定供電策略。",
+          "importance": 2,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/台灣通過「廢除非核家園」公投-重啟核電路徑仍未明/a-80096045?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "台灣通過「廢除非核家園」公投 重啟核電路徑仍未明",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T10:21:00.000Z",
+          "tags": [
+            "能源政策",
+            "台灣",
+            "公投"
+          ]
+        },
+        {
+          "title": "AI類IPO吸金恐壓垮美股支撐",
+          "summary": "近期多筆大型AI相關股票IPO吸納大量資金，規模甚至超越美股市場的庫藏股吸收量。專家警告，過去支撐股市的買盤邏輯正在改變，這可能預示市場走勢轉弱。",
+          "why": "若市場情緒逆轉，將影響創新生技企業的融資環境與資本運作節奏。",
+          "importance": 2,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202611300299.aspx",
+          "original_title": "美股AI類IPO巨浪超越庫藏股吸收量 恐預告跌勢",
+          "original_lang": "zh",
+          "published_at": "2026-11-30T13:50:03.000Z",
+          "tags": [
+            "AI",
+            "資本市場",
+            "IPO"
+          ]
+        },
+        {
+          "title": "九國簽署全球首個防務銀行章程",
+          "summary": "加拿大主導創建全球首個國際防務銀行DSRB，已有九國簽署章程。該銀行籌措約40億美元資金，專用於資助成員國的防務專案發展。",
+          "why": "防務產業融資機制專業化，顯示軍事科技領域的資本投入正在建立新的國際協調標準。",
+          "importance": 2,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+          "original_title": "Nine nations sign charter for world’s first global defence bank",
+          "original_lang": "en",
+          "published_at": "2026-11-30T21:07:11.000Z",
+          "tags": [
+            "防務",
+            "國際合作",
+            "財政"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "英足總聯賽盃試行教練挑戰裁判判決",
+          "summary": "英格蘭足球聯賽杯（EFL Trophy）將試行允許教練對裁判判決提出挑戰的新規則。此機制類似球探系統（VAR），旨在透過技術輔助提升裁判決策的準確性與效率。",
+          "why": "測試非即時性挑戰機制對降低比賽爭議及優化審判效率的實際影響。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
+          "original_title": "VAR-style manager challenges set for EFL Trophy trial",
+          "original_lang": "en",
+          "published_at": "2026-11-30T18:59:27.000Z",
+          "tags": [
+            "足球",
+            "VAR",
+            "裁判系統"
+          ]
+        },
+        {
+          "title": "澳洲壘球偽造案球探數據分析",
+          "summary": "BBC Sport 分析澳洲壘球偽造案中的球探數據，試圖釐清球體軌跡異常的時間點。該分析旨在驗證指控是否成立，並提供客觀的數據證據。",
+          "why": "展示如何利用運動生物力學數據驗證複雜的違規行為，提供可驗證的調查方法。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+          "original_lang": "en",
+          "published_at": "2026-11-30T06:28:29.000Z",
+          "tags": [
+            "壘球",
+            "數據分析",
+            "賽事調查"
+          ]
+        },
+        {
+          "title": "曼聯深陷降級危機 財務與戰術受質疑",
+          "summary": "曼徹斯特聯隊目前排在英超倒數第二，自八月以來未獲勝。分析指出球隊面臨降級危機，需考量一月份轉會市場支出及財務風險。",
+          "why": "反映頂級聯賽俱樂部在表現低迷時的財務決策與戰術調整壓力。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/c64gnwre1z9wo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+          "original_lang": "en",
+          "published_at": "2026-11-30T18:28:53.000Z",
+          "tags": [
+            "足球",
+            "英超",
+            "俱樂部管理"
+          ]
+        },
+        {
+          "title": "道奇隊簽下投手 Holmes 兩年3,400萬美元",
+          "summary": "洛杉磯道奇隊簽下投手 Holmes，合約為兩年、總金額3400萬美元。此動作旨在強化後援投球陣容，以維持競奪總冠軍的競爭力。",
+          "why": "關鍵球員契約細節影響球隊戰力結構與後續競標策略。",
+          "importance": 2,
+          "source_name": "MLB.com",
+          "source_url": "https://www.mlb.com/news/clay-holmes-dodgers-contract",
+          "original_title": "Dodgers adding Holmes on 2-year, $34M deal (source)",
+          "original_lang": "en",
+          "published_at": "2026-11-30T21:26:00.000Z",
+          "tags": [
+            "棒球",
+            "MLB",
+            "轉會"
+          ]
+        },
+        {
+          "title": "布朗四分衛 Watson 受傷賽季報銷",
+          "summary": "克夫蘭布朗四分衛 Deshaun Watson 因嚴重膝蓋受傷，宣布賽季報銷。這結束了他與該隊的動盪時期，球隊需重新調整季末計畫。",
+          "why": "核心球員長期缺陣對球隊後續賽程安排及戰績產生直接影響。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/american-football/articles/c5gm3xepg2x2o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Browns quarterback Watson's season ended by injury",
+          "original_lang": "en",
+          "published_at": "2026-11-30T21:44:15.000Z",
+          "tags": [
+            "美式足球",
+            "NFL",
+            "受傷"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3016,
+    "kept": 32,
+    "jev_cost_usd": 0.005573,
+    "llm_cost_usd": 0.00125
+  }
+}
