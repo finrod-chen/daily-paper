@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T06:41:55.486+08:00",
+  "us_market_date": "2026-11-30",
+  "market_date": "2026-11-30",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 11/30 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 6,
+    "bear": 0,
+    "neutral": 6
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7344.73,
+      "change_pct": 0.6473,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.446,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16% 標普寫3月來最慘",
+          "url": "https://news.cnyes.com/news/id/6676331",
+          "source": "鉅亨",
+          "score": 0.96,
+          "side": "skip"
+        },
+        {
+          "title": "Here's What History Says December Will Bring for the Vanguard S&P 500 ETF",
+          "url": "https://www.fool.com/investing/2026/11/30/here-s-what-history-says-december-will-bring-for-the-vanguard-s-and-p-500-etf/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.9,
+          "side": "skip"
+        },
+        {
+          "title": "Buybacks Are Booming. AdvisorShares' SURE ETF Outpaced the S&P 500 by 10 Percentage Points Through October",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buybacks-booming-advisorshares-sure-etf-195300098.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.88,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24479.207,
+      "change_pct": 1.4493,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.195,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Wall Street tech stocks suffer worst November in 18 years",
+          "url": "https://uk.finance.yahoo.com/news/wall-street-tech-stocks-suffer-204247617.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.98,
+          "side": "short"
+        },
+        {
+          "title": "美股收盤｜Alphabet漲逾7%帶動科技股反彈那斯達克漲1.45%，11月仍跌3.8%",
+          "url": "https://news.cnyes.com/news/id/6676382",
+          "source": "鉅亨",
+          "score": 0.97,
+          "side": "skip"
+        },
+        {
+          "title": "ChatGPT Turns Four. The Nasdaq Has Soared.",
+          "url": "https://finance.yahoo.com/m/1817f75d-a1b4-3b01-a8cb-131ed37c5384/chatgpt-turns-four.-the.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.77,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50823.73,
+      "change_pct": 0.0961,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.266,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Is GE Aerospace Stock Outperforming the Dow?",
+          "url": "https://www.barchart.com/story/news/9057867/is-ge-aerospace-stock-outperforming-the-dow?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.82,
+          "side": "skip"
+        },
+        {
+          "title": "Pre-Markets Up Ahead of \"Jobs Week\" Data",
+          "url": "https://finance.yahoo.com/economy/articles/pre-markets-ahead-jobs-week-143000091.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.75,
+          "side": "long"
+        },
+        {
+          "title": "Is American Express Stock Underperforming the Dow?",
+          "url": "https://www.barchart.com/story/news/9056204/is-american-express-stock-underperforming-the-dow?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.62,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9438.709,
+      "change_pct": 2.7431,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.914,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Chip Stocks Haven’t Done This Since the 2008 Crash",
+          "url": "https://247wallst.com/investing/2026/11/30/chip-stocks-havent-done-this-since-the-2008-crash/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "How Nvidia's Loss Is the SOX's Gain",
+          "url": "https://finance.yahoo.com/m/daa0c71c-4da1-367f-8caa-743ed6976aa7/how-nvidia%27s-loss-is-the.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "快訊／黃仁勳將出席聽證會！費半勁揚、台指期小跌 台積電ADR漲4%",
+          "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%B0%87%E5%87%BA%E5%B8%AD%E8%81%BD%E8%AD%89%E6%9C%83-%E8%B2%BB%E5%8D%8A%E5%8B%81%E6%8F%9A-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%B0%8F%E8%B7%8C-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B24-170700449.html",
+          "source": "Yahoo奇摩",
+          "score": 0.93,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 41119.55,
+      "change_pct": 4.61,
+      "decimals": 2,
+      "call": "bull",
+      "net": 1.674,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股強彈外資歸隊補貨342億 三大法人聯手買超528.81億元",
+          "url": "https://news.cnyes.com/news/id/6675505",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "台股盤後｜外資月底回補343億元11月仍賣超1.09兆元、為今年最大",
+          "url": "https://news.cnyes.com/news/id/6675575",
+          "source": "鉅亨",
+          "score": 0.98,
+          "side": "skip"
+        },
+        {
+          "title": "買超台股百億也救不了！「這MSIC刪除股」遭三大法人聯手下殺1.3萬張 收盤前急拉下挫",
+          "url": "https://tw.stock.yahoo.com/news/%E8%B2%B7%E8%B6%85%E5%8F%B0%E8%82%A1%E7%99%BE%E5%84%84%E4%B9%9F%E6%95%91%E4%B8%8D%E4%BA%86-%E9%80%99msic%E5%88%AA%E9%99%A4%E8%82%A1-%E9%81%AD%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%81%AF%E6%89%8B%E4%B8%8B%E6%AE%BA1-3%E8%90%AC%E5%BC%B5-%E6%94%B6%E7%9B%A4%E5%89%8D%E6%80%A5%E6%8B%89%E4%B8%8B%E6%8C%AB-133000876.html",
+          "source": "Yahoo奇摩",
+          "score": 0.94,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1415.66,
+      "change_pct": 5.31,
+      "decimals": 2,
+      "call": "bull",
+      "net": 1.264,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股盤後〉台股百花齊放狂飆1811點創第4大漲點 衝上4萬1千點收復月年線",
+          "url": "https://news.cnyes.com/news/id/6675503",
+          "source": "鉅亨",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "AI晶片管制添變數？ 台股7強有撐",
+          "url": "https://tw.news.yahoo.com/ai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B7%BB%E8%AE%8A%E6%95%B8-%E5%8F%B0%E8%82%A17%E5%BC%B7%E6%9C%89%E6%92%90-190500656.html",
+          "source": "Yahoo奇摩",
+          "score": 0.92,
+          "side": "skip"
+        },
+        {
+          "title": "台股回神！百萬股東ETF誰最會漲？00981A近一周狂飆16.15%奪冠",
+          "url": "https://news.cnyes.com/news/id/6675278",
+          "source": "鉅亨",
+          "score": 0.84,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 660.26,
+      "change_pct": 6.78,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.77,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台達電東莞擴產 斥14億元興建廠房",
+          "url": "https://news.cnyes.com/news/id/6675993",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "skip"
+        },
+        {
+          "title": "〈台股盤後〉台股百花齊放狂飆1811點創第4大漲點 衝上4萬1千點收復月年線",
+          "url": "https://news.cnyes.com/news/id/6675503",
+          "source": "鉅亨",
+          "score": 0.53,
+          "side": "long"
+        },
+        {
+          "title": "本週最後4天低檔甜甜價、鎖定被錯殺的大成長飆股、台積電、光聖⊕、華新科⊕、國巨",
+          "url": "https://news.cnyes.com/news/id/6675673",
+          "source": "鉅亨",
+          "score": 0.35,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 384.39,
+      "change_pct": 3.27,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.045,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "鴻海擴大越南布局 擬斥25.7億元取得北寧土地使用權",
+          "url": "https://news.cnyes.com/news/id/6676169",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "skip"
+        },
+        {
+          "title": "野村下修輝達Rubin晶片出貨19%！SpaceX成2027年AI伺服器成長引擎、但示警2028年恐急凍",
+          "url": "https://news.cnyes.com/news/id/6674888",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "skip"
+        },
+        {
+          "title": "〈焦點股〉光通訊超過10檔亮燈漲停 受惠AI伺服器升級高速光模組",
+          "url": "https://news.cnyes.com/news/id/6675416",
+          "source": "鉅亨",
+          "score": 0.35,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.87,
+      "change_pct": -0.1455,
+      "decimals": 4,
+      "call": "bull",
+      "net": 0.303,
+      "news_count": 4,
+      "fx_hint": "外幣偏強／台幣偏貶",
+      "news": [
+        {
+          "title": "台美利差造成弱勢台幣？央行否認 給出「金融性交易」理由",
+          "url": "https://news.cnyes.com/news/id/6675860",
+          "source": "鉅亨",
+          "score": 0.98,
+          "side": "skip"
+        },
+        {
+          "title": "否認33元是楊金龍防線？央行：無特定防守價位",
+          "url": "https://news.cnyes.com/news/id/6675875",
+          "source": "鉅亨",
+          "score": 0.98,
+          "side": "skip"
+        },
+        {
+          "title": "〈合庫金法說〉首席徐千婷估央行12月高機率升息半碼！台股Q4飆5萬點 明年衝5.5萬",
+          "url": "https://news.cnyes.com/news/id/6675674",
+          "source": "鉅亨",
+          "score": 0.74,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2038,
+      "change_pct": -1.3744,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9415,
+      "change_pct": -0.4352,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.812,
+      "change_pct": -0.8264,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.195,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "【遠東商銀】法國數據疲弱，拖累歐元走低",
+          "url": "https://news.cnyes.com/news/id/6666134",
+          "source": "鉅亨",
+          "score": 0.4,
+          "side": "short"
+        }
+      ]
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 486,
+    "long": {
+      "n": 198,
+      "hit": 111,
+      "avg": 0.4862
+    },
+    "short": {
+      "n": 87,
+      "hit": 37,
+      "avg": -0.9435
+    },
+    "skip": {
+      "n": 201,
+      "hit": 22
+    },
+    "base": {
+      "n": 486,
+      "hit": 273,
+      "avg": 0.5474
+    },
+    "kinds": {
+      "us": {
+        "n": 187,
+        "hit": 67
+      },
+      "index": {
+        "n": 62,
+        "hit": 25
+      },
+      "sector": {
+        "n": 161,
+        "hit": 47
+      },
+      "fx": {
+        "n": 76,
+        "hit": 31
+      }
+    },
+    "tokens": 406617,
+    "usd": 0.0122
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
