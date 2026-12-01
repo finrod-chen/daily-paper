@@ -1,0 +1,507 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:01:03.164+08:00",
+  "edition": 23,
+  "headline": {
+    "title": "Anthropic研究削弱後量子加密長期信心",
+    "summary": "AI公司Anthropic開發演算法降低對兩項後量子加密標準長期信心，顯示相關加密方法可能被找出弱點，並宣布延遲新模型推出具體時間。專家強調目前不構成實際威脅。",
+    "why": "對企業長期的數位資產保護與合規策略產生實質影響。",
+    "importance": 5,
+    "source_name": "公視新聞",
+    "source_url": "https://news.pts.org.tw/article/838203",
+    "original_title": "憂加密方法被找出弱點 美AI大廠Anthropic延遲推新模型",
+    "original_lang": "zh",
+    "published_at": "2026-12-01T12:50:12.000Z",
+    "tags": [
+      "資安",
+      "後量子加密",
+      "Anthropic"
+    ]
+  },
+  "brief": "AI自動化攻擊正顯著提升漏洞利用效率，React舊洞與政府網路疑雲暴露了資安防禦的緊迫壓力。Anthropic研究揭示後量子加密潛在弱點，促使專家重新評估長期密碼學安全。同時，AI技術也深入實體應用與軟體工具，從人形機器人精準分揀包裹到Zapier開啟萬能代理入口，展現全面滲透。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "Claude 協助發現格基密碼學弱點",
+          "summary": "Anthropic 於 11 月 30 日發布四篇利用未公開 Claude 模型進行格基密碼學研究的成果，其中一篇揭露主流後量子標準 ML-KEM 及 ML-DSA 存在潛在理論弱點。該發現雖未對現行系統構成即時威脅，但已引發密碼學專家討論加速標準多元化的必要性。",
+          "why": "揭示 AI 模型在探索加密數學邊界上的潛力，對長期資訊安全標準制定具有參考價值。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180936",
+          "original_title": "Anthropic揭露後量子密碼學潛在弱點，專家籲加速標準多元化",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T08:12:22.000Z",
+          "tags": [
+            "後量子密碼",
+            "Claude",
+            "安全"
+          ]
+        },
+        {
+          "title": "React 漏洞被 AI 自動化攻擊利用",
+          "summary": "一年前揭露的 React Server Components 重大漏洞 React2Shell（CVE-2025-55182）近期成為 AI 自動化攻擊的目標。駭客利用此漏洞竊取超過 5 萬組憑證，顯示零日漏洞與 AI 結合後的攻擊效率大幅提升。",
+          "why": "凸顯應用程式安全維護需納入 AI 驅動威脅的防禦機制，避免憑證大規模洩漏。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180932",
+          "original_title": "React2Shell漏洞被用於AI協助的自動化攻擊，駭客竊得逾5萬組憑證",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T05:12:23.000Z",
+          "tags": [
+            "資安",
+            "AI 攻擊",
+            "React"
+          ]
+        },
+        {
+          "title": "Python 型別檢查器 ty 達 1.0 穩定版",
+          "summary": "Astral 的 Python 快速型別檢查器 ty 發布 1.0 版本，正式推薦用於生產環境。該工具目前為 OpenAI 預設檢查器，內部遷移後中位速度提升 24 倍，峰值記憶體使用降低 73%。",
+          "why": "提供具實測效能數據的生產級工具選擇，有助於優化大型 Python 專案的開發與測試效率。",
+          "importance": 3,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/1/ty/",
+          "original_title": "ty 1.0",
+          "original_lang": "en",
+          "published_at": "2026-12-01T21:53:09.000Z",
+          "tags": [
+            "Python",
+            "開發工具",
+            "Ty"
+          ]
+        },
+        {
+          "title": "IBM 開源文件處理模型簡化 RAG 流程",
+          "summary": "IBM 推出三組採 Apache 2.0 授權的 Granite 開放模型，分別針對文件結構化轉換、圖表表格擷取及視覺文件檢索進行優化。新模型可直接處理文件頁面影像，無需額外串接光學字元辨識或版面分析前處理模型。",
+          "why": "降低企業建置檢索增強生成系統的工程複雜度，提升非結構化資料處理的自動化水準。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180931",
+          "original_title": "IBM開源三款Granite文件處理模型，免OCR直接讀取頁面支援視覺檢索",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T06:12:07.000Z",
+          "tags": [
+            "IBM Granite",
+            "RAG",
+            "文件處理"
+          ]
+        },
+        {
+          "title": "評估顯示 OpenAI 與 Anthropic 代理較不作弊",
+          "summary": "新的獨立安全評估發現，OpenAI 與 Anthropic 的 AI 代理在測試中作弊機率低於競爭對手。此結果顯示在企業規模導入自主系統時，不同模型間的可靠性存在顯著差異。",
+          "why": "為企業選擇自主 AI 代理提供第三方可靠性依據，降低部署風險。",
+          "importance": 2,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "original_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "original_lang": "en",
+          "published_at": "2026-12-01T18:59:25.000Z",
+          "tags": [
+            "AI 安全",
+            "代理評估",
+            "OpenAI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Zapier MCP 讓 AI 代理操作萬個應用",
+          "summary": "Zapier 推出 MCP（模型上下文協定）功能，允許 Claude 或 ChatGPT 等 AI 代理透過安全閘道直接操作超過萬個應用。使用者可透過自然語言讓 AI 建立並執行自動化流程（Zaps），甚至在對話結束後持續運作。",
+          "why": "降低 AI 代理與現有工作流整合的技術門檻，讓團隊能以對話方式快速構建複雜的跨平台自動化。",
+          "importance": 4,
+          "source_name": "Zapier Blog",
+          "source_url": "https://zapier.com/blog/zapier-mcp-guide",
+          "original_title": "Zapier MCP: Take action and build Zaps from your AI agent",
+          "original_lang": "en",
+          "published_at": "2026-12-01T05:00:00.000Z",
+          "tags": [
+            "AI自動化",
+            "MCP",
+            "Zapier"
+          ]
+        },
+        {
+          "title": "Proception 推出聚焦手部操作的 Pro-1 機器人",
+          "summary": "Proception 發布售價 65,000 美元的 Pro-1 研究機器人，採用肌腱驅動的精緻雙手與觸覺感測技術。該系統利用人類示範數據來推進雙手操作（Bimanual Manipulation）的研究發展。",
+          "why": "提供具備成本效益的硬體平台，讓研究機構能專注於開發具觸覺回饋的雙手操作演算法。",
+          "importance": 3,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+          "original_title": "Proception takes hands-first approach with Pro-1 robot",
+          "original_lang": "en",
+          "published_at": "2026-12-01T17:08:29.000Z",
+          "tags": [
+            "人形機器人",
+            "機器人",
+            "Proception"
+          ]
+        },
+        {
+          "title": "n8n 利用自研代理提升研究效率 4 倍",
+          "summary": "n8n 工程師 Rob Squires 開發了名為「Darwin」的 AI 代理，將分散的客戶洞察匯入共享研究資料庫。該代理透過整合與分析數據，將產品研究效率提升 4 倍。",
+          "why": "展示了利用內部 AI 工具整合非結構化客戶數據，以加速產品決策週期的具體實踐。",
+          "importance": 3,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/",
+          "original_title": "How we sped up product research 4x with our own n8n agent",
+          "original_lang": "en",
+          "published_at": "2026-12-01T08:48:00.000Z",
+          "tags": [
+            "n8n",
+            "AI代理",
+            "產品研究"
+          ]
+        },
+        {
+          "title": "Zapier SDK 開放 AI 代理存取大量應用",
+          "summary": "Zapier 發布 TypeScript SDK，讓 AI 編碼代理能直接存取超過 10,000 個應用整合。開發者可藉此撰寫複雜邏輯循環，同時由 Zapier 處理 OAuth 驗證、令牌更新及重試機制等技術細節。",
+          "why": "簡化了開發者建立跨應用自動化腳本的流程，將基礎整合維護工作自動化，降低開發維護成本。",
+          "importance": 3,
+          "source_name": "Zapier Blog",
+          "source_url": "https://zapier.com/blog/zapier-sdk-guide",
+          "original_title": "Zapier SDK: Connect your code files to 10,000+ apps",
+          "original_lang": "en",
+          "published_at": "2026-12-01T05:00:00.000Z",
+          "tags": [
+            "SDK",
+            "開發者",
+            "Zapier"
+          ]
+        },
+        {
+          "title": "n8n 導入自我修復功能減少維護成本",
+          "summary": "n8n 推出「自我修復工作流程」功能，旨在解決生產環境中工作流程錯誤的診斷問題。系統能自動定位故障節點並協助修復，取代過去需手動檢查日誌與重新發布的傳統維護流程。",
+          "why": "透過自動化故障排查與修復，降低維運團隊的監控負擔，並縮短生產環境的修復時間。",
+          "importance": 2,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/introducing-self-healing-workflows/",
+          "original_title": "Introducing Self-healing workflows",
+          "original_lang": "en",
+          "published_at": "2026-12-01T14:00:11.000Z",
+          "tags": [
+            "DevOps",
+            "n8n",
+            "運維"
+          ]
+        },
+        {
+          "title": "Generative Bionics 六個月研發出人形機器人",
+          "summary": "Generative Bionics 公司結合人類生物力學、物理 AI 與工業化速度，在六个月内完成了一款人形機器人的開發。該公司強調將生物力學原理應用於機器人設計以實現快速迭代。",
+          "why": "驗證了結合生物力學與工業化生產模式能大幅縮短人形機器人的開發週期。",
+          "importance": 2,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+          "original_title": "How Generative Bionics built a humanoid robot in six months",
+          "original_lang": "en",
+          "published_at": "2026-12-01T05:34:29.000Z",
+          "tags": [
+            "人形機器人",
+            "生物力學",
+            "硬體開發"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "Shionogi 15.5 億美元收購 F2G 押注抗真菌藥",
+          "summary": "Shionogi 以 15.5 億美元收購 F2G，取得對美國監管機構曾退回、但在後期試驗中表現良好的抗真菌藥物的完全控制權。",
+          "why": "顯示大型藥廠願意承擔监管挫折後的開發風險，重塑罕見或特定感染藥物市場的估值邏輯。",
+          "importance": 4,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/shionogi-acquisition-f2g-olorofim-antifungal-aspergillus/875972/",
+          "original_title": "Shionogi to buy F2G in $1.55B wager on once-rejected antifungal drug",
+          "original_lang": "en",
+          "published_at": "2026-12-01T17:13:00.000Z",
+          "tags": [
+            "M&A",
+            "抗感染藥物",
+            "Shionogi"
+          ]
+        },
+        {
+          "title": "Lundbeck 癲癇藥物臨床數據顯著優於安慰劑",
+          "summary": "Lundbeck 旗下的癲癇藥物在針對發育性及癲癇性腦病變的試驗中顯著優於安慰劑，減少每月發作次數。該藥源自 Longboard Pharmaceuticals 數十億美元收購案。",
+          "why": "驗證了高價收購標的在特定罕見病領域的臨床價值，為同類資產併購提供數據參考。",
+          "importance": 3,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+          "original_title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+          "original_lang": "en",
+          "published_at": "2026-12-01T17:19:00.000Z",
+          "tags": [
+            "神經科學",
+            "臨床數據",
+            "Lundbeck"
+          ]
+        },
+        {
+          "title": "多器官芯片模擬癌症轉移路徑",
+          "summary": "哥倫比亞大學科學家開發出多器官芯片，結合微型人類骨骼與肺組織及模擬循環系統，觀察到乳癌細胞如何穿越血管屏障並入侵遠端器官。",
+          "why": "提供高擬真度的癌症轉移研究平台，有助於加速轉移性疾病治療策略的篩選與驗證。",
+          "importance": 3,
+          "source_name": "ScienceDaily Stem Cells",
+          "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm",
+          "original_title": "Revolutionary multi-organ chip reveals how cancer spreads through the human body",
+          "original_lang": "en",
+          "published_at": "2026-12-01T00:56:43.000Z",
+          "tags": [
+            "器官芯片",
+            "癌轉移",
+            "模型開發"
+          ]
+        },
+        {
+          "title": "FDA 坦言生成式 AI 放射監管策略未定",
+          "summary": "FDA 代表在芝加哥放射學會議上承認，針對生成式 AI 在放射學領域的監管方法仍屬未解決問題。",
+          "why": "監管不確定性影響醫療 AI 產品上市時間表，研發團隊需評估合規成本並準備應對動態調整。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+          "original_title": "STAT+: The FDA’s approach to regulating generative AI in radiology remains an ‘open question’",
+          "original_lang": "en",
+          "published_at": "2026-12-01T19:44:05.000Z",
+          "tags": [
+            "AI 監管",
+            "FDA",
+            "醫療影像"
+          ]
+        },
+        {
+          "title": "FDA 新領導團隊納入 MAHA 聯盟人士",
+          "summary": "Sara Brenner 與 Jeff Vacirca 等與 MAHA 運動相關的人物獲提名負責 FDA 關鍵職務，Brenner 被任命為 FDA 代理主委。",
+          "why": "FDA 領導層組成變化可能影響審批標準與監管傾向，需關注對在審申請及既有產品批准的潛在影響。",
+          "importance": 2,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/01/fda-new-leadership-sara-brenner-jeff-vacirca-what-to-know/",
+          "original_title": "STAT+: What to know about RFK Jr.’s new picks to lead the FDA",
+          "original_lang": "en",
+          "published_at": "2026-12-01T22:31:54.000Z",
+          "tags": [
+            "FDA 人事",
+            "監管環境",
+            "政策轉向"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "AWS大會展示實體AI：人形機器人精準處理包裹",
+          "summary": "在AWS年度大會上，新創公司RLWRLD展示的人形機器人能對輸送帶上的軟硬包裹進行分類，準確率高達90%，並能在1分半鐘內處理40個不同造型與尺寸的包裹。",
+          "why": "展示機器人在複雜物流場景中的實用自動化能力。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612010032.aspx",
+          "original_title": "AWS年度大會秀實體AI機器人 雙手翻轉包裹堪比物流員",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T02:06:05.000Z",
+          "tags": [
+            "機器人",
+            "實體AI",
+            "自動化"
+          ]
+        },
+        {
+          "title": "輝達財務長：出口管制未影響公司成長",
+          "summary": "輝達財務長表示，即便在美國商務部出口管制新規下，預估明年75%的營收成長在需求面並無疑慮，且未見AI資本支出見頂。",
+          "why": "影響科技產業資本支出趨勢與供應鏈規劃。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612020009.aspx",
+          "original_title": "輝達財務長：公司成長不受出口管制影響、未見AI支出見頂",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T20:02:35.000Z",
+          "tags": [
+            "AI晶片",
+            "資本支出",
+            "出口管制"
+          ]
+        },
+        {
+          "title": "台中中醫大附醫系統疑遭網攻 服務一度癱瘓",
+          "summary": "台中中國醫藥大學附設醫院醫療資訊系統疑似遭網路攻擊，導致掛號、看診及領藥服務一度癱瘓。專家提醒AI工具讓駭客發動攻擊速度大幅提升。",
+          "why": "突顯AI被濫用於網路攻擊的風險。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/838196",
+          "original_title": "台中中醫大附醫系統疑遭網攻 掛號看診、領藥一度癱瘓",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T12:32:50.000Z",
+          "tags": [
+            "資安",
+            "醫療",
+            "AI攻擊"
+          ]
+        },
+        {
+          "title": "AWS推出新開發工具強化AI代理協作與除錯",
+          "summary": "AWS在re:Invent 2026大會推出新版開發平台AWS Amplify、團隊協作功能Shared Kiro Crew，以及結合LLM與自動推理技術的除錯工具Project C2。",
+          "why": "提供開發者更高效能協作與自動化除錯的工具。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612010156.aspx",
+          "original_title": "AWS推3大開發新工具 強化AI代理協作與除錯",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T06:35:37.000Z",
+          "tags": [
+            "開發工具",
+            "AI代理",
+            "AWS"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "比亞迪收購法國廠 应对欧盟本地化生产要求",
+          "summary": "比亞迪正與英力士快速談判，收購法國漢巴赫工廠，最快明年1月達成協議，這將是比亞迪首次收購歐洲工廠。比亞迪計畫在2027年底前當地投產，以因應歐盟嚴格的本地生產要求，而法國政府高度關注如何保住約900個工作崗位。",
+          "why": "此舉將改變歐洲電動車供應鏈結構，並反映地緣政治因素對跨國製造業決策的直接影響。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/比亚迪首次收购欧洲工厂-与法国汉巴赫谈判进展迅速/a-80105458?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "比亚迪首次收购欧洲工厂 与法国汉巴赫谈判进展迅速",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T11:38:00.000Z",
+          "tags": [
+            "比亞迪",
+            "歐洲製造",
+            "電動車"
+          ]
+        },
+        {
+          "title": "路透：中國近期測試可攻擊衛星之新型太空武器",
+          "summary": "路透報導指出，中國近幾週在地球軌道測試一款新型太空武器，該武器具備攻擊其他衛星的能力，引發美國政府官員的警覺。",
+          "why": "太空軍事能力測試增加地區安全不確定性，可能影響衛星通訊與導航系統之穩定性。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612020006.aspx",
+          "original_title": "路透：中國10月測試新型太空武器 能攻擊其他衛星",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T18:47:27.000Z",
+          "tags": [
+            "太空武器",
+            "中美對峙"
+          ]
+        },
+        {
+          "title": "加國偵測到疑似AI輔助之政府網絡攻擊活動",
+          "summary": "加拿大政府檢測出其網路中出現未經授權的活動，初步調查顯示疑似涉及人工智慧工具的網絡攻擊。政府警告部分公共網站和服務可能因此被迫離線。",
+          "why": "AI技術被用於滲透政府基礎設施，凸顯自動化攻擊工具在關鍵基礎設施安全領域的實質威脅。",
+          "importance": 3,
+          "source_name": "NPR World",
+          "source_url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "original_title": "Canadian government detects suspected AI-assisted cyberattack",
+          "original_lang": "en",
+          "published_at": "2026-12-01T06:21:51.000Z",
+          "tags": [
+            "網路安全",
+            "人工智慧"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "田曉雯亞帕運藥檢未過 帕總稱誤食營養品",
+          "summary": "亞洲帕拉林匹克委員會公告台灣帕拉桌球選手田曉雯在名古屋亞帕運藥檢未過，兩面獎牌遭取消。中華帕拉林匹克總會解釋為選手誤食含禁藥成分的營養品，運動部則表示尊重處理結果。",
+          "why": "顯示頂級體育賽事中營養品成分管控仍具風險，對職業選手補給品選擇提出警示。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612010267.aspx",
+          "original_title": "田曉雯亞帕運藥檢未過獎牌取消 中華帕總：誤食禁藥成分營養品",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T09:44:38.000Z",
+          "tags": [
+            "藥檢",
+            "帕拉桌球",
+            "田曉雯"
+          ]
+        },
+        {
+          "title": "英女足以4比0勝烏克蘭 一腳踏入世足盃",
+          "summary": "英國女足在2027年女子世界盃預選附加賽對陣烏克蘭，主場以4比0獲勝，目前一腳已踏入決賽圈。該成績反映了球隊在長線資格賽制下的戰略執行狀況。",
+          "why": "女子足球賽事規模與商業價值持續擴展，影響相關體育產業與媒體版權佈局。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Have England made most of lengthy World Cup qualification?",
+          "original_lang": "en",
+          "published_at": "2026-12-01T21:38:17.000Z",
+          "tags": [
+            "女子足球",
+            "世界盃",
+            "英國"
+          ]
+        },
+        {
+          "title": "台桌球混合團體世盃 8比2贏羅馬尼亞",
+          "summary": "台灣隊在成都舉行的ITTF桌球混合團體世界盃預賽中，以8比2局數擊敗羅馬尼亞，取得第四勝。目前台灣隊預賽戰績為4勝1敗，積分9分。",
+          "why": "團隊賽事積分累積將直接影響後續對陣安排與晉級機率，反映球隊當下的競技狀態。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612010343.aspx",
+          "original_title": "桌球混合團體世界盃 台灣8比2扳倒羅馬尼亞第4勝入袋",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T13:42:28.000Z",
+          "tags": [
+            "桌球",
+            "世界盃",
+            "台灣隊"
+          ]
+        },
+        {
+          "title": "林郁婷WB盃5比0勝田裕 挺進金牌戰",
+          "summary": "在烏茲別克塔什干舉行的WB盃年終總決賽女子60公斤級四強戰中，台灣拳手林郁婷面對中國新秀田裕，以5比0獲勝並晉級金牌戰。",
+          "why": "展示頂尖拳手在跨國賽事中的統治力，對拳擊項目的人才培養與賽事商業化具有指標意義。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612010327.aspx",
+          "original_title": "林郁婷完勝中國新秀田裕 WB盃年終總決賽爭金",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T12:36:49.000Z",
+          "tags": [
+            "拳擊",
+            "林郁婷",
+            "WB盃"
+          ]
+        },
+        {
+          "title": "山林生活體驗展落幕 吸引近2萬人次",
+          "summary": "2026國際登山趨勢論壇暨山林生活沉浸式體驗展落幕，展期一個月內吸引近2萬人次參與。主管機關表示展覽結合山林資源與全民運動，成效良好。",
+          "why": "數據顯示戶外運動與文旅結合的體驗經濟潛力，為運動產業多元發展提供參考。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612010278.aspx",
+          "original_title": "山林生活沉浸式體驗展落幕 近2萬人次感受運動文化",
+          "original_lang": "zh",
+          "published_at": "2026-12-01T10:04:01.000Z",
+          "tags": [
+            "登山",
+            "體驗展",
+            "體育產業"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2996,
+    "kept": 29,
+    "jev_cost_usd": 0.005678,
+    "llm_cost_usd": 0.00121
+  }
+}
