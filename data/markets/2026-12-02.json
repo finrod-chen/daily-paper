@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T06:41:12.206+08:00",
+  "us_market_date": "2026-12-01",
+  "market_date": "2026-12-01",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/01 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 7,
+    "bear": 0,
+    "neutral": 5
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7404.2,
+      "change_pct": 0.8097,
+      "decimals": 2,
+      "call": "bull",
+      "net": 1.41,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "S&P 500 Trades Above a Key Technical Level",
+          "url": "https://finance.yahoo.com/m/0ea6f528-1f71-3a73-8661-df593767fac8/s%26p-500-trades-above-a-key.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "Wall Street's Ed Yardeni makes a strong S&P 500 call for 2027",
+          "url": "https://www.thestreet.com/investing/stocks/wall-streets-ed-yardeni-makes-a-strong-sp-500-call-for-2027?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.9,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24800.047,
+      "change_pct": 1.3106,
+      "decimals": 2,
+      "call": "bull",
+      "net": 1.001,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Update: Nasdaq, S&P 500 Extend Rally to Third Day as Tech Stocks Gain",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-extend-rally-212515530.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "美股收盤／AI股續彈、費半漲4.7%那斯達克升1.31%，標普500連三漲",
+          "url": "https://news.cnyes.com/news/id/6677653",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤 輝達等晶片股續反彈",
+          "url": "https://news.cnyes.com/news/id/6677098",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50935.33,
+      "change_pct": 0.2196,
+      "decimals": 2,
+      "call": "bull",
+      "net": 1.105,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Dow Jones Leader Home Depot, Ulta Beauty, Viking, Live Nation In Or Near Buy Zones",
+          "url": "https://finance.yahoo.com/m/35a977f5-2a9f-35ce-9a87-1352c718a61d/dow-jones-leader-home-depot%2C.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "Stocks Push Higher on Tech Strength and US Economic Optimism",
+          "url": "https://www.barchart.com/story/news/9081557/stocks-push-higher-on-tech-strength-and-us-economic-optimism?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.75,
+          "side": "long"
+        },
+        {
+          "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+          "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.7,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9883.186,
+      "change_pct": 4.7091,
+      "decimals": 2,
+      "call": "bull",
+      "net": 1.441,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "晶片股12月開局創近30年最佳！輝達、博通領軍整體市值暴增5000億美元",
+          "url": "https://news.cnyes.com/news/id/6677637",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤 輝達等晶片股續反彈",
+          "url": "https://news.cnyes.com/news/id/6677098",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "華爾街掃貨晶片股！輝達為何被留在貨架上？",
+          "url": "https://news.cnyes.com/news/id/6676360",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 41540.04,
+      "change_pct": 1.02,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.792,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股爆量小漲、投信加碼238億 三大法人同站多方買超257.31億元",
+          "url": "https://news.cnyes.com/news/id/6676938",
+          "source": "鉅亨",
+          "score": 1,
+          "side": "long"
+        },
+        {
+          "title": "外資還在狙擊台股？專家驚見「空單突破11萬口」：跌的時候空、反彈了也空",
+          "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E9%82%84%E5%9C%A8%E7%8B%99%E6%93%8A%E5%8F%B0%E8%82%A1-%E5%B0%88%E5%AE%B6%E9%A9%9A%E8%A6%8B-%E7%A9%BA%E5%96%AE%E7%AA%81%E7%A0%B411%E8%90%AC%E5%8F%A3-%E8%B7%8C%E7%9A%84%E6%99%82%E5%80%99%E7%A9%BA-%E5%8F%8D%E5%BD%88%E4%BA%86%E4%B9%9F%E7%A9%BA-165103780.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "skip"
+        },
+        {
+          "title": "三大法人齊買超257億元 外資連兩日回補現貨連買船票、續布期指空單",
+          "url": "https://news.cnyes.com/news/id/6677245",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 683.9,
+      "change_pct": 3.58,
+      "decimals": 2,
+      "call": "bull",
+      "net": 1.01,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股開盤〉電子股多點開花 指數一度漲逾900點站回42000點",
+          "url": "https://news.cnyes.com/news/id/6676636",
+          "source": "鉅亨",
+          "score": 0.79,
+          "side": "long"
+        },
+        {
+          "title": "年底作帳+紅包行情開跑、鎖定被錯殺的大成長飆股、光聖⊕、建榮⊕、華新科⊕、國巨",
+          "url": "https://news.cnyes.com/news/id/6677088",
+          "source": "鉅亨",
+          "score": 0.32,
+          "side": "long"
+        },
+        {
+          "title": "Vicor Stock Gets Major Hyper Scaler Patent License Deal",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/vicor-stock-gets-major-hyper-220935702.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.27,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1429.16,
+      "change_pct": 0.95,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.404,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈永豐金投資展望〉2027迎「MAIGA」時代！資金轉進ASIC與太空商機 標普500上看9000點",
+          "url": "https://news.cnyes.com/news/id/6677022",
+          "source": "鉅亨",
+          "score": 0.78,
+          "side": "skip"
+        },
+        {
+          "title": "〈台股盤後〉龍頭股推盤中千點漲點後收歛 收盤只漲420點台積電收平盤",
+          "url": "https://news.cnyes.com/news/id/6676898",
+          "source": "鉅亨",
+          "score": 0.78,
+          "side": "long"
+        },
+        {
+          "title": "明年訂單滿卻藏2028年隱憂！晶片股恐陷盤整 輝達、博通表現看AI金主支出",
+          "url": "https://news.cnyes.com/news/id/6676392",
+          "source": "鉅亨",
+          "score": 0.53,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:光電",
+      "kind": "sector",
+      "market": "TW",
+      "name": "光電",
+      "price": 60.67,
+      "change_pct": 3.48,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.157,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "友達ADR1日上漲0.19美元漲幅2.41%折台股26.65元",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%8B%E9%81%94adr1%E6%97%A5%E4%B8%8A%E6%BC%B20-19%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%852-41-%E6%8A%98%E5%8F%B0%E8%82%A126-65%E5%85%83-220143907.html",
+          "source": "Yahoo奇摩",
+          "score": 0.84,
+          "side": "skip"
+        },
+        {
+          "title": "〈台股盤後〉龍頭股推盤中千點漲點後收歛 收盤只漲420點台積電收平盤",
+          "url": "https://news.cnyes.com/news/id/6676898",
+          "source": "鉅亨",
+          "score": 0.48,
+          "side": "skip"
+        },
+        {
+          "title": "麗升能源擬收購維特克能源80%股權 擴大自持光電資產規模",
+          "url": "https://news.cnyes.com/news/id/6677253",
+          "source": "鉅亨",
+          "score": 0.23,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.924,
+      "change_pct": -0.1913,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.155,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股連4紅 新台幣微升0.3分收32.943元",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%80%A34%E7%B4%85-%E6%96%B0%E5%8F%B0%E5%B9%A3%E5%BE%AE%E5%8D%870-3%E5%88%86%E6%94%B632-943%E5%85%83-105333904.html",
+          "source": "Yahoo奇摩",
+          "score": 0.96,
+          "side": "skip"
+        },
+        {
+          "title": "美元兌日元穩守159高檔 匯市聚焦美國數據與央行會議",
+          "url": "https://news.cnyes.com/news/id/6676943",
+          "source": "鉅亨",
+          "score": 0.48,
+          "side": "skip"
+        },
+        {
+          "title": "Fed明年恐再升息！多家機構押注1月動手 花旗逆勢估降3碼",
+          "url": "https://news.cnyes.com/news/id/6677402",
+          "source": "鉅亨",
+          "score": 0.46,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2025,
+      "change_pct": -2.0476,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9481,
+      "change_pct": 0.0384,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.79,
+      "change_pct": 2.1025,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.051,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "歐元區11月通膨降至3.7% 5個月來首次放緩",
+          "url": "https://news.cnyes.com/news/id/6677304",
+          "source": "鉅亨",
+          "score": 0.44,
+          "side": "short"
+        }
+      ]
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 523,
+    "long": {
+      "n": 212,
+      "hit": 124,
+      "avg": 0.5968
+    },
+    "short": {
+      "n": 89,
+      "hit": 38,
+      "avg": -0.9363
+    },
+    "skip": {
+      "n": 222,
+      "hit": 22
+    },
+    "base": {
+      "n": 523,
+      "hit": 305,
+      "avg": 0.5976
+    },
+    "kinds": {
+      "us": {
+        "n": 203,
+        "hit": 72
+      },
+      "index": {
+        "n": 66,
+        "hit": 28
+      },
+      "sector": {
+        "n": 173,
+        "hit": 52
+      },
+      "fx": {
+        "n": 81,
+        "hit": 32
+      }
+    },
+    "tokens": 433987,
+    "usd": 0.013
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
