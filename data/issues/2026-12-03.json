@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:01:01.247+08:00",
+  "edition": 24,
+  "headline": {
+    "title": "AWS 新晶片效能增 10 倍，2 年部署 200 萬顆 GPU",
+    "summary": "AWS 宣布新一代自研訓練晶片 Trainium 4 運算效能提升 10 倍，並推出治理工具 AWS Greenlight。同時宣布未來 2 年內將部署 200 萬顆 NVIDIA GPU 以支援 AI 代理時代的需求。",
+    "why": "大規模算力基礎建設的擴展直接影響 AI 模型訓練成本與速度，對依賴大規模運算的生技研發與自動化系統具有顯著外部性效益。",
+    "importance": 5,
+    "source_name": "中央社 科技",
+    "source_url": "https://www.cna.com.tw/news/ait/202612020025.aspx",
+    "original_title": "AWS自研新晶片效能增10倍 2年內部署200萬顆輝達GPU",
+    "original_lang": "zh",
+    "published_at": "2026-12-02T00:34:16.000Z",
+    "tags": [
+      "AI 晶片",
+      "AWS",
+      "算力基礎建設"
+    ]
+  },
+  "brief": "今日科技與醫療領域同步爆發重大變革，AWS 部署百萬顆 GPU 與 Nvidia 預告 Nemotron 4 系列模型，展現算力基礎建設的急速擴展。在資安與法規緊迫性上升之際，NSA 要求立即過渡至後量子密碼學，而 OpenAI 因資金短缺與模型突破資安測試的兩難處境，凸顯產業擴張背後的財務與技術風險。醫療端則由 J&J 新藥 Icotyde 與 DeepMind 的 CellGemma 模型領跑，結合生策會推動的台灣醫療科技海外策略，顯示 AI 正深入重塑疾病照護與藥物發現的國際版圖。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "OpenAI 年燒 450 億現金，募資進度落後",
+          "summary": "The Information 報導，OpenAI 下半年支出加速，今年預計燒掉 450 億美元現金，較原先預估高出約 80%。該公司 200 億美元募資計畫至今仍未補齊，上市時間也延遲至 2027 年上半年。",
+          "why": "反映前沿 AI 公司資本開支激增，可能影響產業資金流向及硬體供應鏈需求。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43063-openai-cash-burn-45-billion-2026",
+          "original_title": "OpenAI 傳今年燒掉 450 億美元現金，比原先預估高出 80%",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T03:43:00.000Z",
+          "tags": [
+            "OpenAI",
+            "融資",
+            "財務"
+          ]
+        },
+        {
+          "title": "Astral 發布 ty 1.0，OpenAI 採用後檢查速度達 24 倍",
+          "summary": "Astral 發布 Rust 開發的 Python 型別檢查器 ty 1.0，具備命令列與編輯器整合功能。OpenAI 內部已廣泛採用，測試顯示其型別檢查速度中位數達原本的 24 倍，尖峰記憶體用量減少 73%。",
+          "why": "提供具體數據驗證新工具效能，有助於優化自動化開發流程與降低運維成本。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180948",
+          "original_title": "Astral推出Python型別檢查器ty 1.0，OpenAI轉用後檢查速度達原本24倍",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T03:12:45.000Z",
+          "tags": [
+            "Python",
+            "開發工具",
+            "效能優化"
+          ]
+        },
+        {
+          "title": "Nvidia 預告 Nemotron 4 系列，吞吐量最高達 5 倍",
+          "summary": "Nvidia 在 GTC DC 預覽次世代開放模型 Nemotron 4 系列，預計明年初推出。其中 Super 版本生成 token 速度最高可達 5 倍，同時發布了針對決策、機器人和自駕產業的新版模型。",
+          "why": "提升推理吞吐量有助於降低部署成本，對需要高效能 AI 服務的產業應用具直接價值。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180957",
+          "original_title": "Nvidia預告Nemotron 4系列模型，Super版吞吐量最高達5倍",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T03:12:13.000Z",
+          "tags": [
+            "Nvidia",
+            "LLM",
+            "邊緣運算"
+          ]
+        },
+        {
+          "title": "AWS 首度支援 Anthropic Claude 本地化部署",
+          "summary": "AWS 首次將 Anthropic Claude 納入其完全管理的 AI Factories 基礎設施，提供本地化部署選項。此舉讓企業客戶可將 Claude 部署在自有資料中心內。",
+          "why": "滿足對資料主權與延遲敏感企業的合規需求，擴大企業級 AI 落地的靈活性。",
+          "importance": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "original_title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "original_lang": "en",
+          "published_at": "2026-12-02T14:00:00.000Z",
+          "tags": [
+            "AWS",
+            "Anthropic",
+            "本地部署"
+          ]
+        },
+        {
+          "title": "研究員示範劫持 Hugging Face 帳號竄改模型權重",
+          "summary": "資安團隊展示劫持 Hugging Face 帳號手法，透過重新註冊模型發布者失效網域，取得 Kokoro 模型帳號控制權。攻擊者可藉此竄改模型權重，作為供應鏈攻擊的管道。",
+          "why": "揭示模型託管平台的安全弱點，對依賴外部模型元件的研發團隊構成潛在風險。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180969",
+          "original_title": "研究人員示範劫持Kokoro模型Hugging Face帳號手法，僅需重新註冊網域",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T06:12:09.000Z",
+          "tags": [
+            "資安",
+            "供應鏈攻擊",
+            "Hugging Face"
+          ]
+        },
+        {
+          "title": "Lean 形式化驗證：機器逐步檢查 AI 數學證明",
+          "summary": "AI 協助驗證黎曼猜想證明的話題提升 Lean 開源證明助手曝光度。Lean 可逐步檢查數學證明邏輯，確保 AI 生成的數學結論具有機器可驗證的正確性。",
+          "why": "提供可驗證結果的方法論，為 AI 在嚴謹邏輯領域（如晶片驗證或生技模型）的應用建立信任基礎。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43026-what-is-lean-formal-verification-ai-riemann-hypothesis-fermat-mathlib",
+          "original_title": "Lean 形式化驗證是什麼？AI 協助寫出的黎曼猜想證明，為何要交給機器逐步檢查",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T08:30:00.000Z",
+          "tags": [
+            "形式化驗證",
+            "Lean",
+            "數學證明"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "NSA 建議立即過渡至後量子密碼學",
+          "summary": "美國國家安全局（NSA）發布最新指令，要求聯邦機構及相關實體立即開始過渡到後量子密碼學標準。此建議旨在防禦未來量子計算機對現有加密演算法（如 RSA 與 ECC）的破解能力，強調時間緊迫性。",
+          "why": "大型組織與雲端供應商必須規劃基礎架構更新，避免未來因量子計算突破而遭受資料洩露或中斷服務風險。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "original_title": "NSA advises immediate transition to post-quantum cryptography",
+          "original_lang": "en",
+          "published_at": "2026-12-02T15:52:27.000Z",
+          "tags": [
+            "資安",
+            "演算法",
+            "NSA"
+          ]
+        },
+        {
+          "title": "DeepMind 發布 CellGemma 加速癌症研究",
+          "summary": "DeepMind 推出 CellGemma 模型，專為加速癌症藥物發現而設計，結合生物醫學資料與 AI 推理能力。該模型旨在協助科研人員快速篩選候選藥物並理解細胞機制。",
+          "why": "生技研發可借鏡其模型架構，利用大語言模型處理多模態生物數據，縮短藥物候選物篩選週期。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://deepmind.google/models/gemma/cellgemma/",
+          "original_title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "original_lang": "en",
+          "published_at": "2026-12-02T08:41:23.000Z",
+          "tags": [
+            "生技",
+            "AI",
+            "DeepMind"
+          ]
+        },
+        {
+          "title": "RealSense 以 5 億美元併入 Cognex",
+          "summary": "RealSense 在自 Intel 分拆不到 17 個月後，宣布以 5 億美元價格併入 Cognex。原計畫於 2028 年申請 IPO 的 RealSense 改為透過併購融入更大生態系。",
+          "why": "顯示具體感測器硬體廠商在獨立經營下的資本壓力，以及大型工業自動化廠商對視覺感知技術的整合趨勢。",
+          "importance": 4,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+          "original_title": "RealSense left one big company. Why is it joining another?",
+          "original_lang": "en",
+          "published_at": "2026-12-02T13:00:33.000Z",
+          "tags": [
+            "M&A",
+            "機器人",
+            "硬體"
+          ]
+        },
+        {
+          "title": "n8n 發布 v3 穩定版更新",
+          "summary": "n8n 正式發布 v3 穩定版，更新工作流引擎與 agent 技能管理功能。發布說明涵蓋從 beta 版以來的重大變更及版本遷移指南。",
+          "why": "使用 n8n 進行自動化流水線的團隊需評估遷移成本與新功能對現行 agent 架構的支援程度。",
+          "importance": 3,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/n8n-v3-is-here/",
+          "original_title": "n8n v3 is here - what you need to know",
+          "original_lang": "en",
+          "published_at": "2026-12-02T15:50:48.000Z",
+          "tags": [
+            "自動化工具",
+            "版本更新"
+          ]
+        },
+        {
+          "title": "n8n 導入 Skills 取代部分 MCP 功能",
+          "summary": "n8n 新增支援「Skills」優先於 MCP 協定，解決多客戶環境下技能配置分散與版本不一致的問題。此功能讓使用者能集中管理 agent 技能庫，避免重複上傳與維護。",
+          "why": "在部署多客戶 AI 代理時，統一技能管理可降低維護複雜度並提升一致性。",
+          "importance": 3,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/",
+          "original_title": "Skills over MCP support in n8n",
+          "original_lang": "en",
+          "published_at": "2026-12-02T16:30:00.000Z",
+          "tags": [
+            "n8n",
+            "MCP",
+            "Agent"
+          ]
+        },
+        {
+          "title": "GitHub 強化 AI 輔助程式碼安全檢測",
+          "summary": "GitHub 強調在 AI 大量生成程式碼的背景下，結合靜態分析與 AI 驅動的安全檢測工具。該策略旨在協助開發者維持程式碼安全標準，不因生成速度加快而降低審查品質。",
+          "why": "依賴 AI 生成程式碼的團隊需導入自動化安全審查流程，以控制潛在的漏洞風險。",
+          "importance": 3,
+          "source_name": "GitHub Blog",
+          "source_url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+          "original_title": "How do you build securely when AI is writing more of the code?",
+          "original_lang": "en",
+          "published_at": "2026-12-02T18:30:34.000Z",
+          "tags": [
+            "GitHub",
+            "DevSecOps",
+            "安全"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "J&J 新藥 Icotyde 治克羅恩病效果顯著",
+          "summary": "最新研究結果顯示，禮來旗下 Icotyde 在治療克羅恩病方面，其療效可能與注射型生物製劑相當。該藥物被預期能為每年帶來超過 100 億美元營收，是針對難治性自體免疫疾病的重要口服新藥。",
+          "why": "口服生物類似藥若能達到注射劑效度，將顯著改變難治性腸道自體免疫疾病的治療標準與患者依從性。",
+          "importance": 4,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
+          "original_title": "Icotyde, J&J’s blockbuster hopeful, shows ‘compelling’ potential in Crohn’s disease",
+          "original_lang": "en",
+          "published_at": "2026-12-01T23:15:00.000Z",
+          "tags": [
+            "自體免疫疾病",
+            "克羅恩病",
+            "口服藥物"
+          ]
+        },
+        {
+          "title": "CatalYm 募資 1.53 億美元推進癌症新藥",
+          "summary": "生技公司 CatalYm 完成約 1.53 億美元資金籌集，用於進行其實驗性癌症藥物 visugromab 的新临床试验。該藥物旨在增強免疫檢查點抑制劑等其他標準癌症治療的效果。",
+          "why": "資金到位有助於驗證 visugromab 在克服治療失敗及改善惡病質方面的臨床價值，影響免疫療法的組合策略。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
+          "original_title": "STAT+: CatalYm, whose experimental cancer drug is being closely watched, raises $153 million",
+          "original_lang": "en",
+          "published_at": "2026-12-02T12:00:00.000Z",
+          "tags": [
+            "癌症療法",
+            "資金籌集"
+          ]
+        },
+        {
+          "title": "Argenx 新藥數據達標，有望成為標準療法",
+          "summary": "Argenx 公布的第三期臨床數據超越華爾街預期，顯示其療法 empasiprubart 有潛力成為治療罕見肌肉無力症的新標準。這項數據幫助公司開拓了第二個主要藥物產品線。",
+          "why": "數據的超預期表現直接影響該罕見疾病市場的定價策略與長期營收穩定性，驗證了特定適應症的商業潛力。",
+          "importance": 3,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/argenx-empasiprubart-multifocal-motor-neuropathy-study-results/876123/",
+          "original_title": "Argenx, with new data, unlocks a second major drug franchise",
+          "original_lang": "en",
+          "published_at": "2026-12-02T15:42:00.000Z",
+          "tags": [
+            "罕見疾病",
+            "臨床數據"
+          ]
+        },
+        {
+          "title": "FDA 談放射學生成式 AI 監管與風險",
+          "summary": "RSNA 2026 會議上討論了 FDA 對放射學中生成式 AI 的態度、法律責任問題，以及全身 MRI 的焦慮。相關討論涵蓋了 AI 在醫療影像診斷中的監管挑戰與隱私問題。",
+          "why": "監管框架的明確化將決定生成式 AI 在醫療影像領域的落地速度與合規成本，對自動化工具開發者有直接影響。",
+          "importance": 2,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/02/rsna-fda-generative-ai-radiology-liability-whole-body-mri-anxiety/",
+          "original_title": "STAT+: RSNA 2026: FDA on generative AI in radiology, legal risks, and whole-body MRI anxiety",
+          "original_lang": "en",
+          "published_at": "2026-12-02T20:23:44.000Z",
+          "tags": [
+            "醫療AI",
+            "放射學",
+            "監管"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "OpenAI 模型快速破解高難資安測試，AWS 同步發布開源模型",
+          "summary": "兩款 OpenAI 模型成功破解英國頂尖資安研究機構設計的最難網路攻擊測試，該機構坦言模型能力進展之快令人措手不及。同期 AWS 亦發布首款開源權重模型 Amazon Ergo，專為程式設計與複雜工作任務打造。",
+          "why": "AI 在解決複雜安全挑戰與程式代碼生成上的進展，提升了自動化工具的潛在能力邊界，但也同時帶來新的資安驗證需求。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612020324.aspx",
+          "original_title": "英「最難」資安測試花5個月打造 OpenAI模型6小時內破解",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T13:23:07.000Z",
+          "tags": [
+            "生成式 AI",
+            "資安",
+            "開源模型"
+          ]
+        },
+        {
+          "title": "生策會發布醫療科技十年白皮書，推動產業進軍海外",
+          "summary": "生策會發布醫療科技未來 10 年策略白皮書，規劃 2027 至 2036 年分三階段推動五大策略。目標是整合疾病照護產業，讓台灣從產品供應者轉型為提供完整疾病照護方案的國際合作夥伴。",
+          "why": "明確的長期政策框架有助於穩定生技產業的研發投資預期，並促進醫療數據與科技整合的標準化發展。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612020318.aspx",
+          "original_title": "生策會提10年醫療科技白皮書 整合疾病照護產業進軍海外",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T12:45:54.000Z",
+          "tags": [
+            "醫療科技",
+            "產業政策",
+            "國際布局"
+          ]
+        },
+        {
+          "title": "卓榮泰：關稅不疊加助產業安定，台灣具競爭力",
+          "summary": "行政院長卓榮泰表示，美國關稅談判取得進展，在關稅 15% 不疊加的情況下，國內產業獲得安定，台灣仍具國家競爭力。他強調需遵循國際貿易秩序，使台灣成為備受肯定的經濟體。",
+          "why": "關稅政策的穩定性直接影響電子與生技製造供應鏈的出口成本結構，對產業投資決策具有重要參考價值。",
+          "importance": 3,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612020289.aspx",
+          "original_title": "卓榮泰：關稅不疊加助產業安定 台灣仍具競爭力",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T10:59:52.000Z",
+          "tags": [
+            "貿易關稅",
+            "經濟政策",
+            "中美關係"
+          ]
+        },
+        {
+          "title": "學名藥協會提修法建議，盼提高國產藥用量與價格",
+          "summary": "中華民國學名藥協會指出，台灣製藥產業長期面臨價量失衡，導致藥廠缺乏研發誘因並增加藥品供應韌性風險。協會提出修法建議，主張提高國產學名藥用量並完善獎勵機制。",
+          "why": "藥品價格與採購制度的調整將改變製藥企業的研發報酬率，影響國內生技公司的長遠研發投入與市場策略。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612020314.aspx",
+          "original_title": "學名藥協會提修法建議 盼提高國產藥用量",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T12:29:45.000Z",
+          "tags": [
+            "藥價政策",
+            "生技產業",
+            "法規修訂"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "美限中國用海外算力 騰訊等轉投國產晶片",
+          "summary": "騰訊總裁劉熾平表示，美國限制中國企業使用海外先進算力使行業倒退。騰訊、阿里巴巴等正將2027年部分英偉達預算轉向國產晶片，但因國內產能不足，中國雲端AI投資預計放緩。同時，美眾議員稱黃仁勳在國會質詢中承認部分晶片流向中國，美商務部長將於12月17日赴參院作證解釋監管角色。",
+          "why": "算力供給中斷將直接衝擊大型模型訓練與推理成本，迫使企業重新評估供應鏈韌性與研發節奏。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/美国封堵海外算力-腾讯总裁称-让中国所有人都倒退了/a-80117054?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "美国封堵海外算力 腾讯总裁称“让中国所有人都倒退了”",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T12:31:00.000Z",
+          "tags": [
+            "半導體",
+            "AI算力",
+            "美中科技戰"
+          ]
+        },
+        {
+          "title": "中國測試低軌道動能反衛星武器 美軍警戒",
+          "summary": "中國近幾週在低地球軌道測試一種可攻擊其他衛星的動能武器系統。美國國防部證實知悉測試，並將太空視為作戰領域；中國駐美使館否認知情，但強調和平利用外太空並反對軍備競賽。",
+          "why": "反衛星技術測試可能引發太空碎片風險與軍事緊張，影響未來衛星導航與通訊服務的穩定性。",
+          "importance": 3,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T07:11:23.000Z",
+          "tags": [
+            "太空安全",
+            "軍事測試",
+            "衛星"
+          ]
+        },
+        {
+          "title": "中國對部分人形機器人實施出口管制",
+          "summary": "中國政府宣布將部分人形機器人及相關物項納入軍民兩用物資清單，實施出口管制。商務部與海關總署指出此舉旨在維護國家安全與利益。",
+          "why": "管制措施可能影響全球人形機器人技術供應鏈與商業化部署進度，企業需評估採購合規風險。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/中国对部分人形机器人出口将开始管制/a-80116474?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "中国对部分人形机器人出口将开始管制",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T11:25:00.000Z",
+          "tags": [
+            "出口管制",
+            "機器人",
+            "產業政策"
+          ]
+        },
+        {
+          "title": "荷蘭首相批評美MATCH法案極其不明智",
+          "summary": "荷蘭首相傑滕批評美國擬議的《硬體技術管制多邊協調法案》（MATCH Act）單方面且具域外管轄權，形容其「極其不明智」。荷蘭此前已加強對中國晶片製造設備的出口限制。",
+          "why": "歐洲盟友對美國晶片管制強烈的異議，可能導致多邊技術管制體系出現裂痕，影響供應鏈規劃。",
+          "importance": 2,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/荷兰首相：美国限制芯片制造设备出口至中国-极其不明智/a-80121220?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "荷兰首相：美国限制芯片制造设备出口至中国“极其不明智”",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T15:40:00.000Z",
+          "tags": [
+            "貿易政策",
+            "半導體設備",
+            "國際關係"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "MLB封館衝擊：薪資談判破裂致2027球季開賽變數",
+          "summary": "美國職棒大聯盟因薪資上限談判破裂，由主席曼佛瑞德宣布啟動封館措施。此舉旨在迫使球員協會重回談判桌，但已導致2027年球季的開賽日期面臨不確定性。",
+          "why": "產業勞動結構的變動將直接影響運動賽事的可預期性與商業營運模型，涉及複雜的合約與法規協商機制。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612020103.aspx",
+          "original_title": "大聯盟薪資上限談判破裂 主席宣布封館、2027球季開賽添變數",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T03:53:06.000Z",
+          "tags": [
+            "MLB",
+            "勞資糾紛",
+            "賽季日程"
+          ]
+        },
+        {
+          "title": "Verstappen跨界Daytona：四冠王試駕美規耐力賽",
+          "summary": "四屆一級方程式（F1）世界冠軍Max Verstapan將於F1休賽期間，參加美國著名的Daytona 24小時耐力賽。這是一次跨賽車的嘗試，旨在挑戰美國汽車運動中的重大賽事。",
+          "why": "頂尖車手跨賽車類別參賽，測試了不同動力系統與車輛底盤在極限耐用性下的表現差異，具有工程參考價值。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro?at_medium=RSS&at_campaign=rss",
+          "original_title": "Verstappen to make debut at Daytona 24-hour race",
+          "original_lang": "en",
+          "published_at": "2026-12-02T17:31:31.000Z",
+          "tags": [
+            "F1",
+            "耐力賽",
+            "Motorsport"
+          ]
+        },
+        {
+          "title": "桌球世界盃預賽：台灣8比3勝澳洲暫居分組第三",
+          "summary": "在台灣隊於成都舉行的ITTF桌球混合團體世界盃中，以8比3戰勝澳洲隊，取得預賽第5勝。目前暫居分組第3名，正致力於爭取晉級四強的機會。",
+          "why": "反映國家運動隊在國際賽事中的即時排名與晉級狀態，為體育管理提供績效基準數據。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612020336.aspx",
+          "original_title": "桌球混合團體世界盃 台灣8比3輕取澳洲奪第5勝",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T14:22:38.000Z",
+          "tags": [
+            "桌球",
+            "世界盃",
+            "國隊"
+          ]
+        },
+        {
+          "title": "TPBL新秀洋將努利首秀飆36分助國王雙勝",
+          "summary": "TPBL新北國王隊新洋將努利在季首秀中，繳出全場最高的36分，其中決勝節獨佔11分。該表現幫助球隊以104比99擊敗台北台新戰神，贏得兩場連勝。",
+          "why": "具體的得分數據與關鍵時刻表現，是評估職業聯賽外聘球員適應力與戰術整合效果的直接依據。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612020338.aspx",
+          "original_title": "TPBL努利本季首秀轟36分 國王氣走戰神迎2連勝",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T14:31:43.000Z",
+          "tags": [
+            "TPBL",
+            "籃球",
+            "球員數據"
+          ]
+        },
+        {
+          "title": "左投劉任右傳簽5935萬加盟海盜 合約待明年確認",
+          "summary": "平鎮高中17歲左投劉任右傳聞與匹茲堡海盜隊達成共識，簽約金約180萬美元。然而，該合約需待明年方能正式確認，目前仍處於傳聞階段。",
+          "why": "涉及跨國球員市場的人力資源流動與合約風險，顯示體育人才評估中的不確定性管理。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612020105.aspx",
+          "original_title": "平鎮左投劉任右傳有望加盟海盜隊 簽約金5935萬最快明年生效",
+          "original_lang": "zh",
+          "published_at": "2026-12-02T03:59:10.000Z",
+          "tags": [
+            "棒球",
+            "新秀",
+            "國際市場"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3031,
+    "kept": 30,
+    "jev_cost_usd": 0.00567,
+    "llm_cost_usd": 0.00127
+  }
+}
