@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:41:13.815+08:00",
+  "us_market_date": "2026-12-03",
+  "market_date": "2026-12-03",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/03 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 3,
+    "bear": 1,
+    "neutral": 8
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7405.98,
+      "change_pct": 0.0638,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.315,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "What the S&P 500’s Midday Comeback Says About This Market",
+          "url": "https://finance.yahoo.com/m/f5af252e-7243-3b58-94c9-bd671a989516/what-the-s%26p-500%E2%80%99s-midday.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "The Average S&P 500 Stock Is Up 6% This Quarter. The Index Is Down. These Are the Best and Worst Performers",
+          "url": "https://www.fool.com/investing/2026/12/03/the-average-s-and-p-500-stock-is-up-6-this-quarter-the-index-is-down-these-are-the-best-and-worst-performers/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-strategy-stock-crashes-15-as-bitcoin-tumbles-and-new-risks-emerge/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.34,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24773.02,
+      "change_pct": 0.3403,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.316,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "美股收盤／輝達跌0.8%、費半逆勢漲3.9%資安三強飆逾13%，道瓊跌百點",
+          "url": "https://news.cnyes.com/news/id/6679951",
+          "source": "鉅亨",
+          "score": 0.88,
+          "side": "short"
+        },
+        {
+          "title": "美股開盤／道瓊跌逾280點Salesforce重挫逾10%，輝達跌1.8%",
+          "url": "https://news.cnyes.com/news/id/6679769",
+          "source": "鉅亨",
+          "score": 0.87,
+          "side": "short"
+        },
+        {
+          "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.77,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 51156.87,
+      "change_pct": -0.196,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.041,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-aapl-one-most-213149137.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "JPMorgan (JPM) Has Been Hard to Ignore as Hedge Funds Remained Keen on Dow Jones Stocks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-jpm-hard-ignore-hedge-213029090.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "5 Best Dow Jones Stocks To Buy Right Now",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-dow-jones-stocks-212611649.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 10002.294,
+      "change_pct": 3.9005,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.012,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
+          "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "美股收盤／輝達跌0.8%、費半逆勢漲3.9%資安三強飆逾13%，道瓊跌百點",
+          "url": "https://news.cnyes.com/news/id/6679951",
+          "source": "鉅亨",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "〈美股盤後〉比特幣暴跌 資安股狂飆 費半大漲3.9%重返萬點 道瓊終結七連紅",
+          "url": "https://news.cnyes.com/news/id/6679902",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 42043.09,
+      "change_pct": 1.92,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.205,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "終於放下屠刀！外資大舉回補台股363億 專家鬆口氣：大家好像都回來了",
+          "url": "https://tw.news.yahoo.com/%E7%B5%82%E6%96%BC%E6%94%BE%E4%B8%8B%E5%B1%A0%E5%88%80-%E5%A4%96%E8%B3%87%E5%A4%A7%E8%88%89%E5%9B%9E%E8%A3%9C%E5%8F%B0%E8%82%A1363%E5%84%84-%E5%B0%88%E5%AE%B6%E9%AC%86%E5%8F%A3%E6%B0%A3-%E5%A4%A7%E5%AE%B6%E5%A5%BD%E5%83%8F%E9%83%BD%E5%9B%9E%E4%BE%86%E4%BA%86-163045065.html",
+          "source": "Yahoo奇摩",
+          "score": 1,
+          "side": "long"
+        },
+        {
+          "title": "外資狂掃00406A逾26萬張！台股強彈791點收復4萬2 主動式ETF、友達、長榮…「國家隊趁勢倒貨」名單曝",
+          "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%87%E7%8B%82%E6%8E%8300406a%E9%80%BE26%E8%90%AC%E5%BC%B5-%E5%8F%B0%E8%82%A1%E5%BC%B7%E5%BD%88791%E9%BB%9E%E6%94%B6%E5%BE%A94%E8%90%AC2-%E4%B8%BB%E5%8B%95%E5%BC%8Fetf-%E5%8F%8B%E9%81%94-%E9%95%B7%E6%A6%AE-115819603.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "外資現貨買超363億元、期貨也作多 大盤收盤站上42K大關",
+          "url": "https://news.cnyes.com/news/id/6679347",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 715.5,
+      "change_pct": 7.52,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.626,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "《價值型投資 最新產業研究報告》欣興 (3037-TW) 大尺寸載板需求走強，光復二廠接續擴產",
+          "url": "https://news.cnyes.com/news/id/6679086",
+          "source": "鉅亨",
+          "score": 0.9,
+          "side": "long"
+        },
+        {
+          "title": "〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點",
+          "url": "https://news.cnyes.com/news/id/6678935",
+          "source": "鉅亨",
+          "score": 0.88,
+          "side": "long"
+        },
+        {
+          "title": "〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關",
+          "url": "https://news.cnyes.com/news/id/6679219",
+          "source": "鉅亨",
+          "score": 0.66,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1444.45,
+      "change_pct": 0.88,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.257,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點",
+          "url": "https://news.cnyes.com/news/id/6678935",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "今晚兩大驚喜AI新主流即將引爆？",
+          "url": "https://news.cnyes.com/news/id/6679399",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "long"
+        },
+        {
+          "title": "愛立信攜手聯發科技、T-Mobile 完成全球首例跨供應商Pre-6G聯合實地測試",
+          "url": "https://news.cnyes.com/news/id/6679013",
+          "source": "鉅亨",
+          "score": 0.68,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 387.39,
+      "change_pct": 4.14,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.276,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點",
+          "url": "https://news.cnyes.com/news/id/6678935",
+          "source": "鉅亨",
+          "score": 0.81,
+          "side": "long"
+        },
+        {
+          "title": "鴻海研究院攜手美伊利諾大學香檳分校 合作前瞻技術研究與人才佈局",
+          "url": "https://news.cnyes.com/news/id/6679440",
+          "source": "鉅亨",
+          "score": 0.78,
+          "side": "long"
+        },
+        {
+          "title": "華碩攜手北榮打造臨床代理式AI平台 智慧醫療落地逾百家院所、進軍東南亞",
+          "url": "https://news.cnyes.com/news/id/6674122",
+          "source": "鉅亨",
+          "score": 0.46,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.919,
+      "change_pct": 0.0547,
+      "decimals": 4,
+      "call": "bull",
+      "net": 0.44,
+      "news_count": 4,
+      "fx_hint": "外幣偏強／台幣偏貶",
+      "news": [
+        {
+          "title": "台股攻高帶動熱錢回流 新台幣翻升收32.946元",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%94%BB%E9%AB%98%E5%B8%B6%E5%8B%95%E7%86%B1%E9%8C%A2%E5%9B%9E%E6%B5%81-%E6%96%B0%E5%8F%B0%E5%B9%A3%E7%BF%BB%E5%8D%87%E6%94%B632-946%E5%85%83-105002730.html",
+          "source": "Yahoo奇摩",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "升息預期與強勁數據推動 美元指數創20個月新高 日元面臨干預警戒",
+          "url": "https://news.cnyes.com/news/id/6679244",
+          "source": "鉅亨",
+          "score": 0.43,
+          "side": "long"
+        },
+        {
+          "title": "美實質利率接近零！分析師警告：市場低估Fed後續緊縮空間 AI牛市面臨折現壓力",
+          "url": "https://news.cnyes.com/news/id/6678882",
+          "source": "鉅亨",
+          "score": 0.4,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2025,
+      "change_pct": -1.0844,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.083,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "【遠東商銀】干預疑慮升溫，日圓貶勢卻步",
+          "url": "https://news.cnyes.com/news/id/6666137",
+          "source": "鉅亨",
+          "score": 0.29,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9474,
+      "change_pct": -0.1231,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.649,
+      "change_pct": -0.2216,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 592,
+    "long": {
+      "n": 234,
+      "hit": 131,
+      "avg": 0.5099
+    },
+    "short": {
+      "n": 98,
+      "hit": 38,
+      "avg": -1.0608
+    },
+    "skip": {
+      "n": 260,
+      "hit": 25
+    },
+    "base": {
+      "n": 592,
+      "hit": 338,
+      "avg": 0.6024
+    },
+    "kinds": {
+      "us": {
+        "n": 233,
+        "hit": 78
+      },
+      "index": {
+        "n": 74,
+        "hit": 29
+      },
+      "sector": {
+        "n": 193,
+        "hit": 55
+      },
+      "fx": {
+        "n": 92,
+        "hit": 32
+      }
+    },
+    "tokens": 490983,
+    "usd": 0.0147
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
