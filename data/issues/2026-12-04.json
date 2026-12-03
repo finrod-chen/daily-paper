@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:01:17.211+08:00",
+  "edition": 25,
+  "headline": {
+    "title": "AWS：AI代理使漏洞暴露時間縮短至87秒",
+    "summary": "亞馬遜網路服務（AWS）指出，系統漏洞被外部掃描鎖定的平均時間已從19.5小時降至107分鐘，最快紀錄僅需87秒。AI技術普及正使駭客發動攻擊的速度急劇壓縮，資安攻防進入自動化與高速化階段。",
+    "why": "企業資安漏洞揭露窗口大幅縮短，迫使開發與營運團隊必須建立自動化偵測與即時修復機制，否則將面臨更高的被入侵風險。",
+    "importance": 5,
+    "source_name": "中央社 科技",
+    "source_url": "https://www.cna.com.tw/news/ait/202612030118.aspx",
+    "original_title": "AI代理加速資安攻防 駭客鎖定漏洞最快僅87秒",
+    "original_lang": "zh",
+    "published_at": "2026-12-03T04:42:25.000Z",
+    "tags": [
+      "AI",
+      "資安",
+      "雲端"
+    ]
+  },
+  "brief": "AI 自動化攻擊將漏洞暴露時間壓縮至87 秒，且 Perplexity 曾於13 分鐘內面臨4.8 萬次請求的自主代理攻擊，顯示資安威脅正急速高速化。在此背景下，OpenAI 今年預估耗資450 億美元，並伴隨巨頭遷移後量子加密導致比特幣跌破5.2 萬美元，凸顯技術革新與資本流動的劇烈變動。同時，AWS 指出企業 AI 代理卡關主因在於缺乏語意而非資料，並推出 Greenlight 服務以驗證 AI 政策，試圖解決技術落地的實質瓶頸。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "巨頭宣布遷移後量子加密，比特幣跌破5.2萬美元",
+          "summary": "多家科技巨頭宣布遵循政府指引遷移後量子加密系統，引發比特幣價格下跌至52,000美元，創兩年新低。市場對AI安全風險及加密貨幣長期安全性的擔憂成為主要觸發因素。",
+          "why": "顯示AI與量子運算對現有金融基礎設施的衝擊已實質影響資產定價。",
+          "importance": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+          "original_title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+          "original_lang": "en",
+          "published_at": "2026-12-03T15:16:24.000Z",
+          "tags": [
+            "金融",
+            "資安",
+            "加密貨幣"
+          ]
+        },
+        {
+          "title": "Perplexity遭自主AI代理攻擊，13分鐘內4.8萬次請求",
+          "summary": "Perplexity揭露遭自主AI代理攻擊，駭客使用開源框架Cairn持續探測基礎設施，試圖竊取雲端憑證。攻擊流量於11月2日高峰時13分鐘內發出約4.8萬次請求，最終未得逞。",
+          "why": "揭示自主AI代理在網路攻擊中的實際應用風險與防禦挑戰。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/180999",
+          "original_title": "AI公司Perplexity遭遇AI自主攻擊，駭客企圖竊取雲端憑證",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T03:12:05.000Z",
+          "tags": [
+            "AI資安",
+            "基礎設施",
+            "攻擊事件"
+          ]
+        },
+        {
+          "title": "AWS推出Greenlight，將企業規範轉為可驗證AI政策",
+          "summary": "AWS推出Greenlight預覽版服務，可將企業規範轉為可驗證的AI代理人行為政策。透過數學邏輯檢查政策衝突，並由獨立引擎阻擋違規操作，減少人工審核負擔。",
+          "why": "提供企業在導入AI代理人時具體的合規與風險控制技術方案。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181002",
+          "original_title": "AWS推出Greenlight，將企業規範轉為可驗證的AI代理人行為政策",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T06:12:46.000Z",
+          "tags": [
+            "AWS",
+            "AI治理",
+            "自動化"
+          ]
+        },
+        {
+          "title": "Gemini 4 Live音訊延遲0.39秒，12月登陸智慧眼鏡",
+          "summary": "Google發表Gemini 4 Live與Live Translate，音訊延遲降至0.39秒，翻譯模型支援逾70種語言。該功能將於12月10日上市的智慧眼鏡上應用。",
+          "why": "低延遲音訊處理與即時翻譯技術的進展，提升可穿戴裝置的實用性。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43085-gemini-4-live-translate-0-39-second-latency-70-languages-eyewear-december-10",
+          "original_title": "Gemini 4 Live 與 Live Translate 登場，首次音訊延遲降到 0.39 秒，12 月 10 日眼鏡也會用上",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T06:29:00.000Z",
+          "tags": [
+            "Google",
+            "多模態AI",
+            "硬體整合"
+          ]
+        },
+        {
+          "title": "OpenAI今年燒錢預估達450億美元，明年營收看1,050億",
+          "summary": "據報導，OpenAI今年預計燒掉約450億美元現金，較2月預估高出約八成。同時預期明年營收將大增至約1,050億美元。",
+          "why": "反映大型AI模型研發與運維成本的結構性壓力及商業化預期。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43078-openai-cash-burn-45-billion-2026-revenue-105-billion-next-year-the-information",
+          "original_title": "傳 OpenAI 今年燒錢將達 450 億美元，較 2 月預估高出約 8 成",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T04:54:00.000Z",
+          "tags": [
+            "OpenAI",
+            "財務",
+            "AI產業"
+          ]
+        },
+        {
+          "title": "GitHub Actions新制生效，高權限PR工作流程須明確授權",
+          "summary": "GitHub自12月2日起實施新安全政策，預設封鎖未設定適用事件政策之公開儲存庫中由pull_request_target觸發的工作流程。管理者需透過政策明確允許執行，以降低惡意程式碼執行風險。",
+          "why": "強化軟體供應鏈安全，防止外部惡意貢獻滲透至高權限環境。",
+          "importance": 2,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181006",
+          "original_title": "GitHub Actions安全新制生效，公開儲存庫高權限PR工作流程須明確授權",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T06:12:27.000Z",
+          "tags": [
+            "GitHub",
+            "資安",
+            "開發者工具"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "e-con 推出 Darsi Ultra 邊緣 AI 運算平台",
+          "summary": "e-con Systems 推出 Darsi Ultra 邊緣 AI 運算平台。該平台針對即時 AI 視覺應用的需求，強化了高 AI 運算效能與多鏡頭處理能力。",
+          "why": "強化邊緣運算與多鏡頭處理，有助於解決即時 AI 視覺系統在資料吞吐與低延遲處理上的硬體瓶頸。",
+          "importance": 3,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+          "original_title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+          "original_lang": "en",
+          "published_at": "2026-12-03T20:12:30.000Z",
+          "tags": [
+            "邊緣AI",
+            "工業視覺",
+            "硬體"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "醫院生成式 AI 使用量激增，FDA 加強放射科監管",
+          "summary": "統計顯示醫療機構對生成式 AI 的使用量急速增長。此外，FDA 正針對放射科 AI 的監管框架進行調整，OpenAI 也更新了 ChatGPT 在健康應用中的隱私保護機制。",
+          "why": "反映 AI 在臨床工作流滲透率提升及監管標準具體化的趨勢。",
+          "importance": 4,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/",
+          "original_title": "STAT+: Hospital use of generative AI explodes, data show",
+          "original_lang": "en",
+          "published_at": "2026-12-03T16:25:47.000Z",
+          "tags": [
+            "生成式AI",
+            "醫療監管",
+            "FDA"
+          ]
+        },
+        {
+          "title": "Biogen 狼瘡藥 litifilimab 後期試驗結果不一",
+          "summary": "Biogen 的狼瘡藥物 litifilimab 在後期臨床試驗中結果不一，未達系統性紅斑性狼瘡（SLE）的主要終點，但在皮膚型狼瘡中顯示有效性。分析師認為皮膚型狼瘡仍具可觀市場規模。",
+          "why": "顯示免疫學領域針對特定亞型開發藥物在臨床上面臨的挑戰與市場定位調整。",
+          "importance": 3,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+          "original_title": "Biogen’s closely watched lupus drug delivers mixed results in late-stage trials",
+          "original_lang": "en",
+          "published_at": "2026-12-03T15:57:00.000Z",
+          "tags": [
+            "自體免疫",
+            "藥物開發",
+            "Biogen"
+          ]
+        },
+        {
+          "title": "專家質疑 ImmunityBio 腦瘤存活數據的可靠性",
+          "summary": "ImmunityBio 大股東 Patrick Soon-Shiong 博士提出的腦瘤治療理論，其背後的存活數據經仔細檢視後顯示存在脆弱性，引發對該公司癌症治療數據可信度的質疑。",
+          "why": "突顯了審視創新的腫瘤學研究數據品質與統計方法對評估新療法的重要性。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/03/immunitybio-patrick-soon-shiong-cancer-therapy-trial/",
+          "original_title": "STAT+: The fragility of ImmunityBio’s brain tumor survival data",
+          "original_lang": "en",
+          "published_at": "2026-12-03T11:30:00.000Z",
+          "tags": [
+            "腫瘤學",
+            "數據品質",
+            "ImmunityBio"
+          ]
+        },
+        {
+          "title": "GSK 測試 Shingrix 疫苗是否能降低心血管風險",
+          "summary": "葛蘭素史克（GSK）啟動三期臨床試驗，評估其 blockbuster 帶狀皰疹疫苗 Shingrix 是否能同時降低中風與心肌梗塞的風險。",
+          "why": "探索疫苗對非感染性疾病（如心血管疾病）的預防性影響，擴大疫苗學研究範圍。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
+          "original_title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
+          "original_lang": "en",
+          "published_at": "2026-12-03T13:15:43.000Z",
+          "tags": [
+            "疫苗",
+            "心血管疾病",
+            "GSK"
+          ]
+        },
+        {
+          "title": "實驗室胚胎模型與人類胚胎存在顯著分子差異",
+          "summary": "研究團隊建立早期人類發展的分子地圖，發現實驗室培養的類胚胎模型與真實人類胚胎存在顯著差異。此發現有助於開發更精準的模型，並解決生殖與懷孕早期的未解之謎。",
+          "why": "提供量化數據以評估實驗室模型在模擬人類發展過程中的精確度限制。",
+          "importance": 2,
+          "source_name": "ScienceDaily Biotechnology",
+          "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+          "original_title": "Lab-grown human embryo models have a surprising problem",
+          "original_lang": "en",
+          "published_at": "2026-12-03T08:18:01.000Z",
+          "tags": [
+            "胚胎學",
+            "再生醫學",
+            "模型生物"
+          ]
+        },
+        {
+          "title": "股東要求製藥廠披露新藥研發支出定價依據",
+          "summary": "機構投資人提交股東提案，要求主要製藥廠披露如何決定新上市藥物的研發支出。制药公司則主張研發支出可證明高藥價的合理性。",
+          "why": "增強製藥產業財務透明度，對研發成本結構與藥品定價策略產生長期影響。",
+          "importance": 2,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/pharmalot/2026/12/03/pharma-companies-face-shareholder-proposals-to-disclose-rnd-spending-for-justifying-prices/",
+          "original_title": "STAT+: Pharma companies say R&D spending justifies high drug prices. Shareholders are pressing to see the evidence",
+          "original_lang": "en",
+          "published_at": "2026-12-03T19:38:50.000Z",
+          "tags": [
+            "投資治理",
+            "藥品定價",
+            "研發支出"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "AWS：企業AI代理卡關主因是缺語意非資料",
+          "summary": "AWS副總裁指出，企業推動AI代理時常卡關，關鍵問題不在於缺乏資料，而在於缺乏讓AI理解業務邏輯的語意與情境。此觀點揭示了從資料擁有到資料可用的實質瓶頸。",
+          "why": "協助技術主管重新評估資料準備策略，從單純匯集數據轉向構建具備業務邏輯與情境語意的知識架構，以提升AI工具的實際落地效果。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612030027.aspx",
+          "original_title": "企業推AI代理卡關 AWS副總裁：關鍵是缺語意而非資料",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T00:40:08.000Z",
+          "tags": [
+            "AI",
+            "工程實踐",
+            "數據"
+          ]
+        },
+        {
+          "title": "健保癌症新藥基金明年再注60億",
+          "summary": "政府透過公務預算挹注癌症新藥基金，兩年投入百億元，明年規劃再投入60億元，以確保癌症新藥給付不排擠其他病友的健保資源。多項健保用藥新制於12月1日上路。",
+          "why": "穩定的資金挹注直接影響生技藥廠的市場規模與研發投資回報預期，降低新藥上市後的醫療支付不確定性。",
+          "importance": 4,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612030254.aspx",
+          "original_title": "健保擴大癌症用藥給付 賴總統：明年再挹注60億元",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T10:07:26.000Z",
+          "tags": [
+            "生技醫療",
+            "健保",
+            "政策"
+          ]
+        },
+        {
+          "title": "科技巨頭呼籲緊急升級後量子密碼學",
+          "summary": "多家美國科技公司罕見發出共同呼籲，敦促各機構緊急採用「後量子密碼學」以應對AI新發現帶來的威脅。美國安局亦示警，指出當前加密技術面臨的潛在風險。",
+          "why": "後量子加密的遷移涉及核心基礎架構重構，對從事系統整合與數據保護的團隊而言，屬於必須提前規劃的長期技術債務。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612030260.aspx",
+          "original_title": "科技巨頭聯名疾呼升級加密技術 美國安局示警AI新發現構成威脅",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T10:25:39.000Z",
+          "tags": [
+            "資安",
+            "加密技術",
+            "AI"
+          ]
+        },
+        {
+          "title": "矽谷峰會顯示人形機器人產業未降溫",
+          "summary": "矽谷人形機器人峰會顯示產業無降溫跡象，特斯拉展示了最新的Optimus。觀察到美國製造業抬頭，且美國對外國生產的先進機器人設備限制進口，已對中國廠商產生衝擊。",
+          "why": "供應鏈的地緣政治風險與技術競爭加劇，可能影響自動化設備的採購成本與供應鏈穩定性，需納入產線規劃考量。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612030152.aspx",
+          "original_title": "矽谷人形機器人峰會 美國製造崛起、中企受衝擊浮現",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T06:22:41.000Z",
+          "tags": [
+            "機器人",
+            "製造業",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "凱基金預估台明年經濟成長率逾6%",
+          "summary": "凱基金指出AI產業基本面未變，近期波動主因政策與資本市場因素。該機構預估台灣明年經濟成長率有望逾6%，且預期央行年底若有動作將為升息半碼。",
+          "why": "宏觀經濟與貨幣政策走向會影響企業的資本支出決策與研發預算的緊縮或擴張空間。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612030321.aspx",
+          "original_title": "凱基金看AI產業基本面未變 估台灣明年經濟成長逾6%",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T13:47:57.000Z",
+          "tags": [
+            "經濟",
+            "AI",
+            "貨幣政策"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "Nvidia執行長黃仁勳作證，美參院擬傳喚商務部長",
+          "summary": "Nvidia執行長黃仁勳在國會證詞中承認晶片走私情況。美國參院銀行委員會表決通過，若商務部長盧特尼克未出席預定12月17日針對輝達的聽證會，將授權對他發出傳票。",
+          "why": "顯示美國對晶片出口管制與執法力度的升級，將直接影響半導體供應鏈的合規成本與全球分銷網絡。",
+          "importance": 4,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
+          "original_title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+          "original_lang": "en",
+          "published_at": "2026-12-03T20:45:35.000Z",
+          "tags": [
+            "半導體",
+            "美國監管",
+            "AI硬件"
+          ]
+        },
+        {
+          "title": "美國國防部稱中國測試新型動能太空武器",
+          "summary": "美國國防部表示，中國測試了一種動能武器系統，可利用飛彈或其他投射物擊中衛星。路透社引述匿名消息人士報導，該測試旨在驗證新型太空武器的效能。",
+          "why": "太空基礎設施面臨的實體威脅升級，可能迫使企業調整資產軌道選擇，並增加關鍵太空技術的保險與防護成本。",
+          "importance": 4,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cw3dg0nl3ym0o/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "美國國防部稱中國測試新型太空武器，可擊中衛星",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T12:28:41.000Z",
+          "tags": [
+            "太空武器",
+            "美中關係",
+            "國家安全"
+          ]
+        },
+        {
+          "title": "德國計劃投入數十亿欧元研發地面雷射反衛星武器",
+          "summary": "德國聯邦政府計劃投資數十亿欧元研發太空攻擊性武器。其中包括一款地基雷射反衛星系統，旨在從地面摧毀外太空衛星。",
+          "why": "標誌歐洲國家在太空防禦與進攻能力上的重大戰略轉向，將改變歐洲及全球的太空安全地緣政治格局。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/太空不再和平-德国斥巨资研发太空进攻武器/a-80129531?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "太空不再和平 德国斥巨资研发太空进攻武器",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T12:38:00.000Z",
+          "tags": [
+            "歐洲防務",
+            "太空戰爭",
+            "德國"
+          ]
+        },
+        {
+          "title": "十一月全球均溫達致「瘋狂」水平，超越模型預測",
+          "summary": "地球十一月平均氣溫飙升至氣候模型未預期於2030年代前的水平。科學家將此次異常高溫稱為「令人髮指」與「瘋狂」，與El Niño現象的加劇有關。",
+          "why": "極端氣候數據加速更新，迫使企業與製造業重新評估供應鏈韌性、能源消耗及數據中心的散熱基礎設施需求。",
+          "importance": 3,
+          "source_name": "NPR World",
+          "source_url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+          "original_title": "'Crazy' November record heat hit levels not expected until the 2030s",
+          "original_lang": "en",
+          "published_at": "2026-12-03T06:55:46.000Z",
+          "tags": [
+            "氣候變遷",
+            "極端天氣",
+            "El Niño"
+          ]
+        },
+        {
+          "title": "烏克蘭遭多波無人機襲擊，德國駐基輔大使館受損",
+          "summary": "俄羅斯對烏克蘭多處發動無人機攻擊，造成25人死亡。德國駐基輔大使館在此次攻擊中受損，烏克蘭總統澤連斯基強烈譴責此舉。",
+          "why": "戰爭對歐洲外交與基礎設施的持續破壞，增加了歐洲地區的政策不確定性與跨國營運的風險管理複雜度。",
+          "importance": 2,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T04:56:56.000Z",
+          "tags": [
+            "俄乌戰爭",
+            "歐洲安全",
+            "外交設施"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "林郁婷WB盃摘金 台灣連3屆奪牌",
+          "summary": "台灣女子拳擊好手林郁婷在烏茲別克塔什干舉行的WB盃年終總決賽中，以5比0擊敗烏茲別克選手圖爾迪別科娃，奪得女子60公斤級金牌。這是台灣連續第3屆在該賽事中奪金，林郁婷也藉此獲得生涯首座年終賽金牌，為本賽季畫下句點。",
+          "why": "確認台灣在該量級國際賽事中的持續統治力，並為選手爭取更高層級賽事資格的數據基準。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612030311.aspx",
+          "original_title": "林郁婷積極打法奏效 台灣連3屆拳擊WB盃年終總決賽摘金",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T12:54:30.000Z",
+          "tags": [
+            "拳擊",
+            "WB盃"
+          ]
+        },
+        {
+          "title": "桌球混團世盃 台隊敗埃及爭4強",
+          "summary": "在台球混合團體世界盃中國站，台灣代表隊憑藉19歲新秀葉伊恬在單打與雙打的表現，以8比2擊敗埃及隊。目前台灣隊已確保晉級資格，將對戰德國隊以爭取進入前四強。",
+          "why": "透過新科選手在關鍵團體賽的數據表現，評估台灣桌球人才儲備在國際賽事的競爭力。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612030301.aspx",
+          "original_title": "桌球混合團體世界盃 台灣力退埃及續拚4強資格",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T12:17:08.000Z",
+          "tags": [
+            "桌球",
+            "ITTF"
+          ]
+        },
+        {
+          "title": "韓安齊短水道世錦賽 破全國紀錄",
+          "summary": "台美混血選手韓安齊在世短水道游泳錦標賽女子200公尺蝶式預賽中，繳出2分05秒23的成績，刷新全國紀錄。該紀錄原已維持17年，但她僅以0.2秒之差未能晉級決賽。",
+          "why": "刷新長期維持的全國紀錄顯示該運動項目技術層次的突破，儘管未晉級決賽，仍具有長期參考價值。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612030149.aspx",
+          "original_title": "韓安齊短水道世錦賽200蝶破全國 僅差0.2秒闖決賽",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T06:18:35.000Z",
+          "tags": [
+            "游泳",
+            "世短水道"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3014,
+    "kept": 27,
+    "jev_cost_usd": 0.005448,
+    "llm_cost_usd": 0.00109
+  }
+}
