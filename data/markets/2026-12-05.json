@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T06:41:11.963+08:00",
+  "us_market_date": "2026-12-04",
+  "market_date": "2026-12-04",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/04 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 2,
+    "bear": 1,
+    "neutral": 9
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change_pct": -1.4706,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.146,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "S&P 500 Is Little Changed This Week; Technology Shares Drop",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-little-changed-week-215846184.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Level; Nvidia, Taiwan Semi Tumble (Live Coverage)",
+          "url": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q Filing; Fed Rate Hike, 23-Hour Trading Ahead",
+          "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.91,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24186.78,
+      "change_pct": -2.3664,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.408,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "美股收盤／輝達跌7.8%、費半重挫6.4%那斯達克跌2.37%，道瓊跌396點",
+          "url": "https://news.cnyes.com/news/id/6681285",
+          "source": "鉅亨",
+          "score": 0.96,
+          "side": "long"
+        },
+        {
+          "title": "美股開盤／輝達跌逾6%、那斯達克跌1.5%OpenAI營收不如預期，道瓊逆勢上漲",
+          "url": "https://news.cnyes.com/news/id/6680909",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50760.79,
+      "change_pct": -0.7742,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.138,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Tech Sell-Off Caps Session but Most Gauges Hold Weekly Gains",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tech-sell-off-caps-session-181900464.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "美股收盤／輝達跌7.8%、費半重挫6.4%那斯達克跌2.37%，道瓊跌396點",
+          "url": "https://news.cnyes.com/news/id/6681285",
+          "source": "鉅亨",
+          "score": 0.75,
+          "side": "long"
+        },
+        {
+          "title": "Up 29.5%, Here's What It Would Take for SCHD to Crush the S&P 500 Again in 2027",
+          "url": "https://www.fool.com/investing/2026/12/04/up-29-5-here-s-what-it-would-take-for-schd-to-crush-the-s-and-p-500-again-in-2027/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.32,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9362.482,
+      "change_pct": -6.3966,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.172,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "美股盤中跳水！輝達暴跌逾8%、費半重挫6.57% 台積電ADR跌4.85%",
+          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E4%B8%AD%E8%B7%B3%E6%B0%B4-%E8%BC%9D%E9%81%94%E6%9A%B4%E8%B7%8C%E9%80%BE8-%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB6-57-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C4-163300237.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "美股收盤／輝達跌7.8%、費半重挫6.4%那斯達克跌2.37%，道瓊跌396點",
+          "url": "https://news.cnyes.com/news/id/6681285",
+          "source": "鉅亨",
+          "score": 0.97,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 40963.46,
+      "change_pct": -2.57,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.239,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "三大法人出清411億元走人！台股先盛後衰掉到40K 股民怨：昨天買來砸盤的",
+          "url": "https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%87%BA%E6%B8%85411%E5%84%84%E5%85%83%E8%B5%B0%E4%BA%BA-%E5%8F%B0%E8%82%A1%E5%85%88%E7%9B%9B%E5%BE%8C%E8%A1%B0%E6%8E%89%E5%88%B040k-%E8%82%A1%E6%B0%91%E6%80%A8-%E6%98%A8%E5%A4%A9%E8%B2%B7%E4%BE%86%E7%A0%B8%E7%9B%A4%E7%9A%84-094600763.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "外資轉賣412億元 倒貨00406A達12萬張最高、調節金融及面板雙雄",
+          "url": "https://news.cnyes.com/news/id/6680732",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "台股盤後驚爆「跌停」怪象！投資人最愛2族群全倒 專家揭受害名單：包括聯電、鴻海",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%BE%8C%E9%A9%9A%E7%88%86-%E8%B7%8C%E5%81%9C-%E6%80%AA%E8%B1%A1-%E6%8A%95%E8%B3%87%E4%BA%BA%E6%9C%80%E6%84%9B2%E6%97%8F%E7%BE%A4%E5%85%A8%E5%80%92-%E5%B0%88%E5%AE%B6%E6%8F%AD%E5%8F%97%E5%AE%B3%E5%90%8D%E5%96%AE-124513370.html",
+          "source": "Yahoo奇摩",
+          "score": 0.98,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 687.12,
+      "change_pct": -3.97,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.107,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "營收速報 - 台光電(2383)11月營收265.12億元年增率高達226.14％",
+          "url": "https://news.cnyes.com/news/id/6680556",
+          "source": "鉅亨",
+          "score": 0.89,
+          "side": "long"
+        },
+        {
+          "title": "〈台股開盤〉市場信心有待提升 指數振盪600點中台積電持穩如定心丸",
+          "url": "https://news.cnyes.com/news/id/6680103",
+          "source": "鉅亨",
+          "score": 0.81,
+          "side": "short"
+        },
+        {
+          "title": "【12月作帳行情開跑！】誰是2027年獲利翻倍的「真金白銀」飆股？",
+          "url": "https://news.cnyes.com/news/id/6680030",
+          "source": "鉅亨",
+          "score": 0.48,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1408.71,
+      "change_pct": -2.47,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.296,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台積電亞利桑那擴廠動土 魏哲家笑喊「沒晶圓可分了」 蘇姿丰一上台就要貨",
+          "url": "https://news.cnyes.com/news/id/6681103",
+          "source": "鉅亨",
+          "score": 0.9,
+          "side": "long"
+        },
+        {
+          "title": "川普親赴動土！台積電2650億美元美國布局再推進 下一站瞄準德州",
+          "url": "https://news.cnyes.com/news/id/6680687",
+          "source": "鉅亨",
+          "score": 0.88,
+          "side": "long"
+        },
+        {
+          "title": "英特爾EMIB如何與台積電CoWoS競爭？Mark Gardner：組裝省一道工序、客戶有三家HBM可選擇",
+          "url": "https://tw.news.yahoo.com/%E8%8B%B1%E7%89%B9%E7%88%BEemib%E5%A6%82%E4%BD%95%E8%88%87%E5%8F%B0%E7%A9%8D%E9%9B%BBcowos%E7%AB%B6%E7%88%AD-mark-gardner-%E7%B5%84%E8%A3%9D%E7%9C%81-%E9%81%93%E5%B7%A5%E5%BA%8F-143443270.html",
+          "source": "Yahoo奇摩",
+          "score": 0.79,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 372.61,
+      "change_pct": -3.82,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.319,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "鴻海取鈺德桃園廠房使用權 估擴AI伺服器生產",
+          "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B7%E5%8F%96%E9%88%BA%E5%BE%B7%E6%A1%83%E5%9C%92%E5%BB%A0%E6%88%BF%E4%BD%BF%E7%94%A8%E6%AC%8A-%E4%BC%B0%E6%93%B4ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E7%94%9F%E7%94%A2-112800049.html",
+          "source": "Yahoo奇摩",
+          "score": 0.96,
+          "side": "long"
+        },
+        {
+          "title": "鴻海承租鈺德桃園華亞廠房 擴大在台AI產能布局",
+          "url": "https://news.cnyes.com/news/id/6680689",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "long"
+        },
+        {
+          "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元",
+          "url": "https://news.cnyes.com/news/id/6680703",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.039,
+      "change_pct": 0.2315,
+      "decimals": 4,
+      "call": "bull",
+      "net": 0.453,
+      "news_count": 4,
+      "fx_hint": "外幣偏強／台幣偏貶",
+      "news": [
+        {
+          "title": "〈台幣〉股匯雙殺力守33元內 外匯局長：聯準會恐一路升息到明年Q1",
+          "url": "https://news.cnyes.com/news/id/6680489",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "美國非農爆冷！11月就業意外減少6千人 Fed升息路徑添變數",
+          "url": "https://news.cnyes.com/news/id/6680679",
+          "source": "鉅亨",
+          "score": 0.4,
+          "side": "short"
+        },
+        {
+          "title": "〈分析〉非農爆冷讓Fed陷兩難！華爾街重算劇本 連下周升息都遭質疑",
+          "url": "https://news.cnyes.com/news/id/6680869",
+          "source": "鉅亨",
+          "score": 0.4,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2034,
+      "change_pct": -0.8661,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9603,
+      "change_pct": 0.2972,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.813,
+      "change_pct": 0.1987,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 626,
+    "long": {
+      "n": 265,
+      "hit": 136,
+      "avg": 0.1686
+    },
+    "short": {
+      "n": 101,
+      "hit": 41,
+      "avg": -0.9191
+    },
+    "skip": {
+      "n": 260,
+      "hit": 25
+    },
+    "base": {
+      "n": 626,
+      "hit": 343,
+      "avg": 0.4326
+    },
+    "kinds": {
+      "us": {
+        "n": 247,
+        "hit": 81
+      },
+      "index": {
+        "n": 78,
+        "hit": 29
+      },
+      "sector": {
+        "n": 204,
+        "hit": 55
+      },
+      "fx": {
+        "n": 97,
+        "hit": 37
+      }
+    },
+    "tokens": 519037,
+    "usd": 0.0156
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
