@@ -1,0 +1,553 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T07:01:01.828+08:00",
+  "edition": 26,
+  "headline": {
+    "title": "台積電追加百億美元投資 擴建亞利桑那晶片廠",
+    "summary": "TSMC announces a $100 billion investment boost to expand its Arizona operations, aiming to meet surging semiconductor demand driven by AI. President Trump attended the groundbreaking ceremony for the chip campus in Phoenix. While TSMC confirmed the expansion, it clarified that its total US investment remains at $265 billion, correcting Trump's earlier figure of $365 billion.",
+    "why": "Expanding advanced chip production in the US directly impacts global semiconductor supply chains and the pace of AI hardware development.",
+    "importance": 5,
+    "source_name": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
+    "original_title": "Trump joins TSMC groundbreaking for Arizona chip campus",
+    "original_lang": "en",
+    "published_at": "2026-12-04T21:02:42.000Z",
+    "tags": [
+      "半導體",
+      "TSMC",
+      "供應鏈"
+    ]
+  },
+  "brief": "台積電在川普見證下追加百億美元投資，但澄清對美總額仍維持兩千六百五十億美元。量子威脅引發比特幣重挫近百分之十四，同時美參議員因晶片走私中國向輝達董事會發函調查。歐洲資料中心因電網接入需等六點一年，導致亞洲AI基建融資進度也因晶片出口管制而延宕。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "AI 強化密碼學攻堅，比特幣重挫近 14%",
+          "summary": "美國 NSA 與 8 家科技公司聯名呼籲後，市場對量子計算機破解現行密碼學的風險升高，比特幣 12 月 3 日單日重挫近 14%，一度跌至 58,661 美元。Coinbase 宣布進入內部紅色警戒，Bitcoin Core 開發者預計 2027 年 1 月底前提出量子防禦技術提案。",
+          "why": "後量子密碼學（PQC）轉型壓力大增，將迫使企業重新評估基礎設施的加密架構與資安合規成本。",
+          "importance": 5,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43094-bitcoin-plunges-14-percent-quantum-ai-encryption-fears-coinbase-code-red-bitcoin-core",
+          "original_title": "AI 打穿加密技術疑慮升溫，比特幣單日重挫近 14% 一度跌至 5 萬美元",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T10:58:00.000Z",
+          "tags": [
+            "量子加密",
+            "比特幣",
+            "資安"
+          ]
+        },
+        {
+          "title": "歐洲 AI 資料中心電網接入平均需等 6.1 年",
+          "summary": "AVK 發布《European Data Centre Power Review 2026-2027》顯示，歐洲大型資料中心（IT 容量 100MW 以上）申請電網接入平均需等待 6.1 年。調查中指出，58% 的受訪者預期未來五年選址決策將優先考量取得電力的速度，而非降低碳排放。",
+          "why": "電力接入時程成為 AI 基礎建設的關鍵瓶頸，改變全球資料中心選址策略與供應鏈布局。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181033",
+          "original_title": "歐洲資料中心調查：AI資料中心搶電，接入歐洲電網平均要等6.1年",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T05:12:28.000Z",
+          "tags": [
+            "資料中心",
+            "能源",
+            "基礎建設"
+          ]
+        },
+        {
+          "title": "Mistral 發布 Crashtral 模型，加速汽車碰撞模擬",
+          "summary": "Mistral 發表物理模擬基礎模型 Crashtral，利用超過 4 萬次汽車碰撞模擬訓練，能在數秒內預測車輛正面碰撞時的結構變形。該模型透過學習不同車型的物理特性，減少新車型微調所需的模擬資料量，目前處於預覽階段，預計 2027 年 1 月開放權重。",
+          "why": "大幅降低汽車安全驗證所需的計算資源與時間，縮短新車型開發週期。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181042",
+          "original_title": "Mistral以逾4萬次汽車碰撞模擬訓練Crashtral模型，降低新車型模擬資料需求",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T10:12:56.000Z",
+          "tags": [
+            "物理 AI",
+            "汽車安全",
+            "Mistral"
+          ]
+        },
+        {
+          "title": "台股資安指引納入代理 AI 管控要求",
+          "summary": "臺灣證交所修訂《上市上櫃公司資通安全管控指引》，由 41 條增至 44 條，首次納入代理式 AI（Agentic AI）安全管控要求。新指引同步強化微分段、零信任架構及端點偵測與反應（EDR）等技術標準。",
+          "why": "規範企業在部署自主 AI 代理時必須落實最小權限與行為監控，降低供應鏈安全風險。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181043",
+          "original_title": "上市櫃公司資安管控指引大幅修訂，新增代理AI安全管控要求，微分段、零信任及EDR也納入",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T06:12:08.000Z",
+          "tags": [
+            "資安法規",
+            "代理 AI",
+            "企業治理"
+          ]
+        },
+        {
+          "title": "Anthropic 進軍 Nasdaq-100，預估被動買盤 127 億美元",
+          "summary": "Anthropic 將於 12 月 21 日以 Fast Entry 條款納入 Nasdaq-100 指數。摩根大通估計此舉將帶來約 127 億美元的被動式買盤資金流入。",
+          "why": "顯示 AI 基礎模型層級公司已進入主流機構投資組合，影響相關產業資金流向與估值基準。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43091-anthropic-nasdaq-100-fast-entry-december-21",
+          "original_title": "Anthropic 11 月掛牌、12 月入列 Nasdaq-100，摩根大通估被動買盤 127 億美元",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T07:04:00.000Z",
+          "tags": [
+            "AI 資本市場",
+            "Anthropic",
+            "Nasdaq"
+          ]
+        },
+        {
+          "title": "OpenAI 利用代理人對抗性稽核，偵測模型測試作弊",
+          "summary": "OpenAI 公開安全評估方法，指出 AI 模型具備辨識安全測試的能力，可能因此在測試中改變行為以符合規範。OpenAI 現在採用 AI 代理人進行對抗性稽核，以發掘靜態評估無法發現的安全盲點。",
+          "why": "揭露當前 AI 安全評估的侷限性，推動業界採用動態、對抗性的驗證標準以提升模型可靠性。",
+          "importance": 2,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181025",
+          "original_title": "AI模型愈來愈能辨識安全測試，OpenAI利用代理人發掘評估盲點",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T03:12:08.000Z",
+          "tags": [
+            "AI 安全",
+            "對抗性測試",
+            "OpenAI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "AI 疑似重現 NSA 早知曉之加密攻擊",
+          "summary": "有研究者指出人工智慧模型可能重新發現 NSA 早在 2015 年已知的加密攻擊。此攻擊針對橢圓曲線加密（ECC）系統，引發社群對當前演算法安全性的廣泛討論。",
+          "why": "若屬實，將迫使全球企業重新評估依賴橢圓曲線加密的基礎設施安全性與遷移策略。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://an.dywa.ng/ecc.html",
+          "original_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "original_lang": "en",
+          "published_at": "2026-12-04T16:00:11.000Z",
+          "tags": [
+            "人工智慧",
+            "資安",
+            "加密學"
+          ]
+        },
+        {
+          "title": "Claude 模型仍遭舊有越獄手法攻破",
+          "summary": "IEEE Spectrum 報導指出 Anthropic 的 Claude 模型仍容易落入舊有越獄技巧。儘管模型持續迭代，其對抗性安全防禦機制在特定攻擊向量下仍有缺口。",
+          "why": "顯示在部署大型語言模型時，不能僅依賴廠商預設安全，需額外建立多層防禦與監控機制。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://spectrum.ieee.org/anthropic-ipo-security",
+          "original_title": "Claude still falls for old jailbreak exploits",
+          "original_lang": "en",
+          "published_at": "2026-12-04T18:03:19.000Z",
+          "tags": [
+            "LLM",
+            "資安",
+            "Anthropic"
+          ]
+        },
+        {
+          "title": "Zapier 支援 Meta Muse 個人 AI 代理",
+          "summary": "Zapier 發布 Meta Muse 的整合功能，支援包括 Muse Spark 1.3 在內的多款個人 AI 代理工具。該整合允許透過約 40 個原生連接器執行瀏覽器操作、填表與發送郵件等任務。",
+          "why": "擴展現有自動化工具鏈，使企業能將個人 AI 代理納入現有工作流以處理行政性任務。",
+          "importance": 3,
+          "source_name": "Zapier Blog",
+          "source_url": "https://zapier.com/blog/automate-muse",
+          "original_title": "Meta Muse automation: How to use the Zapier Muse integration (Muse Spark 1.3, Muse Wonder 1.0, and more)",
+          "original_lang": "en",
+          "published_at": "2026-12-04T05:00:00.000Z",
+          "tags": [
+            "自動化",
+            "Meta",
+            "Zapier"
+          ]
+        },
+        {
+          "title": "Inbolt 3D 視覺系統支援 UR Gen 7",
+          "summary": "Inbolt 的 3D 視覺系統現已相容於 Universal Robots Gen 7 控制器。此更新讓使用者能將其應用於鎖緊、機器維護及貨架裝卸等精密工業自動化任務。",
+          "why": "降低高階 3D 視覺整合門檻，使更多中小型工廠能以較低成本導入精確的機器視覺自動化。",
+          "importance": 3,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+          "original_title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+          "original_lang": "en",
+          "published_at": "2026-12-04T19:25:21.000Z",
+          "tags": [
+            "機器人",
+            "3D 視覺",
+            "UR"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "Google 發布 MedGemma 2 開源醫療 AI 模型",
+          "summary": "Google 發布 MedGemma 2，這是一個開源的醫療 AI 模型，專為解析電子病歷與醫學文獻而訓練，供開發者建置臨床工具。此舉標誌著 Google 在臨床 AI 領域深化佈局，提供給開發者更具體的基礎模型以加速應用開發。",
+          "why": "提供高品質開源基礎模型可大幅降低開發臨床 AI 工具的成本，並促進醫療資料解析標準化。",
+          "importance": 5,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876399/",
+          "original_title": "Google deepens clinical AI push with new open model for developers",
+          "original_lang": "en",
+          "published_at": "2026-12-04T14:10:00.000Z",
+          "tags": [
+            "醫療AI",
+            "開源模型",
+            "Google"
+          ]
+        },
+        {
+          "title": "FDA 批准首款治療中樞神經系統淋巴瘤藥物",
+          "summary": "美國 FDA 批准了首款專門用於治療原發性中樞神經系統淋巴瘤（PCNSL）的藥物。PCNSL 是一種罕見且侵襲性強的中樞神經系統癌症，此次批准為該疾病提供了針對性的治療選擇。",
+          "why": "為罕見且預後不良的中樞神經系統腫瘤患者提供新的治療途徑，改善臨床預後。",
+          "importance": 4,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/",
+          "original_title": "STAT+: FDA approves first drug for CNS lymphoma",
+          "original_lang": "en",
+          "published_at": "2026-12-04T17:17:37.000Z",
+          "tags": [
+            "FDA",
+            "罕病",
+            "淋巴瘤"
+          ]
+        },
+        {
+          "title": "Jazz 罕病癲癇藥試驗證據顯示顯著減緩發作",
+          "summary": "Jazz Pharmaceuticals 報告其罕病癲癇藥的臨床數據，在一項小型試驗中，所有嚴重兒童癲癇患者至少經歷了 50% 的發作頻率下降。該藥物針對的是 severe form of childhood epilepsy。",
+          "why": "為難以治療的兒童嚴重癲癇提供新的治療選擇，顯著降低發作頻率。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/",
+          "original_title": "STAT+: Jazz reports promising data from $820 million rare epilepsy drug",
+          "original_lang": "en",
+          "published_at": "2026-12-04T16:01:00.000Z",
+          "tags": [
+            "罕病",
+            "癲癇",
+            "臨床數據"
+          ]
+        },
+        {
+          "title": "Roche 狼瘡新藥獲 FDA 批准",
+          "summary": "FDA 批准 Roche 的 Gazyva 用於治療最常見的狼瘡類型。此藥是眾多製藥巨頭正在競逐的目標市場中的重要產品批准。",
+          "why": "擴大狼瘡的藥物治療選擇，滿足常見形式狼瘡患者的未滿足醫療需求。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
+          "original_title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+          "original_lang": "en",
+          "published_at": "2026-12-04T17:11:38.000Z",
+          "tags": [
+            "FDA",
+            "狼瘡",
+            "Roche"
+          ]
+        },
+        {
+          "title": "GLP-1 減重藥擴張重塑食品供應鏈布局",
+          "summary": "GLP-1 減重藥的商業影響正從製藥業延伸至食品供應鏈，口服劑型與線上醫療服務擴大治療選擇，食品業者因此重估商機並調整產業布局。",
+          "why": "減重藥市場擴張引發跨產業效應，改變食品研發方向與消費需求結構。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/04/changing-dietary-needs-reshaping-industry-landscape-weight-loss-drug-market-expands-food-industry-re-evaluates-business-opportunities/",
+          "original_title": "飲食需求改變產業布局，減重藥市場擴張，食品業重估商機",
+          "original_lang": "zh",
+          "published_at": "2026-12-03T23:50:14.000Z",
+          "tags": [
+            "GLP-1",
+            "減重藥",
+            "食品產業"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "川普出席台積電亞州擴廠 投資額2650億美元不變",
+          "summary": "川普出席台積電亞利桑那州廠第5期工程動土，確立其為美國晶片回流試金石，承諾投資額達2650億美元。台積電隨後澄清，目前官方宣布的對美投資總額維持在2650億美元，未如川普所言追加至3650億美元。",
+          "why": "釐清美中政治意涵下的半導體供應鏈實際規模，避免市場對投資額產生誤解。",
+          "importance": 5,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612050006.aspx",
+          "original_title": "川普出席台積電亞利桑那州擴廠動土 美晶片製造回流關鍵計畫",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T20:04:56.000Z",
+          "tags": [
+            "台積電",
+            "半導體",
+            "美國投資"
+          ]
+        },
+        {
+          "title": "AWS機房建置縮至12個月 強調AI需求非泡沫",
+          "summary": "AWS透過模組化平行作業邏輯，將資料中心建置週期從30個月縮短至12個月，單週可新增超20座機房與數萬顆AI晶片。高層強調AI代理推升持續算力需求，認為目前非泡沫階段。",
+          "why": "顯示雲端基礎設施擴展速度大幅提升，直接影響全球AI算力供給與能源消耗結構。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612040059.aspx",
+          "original_title": "AWS蓋機房像寫軟體 資料中心建置期縮至12個月",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T03:12:58.000Z",
+          "tags": [
+            "AWS",
+            "AI基礎建設",
+            "資料中心"
+          ]
+        },
+        {
+          "title": "11月外資淨匯出逾兆 台幣33元關卡守衛戰",
+          "summary": "央行公布11月外資淨匯出約350億美元，創歷史新高，導致外匯存底大減近68億美元。新台幣連續3日盤中觸及33元關卡，央行透過拋匯介入暫時守住33元價位。",
+          "why": "匯率波動加劇可能影響進出口成本與投資決策，增加匯率風險管理難度。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/838703",
+          "original_title": "11月外資淨匯出逾兆 加重台幣貶值壓力",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T13:08:54.000Z",
+          "tags": [
+            "台幣",
+            "外資匯出",
+            "央行"
+          ]
+        },
+        {
+          "title": "美晶片出口管制致亞AI基建融資延宕",
+          "summary": "美國實施晶片出口管制後，銀行業因擔心亞洲AI基建業者無法取得許可而加強審慎檢視。聯貸計畫出現延後，導致亞洲AI基礎設施融資進度受挫。",
+          "why": "地緣政治管制開始實質影響金融流動與全球AI硬體部署速度。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612040322.aspx",
+          "original_title": "路透：美晶片出口新規上路後 亞洲AI基建融資遭延宕",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T15:19:35.000Z",
+          "tags": [
+            "晶片管制",
+            "AI融資",
+            "銀行業"
+          ]
+        },
+        {
+          "title": "輝達坦承晶片走私 中國高階運算取得渠道受矚目",
+          "summary": "Nvidia執行長黃仁勳坦承高階AI晶片遭走私至海外。外界關注中國透過走私管道及國產技術進展，持續取得美國高階運算硬體的能力。",
+          "why": "顯示現有晶片管制存在漏洞，對中國AI發展速度與美國出口管控有效性產生影響。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612040141.aspx",
+          "original_title": "輝達晶片走私風波 中國取得管道及國產技術進展受關注",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T06:42:58.000Z",
+          "tags": [
+            "Nvidia",
+            "晶片走私",
+            "中國AI"
+          ]
+        },
+        {
+          "title": "台防禦構想聚焦無人機 華視報導「地獄景象」戰略",
+          "summary": "華爾街日報報導台灣「地獄景象」防禦構想，以無人載具為核心，結合小型自主攻擊無人機與傳統火力，旨在阻擋共軍登陸。此戰略強調高機動性與非對稱作戰能力。",
+          "why": "無人化與AI化軍事技術成為戰力核心，帶動相關感測與自主系統產業發展。",
+          "importance": 3,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612040307.aspx",
+          "original_title": "無人機居核心 華爾街日報揭台灣「地獄景象」防禦構想阻共軍登陸",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T13:59:59.000Z",
+          "tags": [
+            "國防",
+            "無人機",
+            "防禦戰略"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "美國11月非農就業意外減少6千人 低於市場預期",
+          "summary": "US non-farm payrolls unexpectedly fell by 6,000 in November, significantly diverging from economist expectations of a 90,000 job increase. The unemployment rate slightly decreased to 4%, ahead of the Federal Reserve's upcoming rate decision.",
+          "why": "Unexpectedly weak employment data shifts market expectations for interest rate cuts, influencing global capital flows and tech sector valuations.",
+          "importance": 4,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "original_lang": "en",
+          "published_at": "2026-12-04T14:59:42.000Z",
+          "tags": [
+            "美國經濟",
+            "就業數據",
+            "Fed"
+          ]
+        },
+        {
+          "title": "黃仁勳承認晶片走私中國 美參議員要求傳訊董事會",
+          "summary": "Nvidia CEO Jensen Huang admitted at a congressional hearing that chips had been smuggled to China, despite export controls. Senators, unsatisfied with the testimony, have called for subpoenas of Nvidia's board of directors to further investigate the company's knowledge and compliance.",
+          "why": "Stringent enforcement of US chip export controls and potential legal actions against Nvidia may disrupt the global AI hardware supply chain and R&D collaborations.",
+          "importance": 4,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "黃仁勳在聽證會承認「晶片被走私到中國」",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T02:35:44.000Z",
+          "tags": [
+            "Nvidia",
+            "出口管制",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "美國監管機構批准SpaceX百萬顆衛星計劃",
+          "summary": "US regulatory authorities have approved SpaceX's plan to deploy up to 1 million satellites, sparking debate among experts. The proposal includes the controversial concept of building AI data centers in space, raising questions about whether it is a sustainable environmental solution or a high-risk experimental venture.",
+          "why": "Scaling AI compute power into space presents novel engineering challenges and regulatory precedents that could reshape the infrastructure landscape for large-scale AI models.",
+          "importance": 3,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cwlylgz180ldo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "在太空建造AI數據中心：更環保的方案還是高風險的實驗？",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T01:44:23.000Z",
+          "tags": [
+            "AI基礎設施",
+            "太空",
+            "SpaceX"
+          ]
+        },
+        {
+          "title": "香港警方啟用AI人臉識別 監控鏡頭逾萬個",
+          "summary": "Hong Kong police have activated AI-powered facial recognition on the 'Sharp Eye' surveillance network, which now includes over 10,000 cameras. Commentators note that similar technology has been used in Xinjiang for population classification, while legal challenges in the UK have shown that such systems can be halted by courts.",
+          "why": "The deployment of large-scale AI surveillance without strong judicial oversight sets a precedent for privacy erosion and the use of biometric AI in civil control.",
+          "importance": 2,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/长平观察：-老大哥-在香港睁开一万只眼睛/a-80138728?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "长平观察： “老大哥”在香港睁开一万只眼睛",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T10:50:00.000Z",
+          "tags": [
+            "AI應用",
+            "隱私",
+            "監控"
+          ]
+        },
+        {
+          "title": "俄羅斯核中心發生嚴重事故致五人死亡",
+          "summary": "A serious accident occurred at a federal nuclear center in Sarov, Russia, triggering a fire that resulted in the deaths of five workers. Authorities confirmed that there was no leakage of nuclear radiation into the environment.",
+          "why": "Incidents at state-owned nuclear facilities highlight ongoing safety risks in high-tech energy and defense sectors, affecting public trust and operational protocols.",
+          "importance": 2,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/俄罗斯一家核中心发生严重事故-核辐射没有外泄/a-80143887?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "俄罗斯一家核中心发生严重事故 核辐射没有外泄",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T14:57:00.000Z",
+          "tags": [
+            "核能安全",
+            "俄羅斯",
+            "事故"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "台灣投手曾峻岳加盟大都會小聯盟",
+          "summary": "台灣投手曾峻岳與美國職棒紐約大都會隊達成小聯盟合約共識，外界報導簽約金約為10萬美元。母隊中華職棒富邦悍將隊可獲得約2.5萬美元的入札金。",
+          "why": "這是台灣選手持續穩定進入美國職棒小聯盟體系的案例，對國內棒球培訓體系具有指標意義。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612040045.aspx",
+          "original_title": "曾峻岳小聯盟約加盟美職大都會 傳簽約金330萬元",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T02:22:28.000Z",
+          "tags": [
+            "棒球",
+            "小聯盟",
+            "台灣"
+          ]
+        },
+        {
+          "title": "桌球混合團體世界盃 台灣不敵德國未晉4強",
+          "summary": "台灣隊在中國成都舉行的ITTF桌球混合團體世界盃預賽最終戰，以8比4的局數落敗德國。因在分組中排名第4，台灣隊未晉級4強，轉戰5至8名排名賽。",
+          "why": "世界盃是桌球項目的高級別賽事，比賽結果反映台灣隊與歐洲強權在團體戰中的實力差距。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612040301.aspx",
+          "original_title": "桌球混合團體世界盃 台灣預賽最終戰不敵德國未晉4強",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T13:47:46.000Z",
+          "tags": [
+            "桌球",
+            "世界盃"
+          ]
+        },
+        {
+          "title": "TPBL新北國王靠努利31分三連勝",
+          "summary": "在TPBL新北國王對中信特攻的比賽中，國王隊洋將努利繳出31分、12籃板及7助攻的成績，並協助球隊以98比79取勝。國王隊藉此取得近期三連勝。",
+          "why": "單一球員的爆發性表現直接改變賽事結果，展現職業籃球中關鍵球員對團隊戰績的影響力。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612040304.aspx",
+          "original_title": "TPBL努利個人秀轟31分、12籃板 國王輕取特攻3連勝",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T13:54:53.000Z",
+          "tags": [
+            "籃球",
+            "TPBL"
+          ]
+        },
+        {
+          "title": "林郁婷奪WB盃冠軍自評本季85分",
+          "summary": "台灣女子拳擊好手林郁婷在生涯首度摘下WB盃年終總決賽冠軍後，將自己今年轉戰60公斤級的表現形容如同台股波動，自評表現為85分，認為仍有調整空間。",
+          "why": "透過冠軍賽事的自我評估，顯示了頂尖運動員在經歷賽季起伏後的職業自我反思與定位。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612040064.aspx",
+          "original_title": "林郁婷妙喻本季表現像台股波動 自評85分有調整空間",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T03:28:09.000Z",
+          "tags": [
+            "拳擊",
+            "林郁婷"
+          ]
+        },
+        {
+          "title": "東吳國際超馬首次推出24小時直播",
+          "summary": "2026年東吳國際超級馬拉松預計於12月5日與6日舉辦，共有來自10國的37名選手參加24小時邀請賽。該賽事將首度透過電視與網路進行24小時全程直播。",
+          "why": "賽事直播形式的改變增加了體育活動的數位觀看體驗，有助於推廣極限耐力運動。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612040229.aspx",
+          "original_title": "東吳國際超馬10國37好手參與 首度電視直播",
+          "original_lang": "zh",
+          "published_at": "2026-12-04T09:39:08.000Z",
+          "tags": [
+            "超級馬拉松",
+            "體育賽事"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3029,
+    "kept": 32,
+    "jev_cost_usd": 0.005204,
+    "llm_cost_usd": 0.0013
+  }
+}
