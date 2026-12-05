@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:01:00.811+08:00",
+  "edition": 27,
+  "headline": {
+    "title": "美軍對伊戰爭中損失逾82架航空器",
+    "summary": "美國與以色列對伊朗開戰以來，已有至少82架美軍航空器受損或損失，其中大部分為無人機。近期發生於霍爾木茲海峽附近的F-16墜毀事件中，駕駛員獲救且狀況穩定。",
+    "why": "大量航空器損失顯示現代混合戰爭中無人機與傳統戰鬥機面臨的實際風險，影響區域安全穩定與戰略資源配置。",
+    "importance": 5,
+    "source_name": "Al Jazeera",
+    "source_url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+    "original_title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+    "original_lang": "en",
+    "published_at": "2026-12-05T22:16:18.000Z",
+    "tags": [
+      "地緣政治",
+      "軍事衝突",
+      "伊朗"
+    ]
+  },
+  "brief": "台積電於亞利桑那州為第五座晶圓廠動土，川普則警告未赴美設廠的企業恐面臨三百百分之三百關稅。OpenAI與Anthropic揭露互聯網密碼學弱點，促使Google與Mozilla擬淘汰舊加密標準以應對AI威脅。美國團隊開發新型可注射水凝膠，旨在透過單一注射緩解退化性關節炎數週。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "OpenAI 與 Anthropic 揭露互聯網密碼學弱點",
+          "summary": "OpenAI 與 Anthropic 發布聯合聲明，指出兩家團隊在測試未發布模型時，各自發現了現有互聯網密碼學底層數學中的弱點。雙方強調這些弱點屬於歷史性問題，並已立即通報美國政府，目前對公眾安全不構成即時威脅。",
+          "why": "此發現強調了現有加密架構的潛在風險，加速了產業界向後量子加密標準遷移的迫切性，影響所有依賴網絡安全基礎設施的技術系統。",
+          "importance": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "original_title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "original_lang": "en",
+          "published_at": "2026-12-05T19:49:32.000Z",
+          "tags": [
+            "資安",
+            "密碼學",
+            "量子運算"
+          ]
+        },
+        {
+          "title": "OpenAI 年化營收達 500 億美元",
+          "summary": "報導指出 OpenAI 的年化營收約為 500 億美元，上季度營收呈停滞狀態。公司提及新推出的兩款前沿模型出現計費問題，同時表示廣告營收可能正在改善。",
+          "why": "營收規模與模型計費狀況提供了大型 AI 公司商業可持續性的關鍵數據，有助於評估 AI 產業的經濟實際影響。",
+          "importance": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "original_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "original_lang": "en",
+          "published_at": "2026-12-05T00:14:47.000Z",
+          "tags": [
+            "AI商業",
+            "營收",
+            "OpenAI"
+          ]
+        },
+        {
+          "title": "台積電亞利桑那第五座廠動土",
+          "summary": "台積電於 12 月 4 日在亞利桑那州鳳凰城為第五座廠動土，重申總投資額逾 2,650 億美元。董事長魏哲家指出目前晶圓產能緊張，並提及設備供應商交貨進度落後於需求。",
+          "why": "全球半導體產能擴張與供應鏈瓶頸（設備交貨、晶圓分配）直接影響高科技硬體產品的成本與出貨時程，對依賴先進製程的產業鏈有實質衝擊。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43108-tsmc-arizona-fifth-fab-groundbreaking-wei-no-more-wafers-equipment-suppliers-265-billion",
+          "original_title": "台積電亞利桑那第五座廠動土，魏哲家開場說「沒有多餘晶圓」，總投資逾 2,650 億美元",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T10:31:00.000Z",
+          "tags": [
+            "半導體",
+            "台積電",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "Firecrawl Local 加入整站爬取功能",
+          "summary": "Firecrawl 為本機版 Firecrawl Local 新增整站爬取功能，官方稱以 Rust 重寫後效能提升顯著。100 頁頁面處理時間約 550 毫秒，尖峰記憶體用量減少約 9 倍，且維持完全開源。",
+          "why": "開源工具在效能與資源佔用上的具體優化，為需要本地化處理大量網頁數據的開發場景提供了更高效的技術選項。",
+          "importance": 2,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43103-firecrawl-local-crawl-rust-20x-faster-100-pages-550ms-9x-less-memory-open-source",
+          "original_title": "Firecrawl Local 加入整站爬取，Rust 重寫後 100 頁只要約 550 毫秒",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T09:37:00.000Z",
+          "tags": [
+            "開發工具",
+            "開源",
+            "效能優化"
+          ]
+        },
+        {
+          "title": "數產署釐清 AI 語音資料集授權爭議",
+          "summary": "數位產業署針對台灣語音辨識專案的開源語音資料集爭議發布說明，證實資料取自 Mozilla Common Voice 22.0，僅作為開發者測試用的示範語料。官方強調這些示範語料未用於專案的模型訓練，並已修正授權資訊改採 CC0 授權重新釋出。",
+          "why": "釐清了開源語音資料在模型訓練與授權上的法律界線，對使用公開語料庫進行 AI 開發的團隊具有重要的合規參考價值。",
+          "importance": 2,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181049",
+          "original_title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T11:12:01.000Z",
+          "tags": [
+            "AI倫理",
+            "資料授權",
+            "法規"
+          ]
+        },
+        {
+          "title": "Lawsnote 爬取法規案二審改判無罪",
+          "summary": "智慧財產及商業法院二審改判 Lawsnote 創辦人及相關公司無罪，撤銷一審逾 1.05 億元的賠償。法院認定法規沿革缺乏創作性，且無證據顯示爬蟲程式造成實質損害。",
+          "why": "此判決確立了爬取公開法規數據的刑事責任界線，影響了數據驅動服務與法律資訊產業的營運風險評估。",
+          "importance": 1,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43106-lawsnote-second-instance-acquitted-founders-crawler-case-nt105-million-damages-revoked",
+          "original_title": "Lawsnote 二審改判無罪，逾新台幣 1.05 億元賠償撤銷，立下爬取公開法規的刑責界線",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T10:34:00.000Z",
+          "tags": [
+            "智慧財產權",
+            "法律",
+            "數據爬取"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Intel 建議將實體 AI 部署於端側",
+          "summary": "Intel 實體 AI 與機器人部門總經理 Nagesh Puppala 針對邊緣運算策略提出觀點，建議將 AI 模型部署於端側裝置以即時處理感測數據。此作法旨在降低對雲端頻寬的依賴，並提升機器人對環境變化的反應速度。",
+          "why": "端側智能優化能顯著降低延遲與隱私風險，為高可靠度的工業自動化系統提供關鍵基礎。",
+          "importance": 3,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+          "original_title": "Put the right intelligence in the right place",
+          "original_lang": "en",
+          "published_at": "2026-12-04T23:33:53.000Z",
+          "tags": [
+            "邊緣運算",
+            "機器人AI",
+            "Intel"
+          ]
+        },
+        {
+          "title": "行動機器人所見：雷達與深度相機配置策略",
+          "summary": "Orbbec 工程副總裁分析行動機器人的感測器配置，比較 3D 激光雷達與深度相机的各自優劣。文章強調根據具體場景需求混合使用多種感測技術，可帶來更高的實際價值與系統穩健性。",
+          "why": "優化感測架構能平衡成本與效能，減少因單一感測器失效導致的系統故障風險。",
+          "importance": 2,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+          "original_title": "How to choose the right perception for mobile robots",
+          "original_lang": "en",
+          "published_at": "2026-12-05T16:01:05.000Z",
+          "tags": [
+            "感測器",
+            "機器人",
+            "系統整合"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "日本新創 Shinobi 將 iPS 細胞新藥成本壓至 30 萬日圓",
+          "summary": "京都大學孵化的日本新創公司 Shinobi Therapeutics 開發基於異體 iPS 細胞的新藥。該公司計劃在 2027 年於日本啟動量產，目標將單人製造成本壓低至 30 萬日圓。",
+          "why": "大幅降低細胞治療製造成本，有助於提升再生醫療的可及性與商業化潛力。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/05/japan-startup-to-trial-low-cost-ips-cell-therapy-for-autoimmune-disease/",
+          "original_title": "日本新創開發異體 iPS 細胞新藥，靠量產將單人製造成本壓低至 30 萬日圓",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T01:30:37.000Z",
+          "tags": [
+            "iPS細胞",
+            "新創公司",
+            "量產成本"
+          ]
+        },
+        {
+          "title": "研究發現蛋白 CDKL5「站錯位」恐引發兒童癲癇",
+          "summary": "英國利物浦大學研究團隊發現，與嚴重兒童癲癇相關的蛋白 CDKL5 在神經細胞中的位置並非隨機。研究指出其定位受特定機制調節，位置異常可能導致嚴重疾病。",
+          "why": "揭示蛋白質空間定位對神經功能的重要性，為癲癇等神經疾病提供新機製見解。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/05/research-pediatric-epilepsy-related-proteins/",
+          "original_title": "不只是功能受損，研究發現蛋白「站錯位」恐引發嚴重兒童癲癇",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T00:30:53.000Z",
+          "tags": [
+            "神經科學",
+            "兒童癲癇",
+            "蛋白質定位"
+          ]
+        },
+        {
+          "title": "美團隊開發新型水凝膠，一針緩解退化性關節炎數週",
+          "summary": "美國紐約州立大學水牛城分校團隊開發一種新型可注射水凝膠，用於治療退化性關節炎。該療法旨在通過單一注射使效果持續數週，改善關節狀況。",
+          "why": "提供免手術的關節照護選擇，延長緩解時間能提升患者生活品質並減少復發。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/06/a-single-injection-could-lubricate-joints-and-fight-osteoarthritis-for-weeks/",
+          "original_title": "打一針效果持續數週，美國團隊開發退化性關節炎新型水凝膠",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T16:00:18.000Z",
+          "tags": [
+            "再生醫學",
+            "關節炎",
+            "水凝膠"
+          ]
+        },
+        {
+          "title": "WHO 首度將吸食大麻列為 2A 類致癌物，恐增睪丸癌風險",
+          "summary": "WHO 旗下國際癌症研究機構（IARC）最新評估指出，吸食大麻可能對人體致癌。這是 IARC 首度將吸食大麻列為「2A 類致癌物」，認為可能導致睪丸癌機率增加。",
+          "why": "改變對大麻健康風險的全球共識，影響相關法規制定及公眾健康決策。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/05/who-cannabis-smoking-probably-causes-cancer/",
+          "original_title": "睪丸癌機率恐增！WHO 首度將吸食大麻列入「2A 類致癌物」",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T07:36:13.000Z",
+          "tags": [
+            "公共衛生",
+            "致癌物",
+            "大麻"
+          ]
+        },
+        {
+          "title": "港科大研發「智慧牙線棒」，日常剔牙可無痛測血糖",
+          "summary": "香港科技大學生物技術學家團隊研發「智慧牙線棒」，讓使用者在每日剔牙時進行無痛血糖檢測。該裝置旨在實現居家健檢，避免傳統扎針測血糖的痛苦。",
+          "why": "結合日常習慣與健康監測，降低長期監測門檻，適合需要經常追蹤血糖的高風險群。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/05/smart-dental-floss-pick-cleans-teeth-monitors-blood-sugar-levels/",
+          "original_title": "免扎針也能測血糖，科學家研發「智慧牙線棒」每天剔牙就能搞定居家健檢",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T08:30:39.000Z",
+          "tags": [
+            "醫療偵測",
+            "非侵入式",
+            "血糖監測"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "台積電亞利桑納五期動土，重申2,650億美元投資",
+          "summary": "台積電亞利桑納五期晶圓廠動土，川普稱總投資達3650億美元，但台積電確認承諾金額維持2650億美元，並宣布再加碼投資1000億美元。魏哲家出席典禮，川普亦親自參與。",
+          "why": "投資額數字出現媒體報導與官方文件差異，顯示地緣政治與商業承諾間的資訊落差，對評估美國半導體供應鏈穩定性具參考價值。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/838755",
+          "original_title": "台積電亞利桑納五期晶圓廠動土 美總統川普親自出席",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T04:49:52.000Z",
+          "tags": [
+            "台積電",
+            "半導體",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "輝達重查出貨，專家稱對台積電先進製程影響有限",
+          "summary": "輝達將重新檢視在台灣的受管制產品出貨，專家預估短期影響台積電先進製程有限，但恐使AI伺服器組裝廠面臨庫存積壓風險。市場關注合規審查趨嚴對出貨與營收認列的影響。",
+          "why": "合規審查可能改變AI算力供應鏈的庫存週轉節奏，影響硬體廠商的資金效率與產能規劃。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612050183.aspx",
+          "original_title": "輝達重查出貨 專家：台積電影響小、組裝廠防庫存",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T09:57:28.000Z",
+          "tags": [
+            "輝達",
+            "AI硬體",
+            "合規"
+          ]
+        },
+        {
+          "title": "AI威脅加密技術，Google與Mozilla擬淘汰舊標準",
+          "summary": "美國國家安全局警告AI新發現對現有加密技術構成重大威脅，Google與Mozilla宣布著手淘汰一項廣泛使用的加密標準。此舉旨在回應AI帶來的潛在安全風險。",
+          "why": "加密標準的淘汰將影響網頁應用程式的安全架構，開發者需預警後續協議遷移與資安防護更新。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612050092.aspx",
+          "original_title": "AI威脅加密技術 Google、Mozilla擬淘汰舊標準",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T04:47:08.000Z",
+          "tags": [
+            "資安",
+            "加密技術",
+            "AI"
+          ]
+        },
+        {
+          "title": "Anthropic、OpenAI加速升級防護，防AI攻擊密碼技術",
+          "summary": "Anthropic與OpenAI表示正加速為商用及內部AI模型導入防護措施，防止模型被用來攻擊密碼技術。兩家公司在先前測試中發現用於編碼與資料安全的密碼技術存在弱點。",
+          "why": "AI模型被用於識別加密弱點的能力提升，迫使開發者重新評估模型輸出過濾與資安韌性。",
+          "importance": 2,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612060006.aspx",
+          "original_title": "密碼安全受威脅 Anthropic、OpenAI加速升級防護",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T20:19:31.000Z",
+          "tags": [
+            "生成式AI",
+            "模型安全",
+            "資安"
+          ]
+        },
+        {
+          "title": "鴻海前11月營收創高，突破10兆",
+          "summary": "鴻海前11月營收達10兆2357億元，年增41.44%，創歷年同期新高。11月單月營收1兆2608億元，雲端網路及消費智能產品營收年增強勁。",
+          "why": "營收數據反映雲端與AI相關硬體需求的持續成長，提供觀察電子代工與AI基礎設施建設指標。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612050152.aspx",
+          "original_title": "鴻海前11月營收創高突破10兆 第4季估強勁成長",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T08:33:20.000Z",
+          "tags": [
+            "鴻海",
+            "營收",
+            "電子代工"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "英軍情六處首長籲建中-west AI危機熱線",
+          "summary": "英國軍情六處首長指出人工智慧發展帶來的威脅正在升高，呼籲西方國家與中國建立危機熱線以應對風險。她同時評估俄烏戰爭將持續，但不太可能擴大為更廣泛的衝突。",
+          "why": "高層情報機構對AI風險的評估可能促使各國加快制定AI安全協議與監管框架，影響科技產業國際標準。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612060003.aspx",
+          "original_title": "英軍情六處首長示警AI威脅升高 籲西方與中國建立危機熱線",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T17:32:21.000Z",
+          "tags": [
+            "人工智慧",
+            "國際安全",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "川普警告未赴美設廠企業恐面臨300%關稅",
+          "summary": "川普在雷根總統圖書館發表演說時重申，除非企業在美國設廠，否則將面臨最高達300%的關稅。",
+          "why": "極端關稅威脅將迫使跨國企業重新評估供應鏈布局，增加生產成本並擾動全球貿易流動。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612060004.aspx",
+          "original_title": "川普再揮關稅大棒 警告未赴美設廠企業恐面臨300%關稅",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T18:22:25.000Z",
+          "tags": [
+            "貿易政策",
+            "關稅",
+            "製造業"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "TPBL海神143分痛宰雲豹 創單場團隊得分紀錄",
+          "summary": "高雄全家海神隊以143比102大勝台啤永豐雲豹，改寫聯盟例行賽單場團隊得分紀錄。全隊投籃命中率達57.5%，洋將洛斯柯貢獻26分。",
+          "why": "單場團隊得分破紀錄反映球隊整體進攻效率極高，為聯盟進攻數據基準提供新參照點。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612050185.aspx",
+          "original_title": "TPBL海神143比102痛宰雲豹 單場團隊得分創聯盟紀錄",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T10:05:32.000Z",
+          "tags": [
+            "TPBL",
+            "籃球",
+            "紀錄"
+          ]
+        },
+        {
+          "title": "射擊世界盃楊昆弼壓線晉級男子不定向飛靶決賽",
+          "summary": "台灣射擊選手楊昆弼在義大利羅馬舉行的ISSF射擊世界盃總決賽，於男子不定向飛靶資格賽以總分114分壓線排名第8，成功晉級決賽。",
+          "why": "壓線晉級顯示選手在高壓國際賽事中具備穩定輸出能力，為後續國家隊排名積分累積提供基礎。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612050221.aspx",
+          "original_title": "射擊世界盃總決賽 楊昆弼男子不定向飛靶壓線晉級決賽",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T14:33:57.000Z",
+          "tags": [
+            "射擊",
+            "奧運",
+            "國際賽事"
+          ]
+        },
+        {
+          "title": "賓福特終場前追平比分 阻絕曼城縮小積分差距",
+          "summary": "英格蘭超級聯賽中，賓福特前鋒伊戈爾·蒂亞戈在第88分鐘射門得分，迫使曼徹斯特城無法在積分榜上縮小與領跑者阿仙奴的差距。",
+          "why": "關鍵階段的進球改變了積分榜前幾名球隊的積分差距，影響爭冠集團的後續策略與心理壓力。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Brentford's Igor Thiago snatches late equaliser against Man City",
+          "original_lang": "en",
+          "published_at": "2026-12-05T22:39:11.000Z",
+          "tags": [
+            "英超",
+            "足球",
+            "積分榜"
+          ]
+        },
+        {
+          "title": "波切帝諾執教首勝 曼聯3比1擊敗考文垂",
+          "summary": "曼徹斯特聯隊以3比1擊敗考文垂，取得波切帝諾執教下的首場英超聯賽勝利。比賽因球迷抗議而延遲開球95分鐘。",
+          "why": "新教頭上任後的首場勝利有助於穩定球隊士氣，延遲開球事件亦反映聯賽在應變程序上的運作挑戰。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Man Utd claim first win under Pochettino against Coventry",
+          "original_lang": "en",
+          "published_at": "2026-12-05T22:31:04.000Z",
+          "tags": [
+            "英超",
+            "足球",
+            "曼聯"
+          ]
+        },
+        {
+          "title": "桌球混合團體世界盃 台灣不敵法國",
+          "summary": "台灣桌球代表隊在成都舉行的ITTF混合團體世界盃5到8名排名賽中，以2比8不敵法國隊，將於明日爭取第7名。",
+          "why": "在國際排名賽中落敗，影響球隊在該級別的積分與名次要，對後續賽事分組可能產生間接影響。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612050149.aspx",
+          "original_title": "桌球混合團體世界盃 台灣不敵法國力拚本屆第7名",
+          "original_lang": "zh",
+          "published_at": "2026-12-05T08:23:14.000Z",
+          "tags": [
+            "桌球",
+            "國際賽事",
+            "世界盃"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3055,
+    "kept": 26,
+    "jev_cost_usd": 0.003796,
+    "llm_cost_usd": 0.00104
+  }
+}
