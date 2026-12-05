@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T06:41:08.934+08:00",
+  "us_market_date": "2026-12-04",
+  "market_date": "2026-12-04",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/04 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 1,
+    "bear": 1,
+    "neutral": 10
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change_pct": -1.4706,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.03,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
+          "url": "https://247wallst.com/investing/2026/12/05/jim-cramer-4000-in-fang-grew-to-82655-vs-19400-in-the-sp-500/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.62,
+          "side": "short"
+        },
+        {
+          "title": "PepsiCo Stock Lagged the S&P 500 in 2026. Here's Why I'd Buy It Before the Year Ends.",
+          "url": "https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.53,
+          "side": "skip"
+        },
+        {
+          "title": "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.",
+          "url": "https://www.fool.com/investing/2026/12/05/prediction-this-consumer-stock-will-beat-the-sp-500-through-2030-heres-why-im-buying/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.24,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24186.78,
+      "change_pct": -2.3664,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.039,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
+          "url": "https://www.fool.com/investing/2026/12/05/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "輝達股價再重挫！20年首度遲交季報、嚴審台灣出貨 阮慕驊示警：台股下周波動恐加大",
+          "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E8%82%A1%E5%83%B9%E5%86%8D%E9%87%8D%E6%8C%AB-20%E5%B9%B4%E9%A6%96%E5%BA%A6%E9%81%B2%E4%BA%A4%E5%AD%A3%E5%A0%B1-%E5%9A%B4%E5%AF%A9%E5%8F%B0%E7%81%A3%E5%87%BA%E8%B2%A8-%E9%98%AE%E6%85%95%E9%A9%8A%E7%A4%BA%E8%AD%A6-%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8%E6%B3%A2%E5%8B%95%E6%81%90%E5%8A%A0%E5%A4%A7-093204071.html",
+          "source": "Yahoo奇摩",
+          "score": 0.91,
+          "side": "short"
+        },
+        {
+          "title": "Meet the 1 Dividend King I'd Buy With $2,500, Even If the Nasdaq Correction Gets Worse",
+          "url": "https://www.fool.com/investing/2026/12/05/meet-the-1-dividend-king-id-buy-with-2500-even-if-the-nasdaq-correction-gets-worse/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.48,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50760.79,
+      "change_pct": -0.7742,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.146,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "5 Worst Dow Jones Stocks to Buy Right Now",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-worst-dow-jones-stocks-014447727.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.96,
+          "side": "short"
+        },
+        {
+          "title": "What Makes Boeing (BA) One of the Least Favorable Dow Jones Constituents?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/makes-boeing-ba-one-least-014616016.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.88,
+          "side": "short"
+        },
+        {
+          "title": "Here is Why Honeywell International (HON) Has Been Subject to Short Sellers’ Interest",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/why-honeywell-international-hon-subject-015034257.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.84,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9362.482,
+      "change_pct": -6.3966,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.307,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
+          "url": "https://247wallst.com/investing/2026/12/05/chip-stocks-plunge-as-the-sox-falls-6-4-a-day-after-topping-10000/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 1,
+          "side": "long"
+        },
+        {
+          "title": "輝達幾乎淪今年最慘晶片股 美光乘記憶體荒突圍",
+          "url": "https://news.cnyes.com/news/id/6681031",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here’s the Better Buy.",
+          "url": "https://www.fool.com/investing/2026/12/04/micron-vs-taiwan-semiconductor-the-capex-supercycle-is-big-enough-for-both-here-s-the-better-buy/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.92,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 40963.46,
+      "change_pct": -2.57,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.324,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股周漲1655點站穩4萬點 上市市值一周增5.46兆元",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8%E6%BC%B21655%E9%BB%9E%E7%AB%99%E7%A9%A94%E8%90%AC%E9%BB%9E-%E4%B8%8A%E5%B8%82%E5%B8%82%E5%80%BC-%E5%91%A8%E5%A2%9E5-46%E5%85%86%E5%85%83-062000000.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "台股逼近5萬點、資金逢高獲利了結 11檔主動式ETF仍逆勢吸金",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%80%BC%E8%BF%915%E8%90%AC%E9%BB%9E-%E8%B3%87%E9%87%91%E9%80%A2%E9%AB%98%E7%8D%B2%E5%88%A9%E4%BA%86%E7%B5%90-11%E6%AA%94%E4%B8%BB%E5%8B%95%E5%BC%8Fetf%E4%BB%8D%E9%80%86%E5%8B%A2%E5%90%B8%E9%87%91-071600294.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "台股4萬點保衛戰！八大行庫單日砸252億護盤 臻鼎、台光電等13檔被內資盯上",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A14%E8%90%AC%E9%BB%9E%E4%BF%9D%E8%A1%9B%E6%88%B0-%E5%85%AB%E5%A4%A7%E8%A1%8C%E5%BA%AB%E5%96%AE%E6%97%A5%E7%A0%B8252%E5%84%84%E8%AD%B7%E7%9B%A4-%E8%87%BB%E9%BC%8E-%E5%8F%B0%E5%85%89%E9%9B%BB%E7%AD%8913%E6%AA%94%E8%A2%AB%E5%85%A7%E8%B3%87%E7%9B%AF%E4%B8%8A-170105519.html",
+          "source": "Yahoo奇摩",
+          "score": 0.97,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 687.12,
+      "change_pct": -3.97,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.014,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股4萬點保衛戰！八大行庫單日砸252億護盤 臻鼎、台光電等13檔被內資盯上",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A14%E8%90%AC%E9%BB%9E%E4%BF%9D%E8%A1%9B%E6%88%B0-%E5%85%AB%E5%A4%A7%E8%A1%8C%E5%BA%AB%E5%96%AE%E6%97%A5%E7%A0%B8252%E5%84%84%E8%AD%B7%E7%9B%A4-%E8%87%BB%E9%BC%8E-%E5%8F%B0%E5%85%89%E9%9B%BB%E7%AD%8913%E6%AA%94%E8%A2%AB%E5%85%A7%E8%B3%87%E7%9B%AF%E4%B8%8A-170105519.html",
+          "source": "Yahoo奇摩",
+          "score": 0.73,
+          "side": "short"
+        },
+        {
+          "title": "沛亨(6291)光纖產能增至4倍再擴產先找廠房",
+          "url": "https://news.cnyes.com/news/id/6681432",
+          "source": "鉅亨",
+          "score": 0.27,
+          "side": "long"
+        },
+        {
+          "title": "台股暴跌千點反而是買點？台光電、貿聯、光洋科、聯電…投信悄悄卡位 分析師揭「保年終自救行情」啟動",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%9A%B4%E8%B7%8C%E5%8D%83%E9%BB%9E%E5%8F%8D%E8%80%8C%E6%98%AF%E8%B2%B7%E9%BB%9E-%E5%8F%B0%E5%85%89%E9%9B%BB-%E8%B2%BF%E8%81%AF-%E5%85%89%E6%B4%8B%E7%A7%91-%E8%81%AF%E9%9B%BB-093004377.html",
+          "source": "Yahoo奇摩",
+          "score": 0.26,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1408.71,
+      "change_pct": -2.47,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.19,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "蘋果、AMD、博通搶台積電晶圓！魏哲家急喊設備商加快交貨",
+          "url": "https://news.cnyes.com/news/id/6681420",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "川普喊台積在美投資增至3650億美元！台積電急澄清：仍是2650億",
+          "url": "https://news.cnyes.com/news/id/6681257",
+          "source": "鉅亨",
+          "score": 0.9,
+          "side": "long"
+        },
+        {
+          "title": "ASIC成長將海放GPU！創意、發哥、世芯誰最委屈？徐紹軒算給你看：PEG僅0.21！「這檔千金」拉回年線閉眼撿！",
+          "url": "https://news.cnyes.com/news/id/6681640",
+          "source": "鉅亨",
+          "score": 0.76,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 372.61,
+      "change_pct": -3.82,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.001,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "緯穎整櫃代工比重降至8%緯創仍加碼墨西哥伺服器產能",
+          "url": "https://news.cnyes.com/news/id/6681476",
+          "source": "鉅亨",
+          "score": 0.96,
+          "side": "long"
+        },
+        {
+          "title": "輝達加強台灣AI伺服器出口審查！外媒曝仁寶、華碩遭要求暫停出貨",
+          "url": "https://news.cnyes.com/news/id/6681442",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "short"
+        },
+        {
+          "title": "鴻海11月營收1.26兆元創同期新高年增49% 前11月突破10兆元",
+          "url": "https://news.cnyes.com/news/id/6681535",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.039,
+      "change_pct": 0.2315,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.122,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "哈塞特：黃仁勳去留由輝達董事會決定、降息或能抑制通膨",
+          "url": "https://news.cnyes.com/news/id/6681421",
+          "source": "鉅亨",
+          "score": 0.39,
+          "side": "long"
+        },
+        {
+          "title": "美股重點新聞摘要2026年12月05日",
+          "url": "https://news.cnyes.com/news/id/6680011",
+          "source": "鉅亨",
+          "score": 0.35,
+          "side": "short"
+        },
+        {
+          "title": "鴻海前11月營收創高突破10兆 第4季估強勁成長",
+          "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E5%89%B5%E9%AB%98%E7%AA%81%E7%A0%B410%E5%85%86-%E7%AC%AC4%E5%AD%A3%E4%BC%B0%E5%BC%B7%E5%8B%81%E6%88%90%E9%95%B7-083320168.html",
+          "source": "Yahoo奇摩",
+          "score": 0.33,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2034,
+      "change_pct": -0.8661,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9603,
+      "change_pct": 0.2972,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.813,
+      "change_pct": 0.1987,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 626,
+    "long": {
+      "n": 265,
+      "hit": 136,
+      "avg": 0.1686
+    },
+    "short": {
+      "n": 101,
+      "hit": 41,
+      "avg": -0.9191
+    },
+    "skip": {
+      "n": 260,
+      "hit": 25
+    },
+    "base": {
+      "n": 626,
+      "hit": 343,
+      "avg": 0.4326
+    },
+    "kinds": {
+      "us": {
+        "n": 247,
+        "hit": 81
+      },
+      "index": {
+        "n": 78,
+        "hit": 29
+      },
+      "sector": {
+        "n": 204,
+        "hit": 55
+      },
+      "fx": {
+        "n": 97,
+        "hit": 37
+      }
+    },
+    "tokens": 544260,
+    "usd": 0.0163
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
