@@ -1,0 +1,413 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T06:41:08.018+08:00",
+  "us_market_date": "2026-12-04",
+  "market_date": "2026-12-04",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/04 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 0,
+    "bear": 1,
+    "neutral": 11
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change_pct": -1.4706,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.006,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Why S&P 500 investors may want dividends and cash",
+          "url": "https://www.thestreet.com/investing/why-sp-500-investors-may-want-dividends-and-cash?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.86,
+          "side": "short"
+        },
+        {
+          "title": "Buffett's Bet: History Shows Why It's So Hard for Professional Stock Pickers to Beat the S&P 500",
+          "url": "https://www.fool.com/investing/2026/12/06/buffett-s-bet-history-shows-why-it-s-so-hard-for-professional-stock-pickers-to-beat-the-s-and-p-500/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.56,
+          "side": "skip"
+        },
+        {
+          "title": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500",
+          "url": "https://www.fool.com/investing/2026/12/06/this-semiconductor-stock-is-a-silent-ai-winner-that-s-crushing-the-s-and-p-500/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.33,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24186.78,
+      "change_pct": -2.3664,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.136,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "NVIDIA’s Vera Rubin Rollout Puts Margins in Focus for Jim Cramer’s Stock Pick",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-vera-rubin-rollout-puts-155636359.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "short"
+        },
+        {
+          "title": "NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-record-revenue-leadership-155149758.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
+          "url": "https://finance.yahoo.com/markets/article/a-higher-stakes-fed-meeting-chip-earnings-and-more-nvidia-fallout-what-to-watch-this-week-110800588.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.86,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50760.79,
+      "change_pct": -0.7742,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.183,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Wall Street Had a Brutal November. Here's What Nearly a Century of Stock Market History Says Is Coming in December.",
+          "url": "https://www.fool.com/investing/2026/12/05/wall-street-had-a-brutal-november-here-s-what-nearly-a-century-of-stock-market-history-says-is-coming-in-december/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.86,
+          "side": "long"
+        },
+        {
+          "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+          "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.61,
+          "side": "short"
+        },
+        {
+          "title": "'Never bet against America': Warren Buffett bought his first stock with the Dow at 99, then bet billions on the US in the 2008 panic",
+          "url": "https://finance.yahoo.com/markets/article/never-bet-against-america-warren-buffett-bought-his-first-stock-with-the-dow-at-99-then-bet-billions-on-the-us-in-the-2008-panic-134430422.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.39,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9362.482,
+      "change_pct": -6.3966,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.1,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "科技巨頭重摔+輝達調查台廠出貨 週一台股首當其衝",
+          "url": "https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E9%87%8D%E6%91%94-%E8%BC%9D%E9%81%94%E8%AA%BF%E6%9F%A5%E5%8F%B0%E5%BB%A0%E5%87%BA%E8%B2%A8-%E9%80%B1-%E5%8F%B0%E8%82%A1%E9%A6%96%E7%95%B6%E5%85%B6%E8%A1%9D-041902146.html",
+          "source": "Yahoo奇摩",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "台股周一開盤慘了？輝達內控風暴、黃仁勳剝皮大審 專家曝3訊號：別急著滿倉接刀",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%91%A8-%E9%96%8B%E7%9B%A4%E6%85%98%E4%BA%86-%E8%BC%9D%E9%81%94%E5%85%A7%E6%8E%A7%E9%A2%A8%E6%9A%B4-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%89%9D%E7%9A%AE%E5%A4%A7%E5%AF%A9-%E5%B0%88%E5%AE%B6%E6%9B%9D3%E8%A8%8A%E8%99%9F-102222928.html",
+          "source": "Yahoo奇摩",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "黃仁勳醜聞燒向台韓半導體！英媒揭台積電、SK海力士「輝達依賴症」隱憂",
+          "url": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E9%86%9C%E8%81%9E%E7%87%92%E5%90%91%E5%8F%B0%E9%9F%93%E5%8D%8A%E5%B0%8E%E9%AB%94-%E8%8B%B1%E5%AA%92%E6%8F%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB-sk%E6%B5%B7%E5%8A%9B%E5%A3%AB-%E8%BC%9D%E9%81%94%E4%BE%9D%E8%B3%B4%E7%97%87-%E9%9A%B1%E6%86%82-102719633.html",
+          "source": "Yahoo奇摩",
+          "score": 0.76,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 40963.46,
+      "change_pct": -2.57,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.884,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股後市…黃仁勳若能被輕放 法人：台股有表現空間",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%BE%8C%E5%B8%82-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%8B%A5%E8%83%BD%E8%A2%AB%E8%BC%95%E6%94%BE-%E6%B3%95%E4%BA%BA-%E5%8F%B0%E8%82%A1%E6%9C%89%E8%A1%A8%E7%8F%BE%E7%A9%BA%E9%96%93-140634639.html",
+          "source": "Yahoo奇摩",
+          "score": 0.94,
+          "side": "short"
+        },
+        {
+          "title": "〈台股盤前要聞〉11月外資匯出逾1兆元創紀錄、0050換股新增台塑刪京元電",
+          "url": "https://news.cnyes.com/news/id/6682102",
+          "source": "鉅亨",
+          "score": 0.82,
+          "side": "short"
+        },
+        {
+          "title": "空襲警報未解 台股恐回測4萬點",
+          "url": "https://tw.news.yahoo.com/%E7%A9%BA%E8%A5%B2%E8%AD%A6%E5%A0%B1%E6%9C%AA%E8%A7%A3-%E5%8F%B0%E8%82%A1%E6%81%90%E5%9B%9E%E6%B8%AC4%E8%90%AC%E9%BB%9E-201000212.html",
+          "source": "Yahoo奇摩",
+          "score": 0.8,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 687.12,
+      "change_pct": -3.97,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.102,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "銅退光進大爆發！2027年CPO出貨狂增7倍，台廠搶佔『亞微米』新藍海",
+          "url": "https://news.cnyes.com/news/id/6680299",
+          "source": "鉅亨",
+          "score": 0.67,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1408.71,
+      "change_pct": -2.47,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.03,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "高盛點名2028 AI半導體投資方向！台積電先進封裝、ASIC、背面供電成新戰場",
+          "url": "https://news.cnyes.com/news/id/6681596",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "晶片業者尋求降低對輝達依賴 SK海力士台積電面臨營收集中風險",
+          "url": "https://tw.news.yahoo.com/%E6%99%B6%E7%89%87%E6%A5%AD%E8%80%85%E5%B0%8B%E6%B1%82%E9%99%8D%E4%BD%8E%E5%B0%8D%E8%BC%9D%E9%81%94%E4%BE%9D%E8%B3%B4-sk%E6%B5%B7%E5%8A%9B%E5%A3%AB%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%9D%A2%E8%87%A8%E7%87%9F%E6%94%B6%E9%9B%86%E4%B8%AD%E9%A2%A8%E9%9A%AA-065109742.html",
+          "source": "Yahoo奇摩",
+          "score": 0.87,
+          "side": "short"
+        },
+        {
+          "title": "金色收藏再+1！ 白宮影片曝台積電送「金色簽名晶圓片」給川普",
+          "url": "https://tw.news.yahoo.com/%E9%87%91%E8%89%B2%E6%94%B6%E8%97%8F%E5%86%8D-1-%E7%99%BD%E5%AE%AE%E5%BD%B1%E7%89%87%E6%9B%9D%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%80%81-%E9%87%91%E8%89%B2%E7%B0%BD%E5%90%8D%E6%99%B6%E5%9C%93%E7%89%87-%E7%B5%A6%E5%B7%9D%E6%99%AE-133438644.html",
+          "source": "Yahoo奇摩",
+          "score": 0.85,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 372.61,
+      "change_pct": -3.82,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.18,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "輝達嚴查台廠引擔憂 專家解析對台股影響",
+          "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%9A%B4%E6%9F%A5%E5%8F%B0%E5%BB%A0%E5%BC%95%E6%93%94%E6%86%82-%E5%B0%88%E5%AE%B6%E8%A7%A3%E6%9E%90%E5%B0%8D%E5%8F%B0%E8%82%A1%E5%BD%B1%E9%9F%BF-080916987.html",
+          "source": "Yahoo奇摩",
+          "score": 0.95,
+          "side": "short"
+        },
+        {
+          "title": "輝達急喊卡台廠出貨？嚴防AI伺服器違規轉運中國 經部證實三點",
+          "url": "https://news.cnyes.com/news/id/6682116",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "short"
+        },
+        {
+          "title": "華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常",
+          "url": "https://news.cnyes.com/news/id/6681925",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.035,
+      "change_pct": 0.3554,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.15,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股震盪 聚焦聯準會利率決策",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%9C%87%E7%9B%AA-%E8%81%9A%E7%84%A6%E8%81%AF%E6%BA%96%E6%9C%83%E5%88%A9%E7%8E%87%E6%B1%BA%E7%AD%96-083321685.html",
+          "source": "Yahoo奇摩",
+          "score": 0.43,
+          "side": "long"
+        },
+        {
+          "title": "美銀示警全球升息潮恐引爆美股修正！美債實質殖利率逼近3% AI股面臨考驗",
+          "url": "https://news.cnyes.com/news/id/6681736",
+          "source": "鉅亨",
+          "score": 0.41,
+          "side": "long"
+        },
+        {
+          "title": "「美國面臨的是通縮」 川普要求大幅降息：高利率致房市「死寂」 Fed難辭其咎",
+          "url": "https://news.cnyes.com/news/id/6682124",
+          "source": "鉅亨",
+          "score": 0.41,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2034,
+      "change_pct": -0.5646,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9613,
+      "change_pct": 0.3175,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.795,
+      "change_pct": 0.5561,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 634,
+    "long": {
+      "n": 271,
+      "hit": 136,
+      "avg": 0.1646
+    },
+    "short": {
+      "n": 103,
+      "hit": 41,
+      "avg": -0.901
+    },
+    "skip": {
+      "n": 260,
+      "hit": 25
+    },
+    "base": {
+      "n": 634,
+      "hit": 343,
+      "avg": 0.427
+    },
+    "kinds": {
+      "us": {
+        "n": 247,
+        "hit": 81
+      },
+      "index": {
+        "n": 78,
+        "hit": 29
+      },
+      "sector": {
+        "n": 204,
+        "hit": 55
+      },
+      "fx": {
+        "n": 105,
+        "hit": 37
+      }
+    },
+    "tokens": 565412,
+    "usd": 0.017
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
