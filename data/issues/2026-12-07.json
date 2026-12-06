@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T07:00:59.762+08:00",
+  "edition": 28,
+  "headline": {
+    "title": "Intel 證實 Hyper-Threading 硬體缺陷",
+    "summary": "Intel confirms a security flaw in Hyper-Threading technology for several CPUs, including Alder Lake, Raptor Lake, and Meteor Lake. The article notes that this specific hardware vulnerability is currently unfixable through software patches.",
+    "why": "確認硬體級別安全漏洞將迫使企業重新評估現有 x86 架構機器的風險管理策略與遷移成本。",
+    "importance": 5,
+    "source_name": "Hacker News Front Page 200+",
+    "source_url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+    "original_title": "Intel confirms Hyper-Threading flaw in several CPUs",
+    "original_lang": "en",
+    "published_at": "2026-12-06T07:53:47.000Z",
+    "tags": [
+      "Intel",
+      "CPU",
+      "Security"
+    ]
+  },
+  "brief": "Intel 證實 Hyper-Threading 硬體缺陷無法以軟體修補，與 OpenAI 及 Anthropic 揭露 AI 模型加密漏洞並通報美國國家安全局的事件，共同凸顯出數位技術層面的安全隱患。在這同時，剛果民主共和國發生武裝攻擊，導致兩名運輸 Ebola 救濟物資的工作人員身亡，顯示人道主義任務在該地區面臨嚴峻的安全風險。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "高通25.74億台幣收購見臻科技 補強AI眼鏡眼動追蹤",
+          "summary": "經濟部投資審議會12月4日核准高通以約25.74億新台幣取得見臻科技全數股份。見臻科技主攻AR/VR與AI眼鏡的眼動追蹤，產品以Snapdragon XR平台為運算基礎。",
+          "why": "強化AI硬體在空間感知上的關鍵能力，影響AR/VR裝置開發與市場競爭格局。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43107-qualcomm-acquires-ganzin-technology-nt2574-billion-eye-tracking-xr-ai-glasses",
+          "original_title": "高通以約新台幣 25.74 億元收購見臻科技，補上 AI 眼鏡的眼動追蹤拼圖",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T04:38:00.000Z",
+          "tags": [
+            "高通",
+            "M&A",
+            "XR"
+          ]
+        },
+        {
+          "title": "JetBrains推出自願離職方案 執行長稱AI改變開發方式",
+          "summary": "JetBrains於12月1日宣布推出自願離職方案，執行長表示AI改變開發方式，公司整體團隊規模將縮小。儘管人員縮編，IDE、JetBrains Air與Kotlin產品線仍持續投入。",
+          "why": "顯示軟體工具領域開始透過AI優化人力結構，可能影響開發者工具市場的資源分配。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43105-jetbrains-voluntary-departure-support-programme-smaller-team-air-ai-agents",
+          "original_title": "JetBrains 推出自願離職方案，執行長稱 AI 改變開發方式，公司將縮編",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T02:30:00.000Z",
+          "tags": [
+            "JetBrains",
+            "產業動態",
+            "AI開發"
+          ]
+        },
+        {
+          "title": "Apple研擬建立AI智能體專用App Store專區",
+          "summary": "根據報導，Apple正研發專供AI智能體（agents）的App Store專區，可能與Siri轉型為全功能AI聊天機器人計畫結合。此舉旨在將第三方服務整合進AI生態系統中。",
+          "why": "可能重新定義行動裝置上AI服務的部署與分發模式，影響開發者介面設計。",
+          "importance": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "original_title": "Apple could build an App Store for AI agents",
+          "original_lang": "en",
+          "published_at": "2026-12-06T19:11:59.000Z",
+          "tags": [
+            "Apple",
+            "AI智能體",
+            "應用商店"
+          ]
+        },
+        {
+          "title": "YouTube取消AI音樂貨幣化並推相似性偵測工具",
+          "summary": "YouTube宣布對AI生成音樂取消貨幣化，並推出一項新的相似性偵測工具，以標記竊取藝術家聲音的AI模仿者。此舉緊隨Tidal與Deezer移除純AI生成音樂之權利金池的腳步。",
+          "why": "提高AI內容創作的合規門檻與成本，影響多媒體平台的內容生態與收益模式。",
+          "importance": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+          "original_title": "YouTube is demonetizing AI music",
+          "original_lang": "en",
+          "published_at": "2026-12-06T16:21:15.000Z",
+          "tags": [
+            "YouTube",
+            "AI音樂",
+            "版權"
+          ]
+        },
+        {
+          "title": "Datasette推出AI助手Agent 可分析SQLite資料庫與圖表",
+          "summary": "Simon Willison發布Datasette Agent，這是一個可分析SQLite資料庫的AI助手，並能整合Datasette Charts以自動添加圖表註解。該工具允許使用者透過對話式介面探索數據，並展示於preview instance。",
+          "why": "提供輕量級數據分析自動化方案，適合用於快速建置內部數據儀表板與探索性分析。",
+          "importance": 3,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "original_title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+          "original_lang": "en",
+          "published_at": "2026-12-05T23:57:34.000Z",
+          "tags": [
+            "Datasette",
+            "開源工具",
+            "數據分析"
+          ]
+        },
+        {
+          "title": "Pangram執行長稱其AI偵測工具並非無懈可擊",
+          "summary": "Pangram執行長Max Spero表示，不應該將公司的AI偵測工具視為「無懈可擊」，強調其偵測結果存在局限性。",
+          "why": "提醒在使用AI偵測工具時需考量其準確度限制，避免過度高估其判斷能力。",
+          "importance": 2,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+          "original_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "original_lang": "en",
+          "published_at": "2026-12-06T16:32:36.000Z",
+          "tags": [
+            "AI偵測",
+            "Pangram",
+            "工具限制"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "開源模型成可靠數學研究助手",
+          "summary": "Tencent AI 發布研究，展示如何利用開源模型輔助數學家進行可靠的研究工作。該項目旨在提升模型在數學推理場景中的準確性與可用性。",
+          "why": "開源模型在專業科學領域（如數學推導）的可靠性突破，為跨學科研發提供了低成本、可驗證的 AI 工具選項。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "original_title": "Making open-source models reliable research assistants for mathematicians",
+          "original_lang": "en",
+          "published_at": "2026-12-06T16:04:41.000Z",
+          "tags": [
+            "Open-Source LLM",
+            "Math",
+            "AI Research"
+          ]
+        },
+        {
+          "title": "Agent 記憶機制的苦澀教訓",
+          "summary": "文章探討了 AI Agent 記憶機制中的「苦澀教訓」。重點在於討論如何通過架構優化來解決長期記憶管理的挑戰，而非僅依賴參數擴展。",
+          "why": "提供構建長期運作 AI 代理時的架構參考，有助於避免在記憶管理上投入過多資源卻收效甚微的設計錯誤。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "original_title": "The bitter lesson for agent memory",
+          "original_lang": "en",
+          "published_at": "2026-12-06T00:06:28.000Z",
+          "tags": [
+            "AI Agents",
+            "Memory",
+            "Architecture"
+          ]
+        },
+        {
+          "title": "LLM 介面常見設計缺陷與改進",
+          "summary": "作者列舉了 LLM 用戶介面中常見的體驗問題，並提出改進建議。重點在於如何設計更直觀的操作流程以提升使用者對模型輸出的信任度。",
+          "why": "優化 AI 產品的使用者體驗有助於降低操作門檻，使非技術背景員工也能更有效地整合 AI 工具於日常工作中。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+          "original_title": "LLM UI smells and how to avoid them",
+          "original_lang": "en",
+          "published_at": "2026-12-06T13:36:11.000Z",
+          "tags": [
+            "LLM UI",
+            "Product Design",
+            "UX"
+          ]
+        },
+        {
+          "title": "本地部署模型性能已足夠",
+          "summary": "部落格文章認為目前的本地部署模型在特定任務上已具備足夠的性能。作者認為對於許多非前沿探索性的應用場景，本地模型已能滿足需求。",
+          "why": "對企業而言，本地模型性能夠意味著在隱私敏感場景下可替代雲端 API，從而降低長期數據處理成本與合規風險。",
+          "importance": 2,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+          "original_title": "Local models are good enough now",
+          "original_lang": "en",
+          "published_at": "2026-12-06T12:32:50.000Z",
+          "tags": [
+            "Local LLM",
+            "Inference",
+            "Cost"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "剛果Ebola救濟物資運輸人員遇襲身亡",
+          "summary": "世界衛生組織總幹事證實剛果民主共和國發生武裝攻擊，兩名負責運輸Ebola疫情救濟物資的工作人員遇害。此事件凸顯在該地區執行大流行病應變任務時面臨的嚴峻安全風險。",
+          "why": "供應鏈與現場人員的安全受到武裝衝突威脅，可能導致Ebola應變延宕，增加區域疫情擴散風險。",
+          "importance": 4,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/",
+          "original_title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+          "original_lang": "en",
+          "published_at": "2026-12-06T18:46:57.000Z",
+          "tags": [
+            "Ebola",
+            "剛果",
+            "人道主義危機"
+          ]
+        },
+        {
+          "title": "環釋1.4萬本報告訓練AI理解環境術語",
+          "summary": "台灣環境部釋出累積超過20年的近1.4萬本環境研究報告，包含約35億詞元的數據，用於訓練人工智慧模型。旨在幫助AI理解生活與環境專業術語，提升民眾提問後的解答準確度。",
+          "why": "高品質的本國語言與領域數據能顯著提升LLM在垂直領域的推理與問答能力，降低幻覺發生率。",
+          "importance": 3,
+          "source_name": "中央社 生活健康",
+          "source_url": "https://www.cna.com.tw/news/ahel/202612060121.aspx",
+          "original_title": "環境部釋1.4萬本研究報告 訓練AI更在地化",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T08:01:50.000Z",
+          "tags": [
+            "生成式AI",
+            "環境數據",
+            "本地化模型"
+          ]
+        },
+        {
+          "title": "學者憂高齡換照後交通風險轉移至微電車",
+          "summary": "學者指出高齡長者繳回駕照後，若缺乏適當替代交通方案，可能轉向無照開車或騎乘微電動車，導致交通風險形式轉移。建議需依據城鄉需求調整幸福巴士與小黃的補助，並加強替代運具管理。",
+          "why": "政策配套若未考量替代方案的風險，可能創造新的道路安全隐患，影響公共健康與交通秩序。",
+          "importance": 2,
+          "source_name": "中央社 生活健康",
+          "source_url": "https://www.cna.com.tw/news/ahel/202612060100.aspx",
+          "original_title": "無照開車、微電車上路 學者憂高齡交通風險轉移",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T06:45:05.000Z",
+          "tags": [
+            "高齡化",
+            "交通規劃",
+            "風險管理"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "經濟部研議擴大高階晶片出口管制",
+          "summary": "經濟部表示，正依據台美對等貿易協定承諾及貿易法授權，研議擴大高階晶片等高科技貨品的出口管制配套作法，並持續與相關業者溝通。此舉背景為輝達執行長赴美接受國會約談及聽證會，美方要求加強晶片管控，導致台廠供應鏈出現震動。",
+          "why": "出口管制規則的調整將直接影響高階晶片的貿易合規成本，迫使上游供應商重新評估合規策略與營運風險。",
+          "importance": 5,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612060178.aspx",
+          "original_title": "經濟部：研議擴大高階晶片等出口管制配套作法",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T12:36:57.000Z",
+          "tags": [
+            "出口管制",
+            "半導體",
+            "台美貿易"
+          ]
+        },
+        {
+          "title": "AI無標記步態量測系統導入醫院",
+          "summary": "資策會與陽明交通大學團隊研發AI無標記動作捕捉系統，僅需4台高解析度相機即可量測步態，目前準確率達97%。該系統已導入醫院，協助醫療團隊掌握脊椎術後、中風等患者的復健進度。",
+          "why": "無需穿戴感測器的量化技術降低了數據收集門檻，有助於提升復健追蹤的準確度與臨床應用效率。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/afe/202612060025.aspx",
+          "original_title": "AI量測步態免穿戴 助攻精準醫療掌握復健進度",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T02:28:19.000Z",
+          "tags": [
+            "AI醫療",
+            "生物力學",
+            "行動健康"
+          ]
+        },
+        {
+          "title": "美股實施23小時5天全天候交易",
+          "summary": "美國股市於6日開始施行每週5天、每天23小時的近乎全天候交易模式。市場預期初期投資人仍以一般交易時段為主，但夜間新聞資訊將直接反映在股價上，全球關注此變化對主要股市資金動向的影響。",
+          "why": "交易時長的延長改變了資產價格發現機制，可能影響跨市場投資策略的執行與流動性分布。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612070008.aspx",
+          "original_title": "美股23/5新制將起跑 台美市場全天候掛鉤",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T22:08:07.000Z",
+          "tags": [
+            "金融交易",
+            "市場監管",
+            "美股"
+          ]
+        },
+        {
+          "title": "國銀富豪戶資產規模破3.4兆元",
+          "summary": "金管會統計顯示，截至2026年10月底，國銀高資產客戶管理資產規模增至3兆4105億元，月增1722億元。同時，富豪戶存款比率降至38.3%，創近5年新低，顯示存款信心受台股修正影響有限。",
+          "why": "高淨值客戶的資金配置趨勢反映了特定資產階層的風險偏好與對經濟景氣的感受。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612060126.aspx",
+          "original_title": "國銀富豪戶管理資產規模破3.4兆元 存款比率探近5年新低",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T08:48:02.000Z",
+          "tags": [
+            "金融數據",
+            "資產管理",
+            "銀行"
+          ]
+        },
+        {
+          "title": "花蓮狐蝠數量增至210隻",
+          "summary": "林保署與花蓮縣府合作優化棲地，目標5年內將花蓮的台灣狐蝠數量提升至500隻。花蓮是全台台灣狐蝠族群最穩定的縣市，近年數量已從50隻增加到210隻，但仍屬極度瀕危的一級保育類野生動物。",
+          "why": "量化保育指標顯示棲地優化策略對極度瀕危物種的族群恢復具有實質幫助。",
+          "importance": 2,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/838859",
+          "original_title": "林保署與花縣合作優化棲地 盼提升一級保育類狐蝠數量",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T11:48:44.000Z",
+          "tags": [
+            "保育生物",
+            "生態監測",
+            "花蓮"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "OpenAI與Anthropic揭露AI模型加密漏洞",
+          "summary": "OpenAI 與 Anthropic 研究發現大語言模型安全系統存在漏洞，並向美國國家安全局揭露此風險。該發現促使美國發布針對加密技術的警告，強調 AI 模型在執行密碼學任務時可能導致的安全隱患。",
+          "why": "揭示生成式 AI 在密碼學應用上的具體安全缺陷，為企業部署 AI 自動化流程提供必要的風險評估依據。",
+          "importance": 5,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T04:35:43.000Z",
+          "tags": [
+            "AI安全",
+            "加密技術",
+            "資安風險"
+          ]
+        },
+        {
+          "title": "研究指中國黑名單AI業者仍倚賴輝達晶片",
+          "summary": "CNN 取得的研究指出，名列美國商務部黑名單的中國 AI 業者智譜（Zhipu），其訓練 AI 模型的算力仍高度依賴輝達（NVIDIA）晶片。這顯示儘管面臨出口管制，中國實體仍可能透過非官方管道獲取關鍵硬體。",
+          "why": "反映高科技出口管制在實際執行層面的滲透狀況，影響企業評估跨國 AI 模型採購的合規與供應風險。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612060188.aspx",
+          "original_title": "CNN：中企名列美國黑名單 疑仍靠輝達晶片訓練AI模型",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T14:06:25.000Z",
+          "tags": [
+            "AI晶片",
+            "中美關係",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "美官員懷疑中情局遭AI工具輔助的駭客入侵",
+          "summary": "《紐約時報》報導，美國中情局與聯邦調查局近期遭受的入侵事件，疑似與中國背景的駭客使用先進 AI 工具有關。美國官員擔憂 AI 技術發展正使網路攻擊的規模與精準度大幅升級。",
+          "why": "顯示 AI 已成為國家級網路攻擊的核心工具，企業需重新評估面對自動化攻擊的防禦策略。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/中情局等遭入侵-媒体：美官员怀疑背后是中国/a-80153085?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "中情局等遭入侵 媒体：美官员怀疑背后是中国",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T14:44:00.000Z",
+          "tags": [
+            "網路安全",
+            "地緣政治",
+            "AI應用"
+          ]
+        },
+        {
+          "title": "哈瑪斯軍事部門負責人據報在加薩遇擊身亡",
+          "summary": "以色列國防軍（IDF）表示，哈瑪斯軍事部門負責人 Nafez Sabih 在加薩的夜間空襲中喪生。以軍稱此舉旨在消除其帶來的威脅，此事件可能影響哈瑪斯當前的指揮結構。",
+          "why": "高層軍事領導人的變動將直接影響加薩衝突的戰術走向與未來談判基礎。",
+          "importance": 2,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Hamas military chief killed in overnight Gaza strike",
+          "original_lang": "en",
+          "published_at": "2026-12-06T12:17:02.000Z",
+          "tags": [
+            "中東局勢",
+            "軍事衝突",
+            "領導層變動"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "Verstappen 以極致駕駛重申 F1 代內統治地位",
+          "summary": "Max Verstappen 透過一場被評為其生涯最偉大的駕駛表現，向外界宣示其作為當代最具影響力車手的身分。儘管 Kimi Antonelli 在該年度 F1 賽季中表現搶眼，Verstappen 以具體的競賽成果重新定義了自身地位。",
+          "why": "展示頂尖竞技賽事中技術極限與心理韌性的真實案例，對追求極致效率的領域具有間接啟發意義。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+          "original_lang": "en",
+          "published_at": "2026-12-06T19:27:42.000Z",
+          "tags": [
+            "F1",
+            "Verstappen"
+          ]
+        },
+        {
+          "title": "曼城財會違規調查出爐 958 頁判決揭露關鍵細節",
+          "summary": "獨立的委員會發布了長達 958 頁的判決，針對曼城財會違規事件進行詳細調查。BBC Sport 整理了該判決中的關鍵數據與細節，揭示其財務欺詐的具體結構。",
+          "why": "顯示大型機構在合規與數據透明度上的嚴肅後果，對重視數據完整性與監管風險的專業人士具參考價值。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+          "original_title": "The powerful figures and detail behind Man City deception - over 958 pages",
+          "original_lang": "en",
+          "published_at": "2026-12-06T18:46:09.000Z",
+          "tags": [
+            "曼徹斯特城",
+            "體育治理"
+          ]
+        },
+        {
+          "title": "楊昆弼射擊世盃總決賽銀牌 首度叩關年終賽奪牌",
+          "summary": "台灣男子不定向飛靶好手楊昆弼在義大利羅馬舉行的 ISSF 射擊世界盃總決賽中，於最終輪以 26 比 27 惜敗獲得銀牌。這是他第五度參加年終賽首次奪牌，展現了穩定的競賽表現。",
+          "why": "體現長期訓練與數據分析在精細動作競技中的累積效應，是持續改進流程的具體範例。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612060194.aspx",
+          "original_title": "射擊世界盃總決賽 楊昆弼表現倒吃甘蔗奪不定向飛靶銀牌",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T15:30:41.000Z",
+          "tags": [
+            "射擊",
+            "國際賽事"
+          ]
+        },
+        {
+          "title": "台灣海洋奪中職聯軍首座冬盟冠軍 高國輝寫下歷史",
+          "summary": "台灣海洋隊在亞洲冬季棒球聯盟冠軍戰中，以 3 比 2 險勝日職聯隊，為中華職棒聯軍首次奪得冬盟冠軍。總教練高國輝也因此成為冬盟史上第三位率隊奪冠的台灣籍教練。",
+          "why": "代表在地團隊透過戰略優化與執行力，在跨國高壓競爭中取得實質突破，展現組織變革成果。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612060185.aspx",
+          "original_title": "台灣海洋奪中職聯軍冬盟首冠 高國輝成台灣教頭第3人",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T13:47:18.000Z",
+          "tags": [
+            "棒球",
+            "台灣運動"
+          ]
+        },
+        {
+          "title": "柯秉中連拿 9 局 CTPBA 高雄站奪冠 生涯二度稱王",
+          "summary": "在 2026 CTPBA 職業撞球巡迴賽高雄站冠軍戰中，頭號種子柯秉中以 11 比 3 擊敗許睿安。柯秉中連拿 9 局鎖定勝局，奪得生涯第二次該賽事冠軍。",
+          "why": "反映職業運動中經驗累積與穩定輸出對最終結果的關鍵影響，提供競技表現分析的數據點。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612060184.aspx",
+          "original_title": "CTPBA職業撞球巡迴賽高雄站 柯秉中連拿9局賽史2度奪冠",
+          "original_lang": "zh",
+          "published_at": "2026-12-06T13:44:16.000Z",
+          "tags": [
+            "撞球",
+            "CTPBA"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3025,
+    "kept": 28,
+    "jev_cost_usd": 0.003638,
+    "llm_cost_usd": 0.00113
+  }
+}
