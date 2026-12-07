@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:41:13.305+08:00",
+  "us_market_date": "2026-12-07",
+  "market_date": "2026-12-07",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/07 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 2,
+    "bear": 1,
+    "neutral": 9
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7222.54,
+      "change_pct": -1.0214,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.326,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Update: Wall Street Logs Back-to-Back Declines as Tesla, Nvidia Slide",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-logs-back-back-213805716.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.85,
+          "side": "long"
+        },
+        {
+          "title": "Stock Market Today: Dow Falls, Megacaps Shine; Anthropic Skids Amid This Dario Amodei Warning (Live Coverage)",
+          "url": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.84,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 23826.035,
+      "change_pct": -1.4915,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.765,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+          "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "美股收盤／特斯拉重挫10.4%、輝達跌5.7%道瓊跌340點，費半跌近4%",
+          "url": "https://news.cnyes.com/news/id/6683805",
+          "source": "鉅亨",
+          "score": 0.96,
+          "side": "long"
+        },
+        {
+          "title": "美股開盤／特斯拉重挫逾12%、輝達跌約8.5%那斯達克開低1.1%，道瓊逆勢上漲",
+          "url": "https://news.cnyes.com/news/id/6683582",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50420.61,
+      "change_pct": -0.6702,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.037,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
+          "url": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "Boeing Stock Slides As Analyst Cuts 737 Production, Free Cash Flow Forecasts",
+          "url": "https://finance.yahoo.com/m/8ec5f856-b69d-33a7-b6ec-01e9f2a90243/boeing-stock-slides-as.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.9,
+          "side": "short"
+        },
+        {
+          "title": "US Equity Markets End Lower Amid Nvidia Concerns, Tesla-SpaceX Merger Talks End",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212638717.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.79,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 8991.846,
+      "change_pct": -3.9587,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.055,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "標普市值縮水12%近三分之二來自輝達、美光、博通！匯豐：年底有望漂亮反彈",
+          "url": "https://news.cnyes.com/news/id/6683629",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "〈美股盤後〉特斯拉崩10% 輝達再挫近6% 費半摔約4% 台積ADR失守350美元",
+          "url": "https://news.cnyes.com/news/id/6683755",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "美股收盤／特斯拉重挫10.4%、輝達跌5.7%道瓊跌340點，費半跌近4%",
+          "url": "https://news.cnyes.com/news/id/6683805",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38886.28,
+      "change_pct": -5.07,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.462,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "外資賣超107億元呈連二賣 倒貨00406A 38.4萬張 台指期空單反減6608口",
+          "url": "https://news.cnyes.com/news/id/6683028",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "外資才賣百億台股就崩2千點！到底誰在砸盤？專家揭「真正元凶」",
+          "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E6%89%8D%E8%B3%A3%E7%99%BE%E5%84%84%E5%8F%B0%E8%82%A1%E5%B0%B1%E5%B4%A92%E5%8D%83%E9%BB%9E-%E5%88%B0%E5%BA%95%E8%AA%B0%E5%9C%A8%E7%A0%B8%E7%9B%A4-%E5%B0%88%E5%AE%B6%E6%8F%AD-%E7%9C%9F%E6%AD%A3%E5%85%83%E5%87%B6-123100715.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "台股狂瀉2077點！法人揭三階段抄底策略：先看本周「2大關鍵日」",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E7%8B%82%E7%80%892077%E9%BB%9E-%E6%B3%95%E4%BA%BA%E6%8F%AD%E4%B8%89%E9%9A%8E%E6%AE%B5%E6%8A%84%E5%BA%95%E7%AD%96%E7%95%A5-%E5%85%88%E7%9C%8B%E6%9C%AC%E5%91%A8-2%E5%A4%A7%E9%97%9C%E9%8D%B5%E6%97%A5-183500279.html",
+          "source": "Yahoo奇摩",
+          "score": 0.97,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 625.5,
+      "change_pct": -8.97,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.283,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股血洗2077點跌破四萬大關！還會再跌嗎？陳重銘：年底前緊盯3件事",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%A1%80%E6%B4%972077%E9%BB%9E%E8%B7%8C%E7%A0%B4%E5%9B%9B%E8%90%AC%E5%A4%A7%E9%97%9C-%E9%82%84%E6%9C%83%E5%86%8D%E8%B7%8C%E5%97%8E-%E9%99%B3%E9%87%8D%E9%8A%98-%E5%B9%B4%E5%BA%95%E5%89%8D%E7%B7%8A%E7%9B%AF3%E4%BB%B6%E4%BA%8B-155700609.html",
+          "source": "Yahoo奇摩",
+          "score": 0.94,
+          "side": "short"
+        },
+        {
+          "title": "AI算力竟成比特幣崩跌導火線？市場雜音發酵，年底作帳行情還走得下去嗎？",
+          "url": "https://news.cnyes.com/news/id/6682952",
+          "source": "鉅亨",
+          "score": 0.59,
+          "side": "short"
+        },
+        {
+          "title": "營收速報 - 川湖(2059)11月營收45.56億元年增率高達174.58％",
+          "url": "https://news.cnyes.com/news/id/6683165",
+          "source": "鉅亨",
+          "score": 0.3,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1334.95,
+      "change_pct": -5.24,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.008,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "摩爾定律撞牆後錢往哪走？高盛點名五大環節：台積電、定製ASIC、先進封裝成2028主戰場",
+          "url": "https://news.cnyes.com/news/id/6682507",
+          "source": "鉅亨",
+          "score": 0.96,
+          "side": "long"
+        },
+        {
+          "title": "台股重挫2,077點失守3萬911月底本益比已下滑近兩成",
+          "url": "https://news.cnyes.com/news/id/6683492",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "short"
+        },
+        {
+          "title": "川普親赴台積電動土典禮與魏哲家同框 中意金鏟子獲贈金晶圓",
+          "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E8%A6%AA%E8%B5%B4%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8B%95%E5%9C%9F%E5%85%B8%E7%A6%AE%E8%88%87%E9%AD%8F%E5%93%B2%E5%AE%B6%E5%90%8C%E6%A1%86-%E4%B8%AD%E6%84%8F%E9%87%91%E9%8F%9F%E5%AD%90%E7%8D%B2%E8%B4%88%E9%87%91%E6%99%B6%E5%9C%93-125300958.html",
+          "source": "Yahoo奇摩",
+          "score": 0.84,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 352.04,
+      "change_pct": -5.52,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.215,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股暴跌2000點 ，本周仍有未爆彈危機？下一波主角換誰做?",
+          "url": "https://news.cnyes.com/news/id/6683012",
+          "source": "鉅亨",
+          "score": 0.9,
+          "side": "short"
+        },
+        {
+          "title": "〈電子五哥營收〉英業達11月營收851.36億元年月雙增 Q4出貨主力為ASIC不受輝達風波影響",
+          "url": "https://news.cnyes.com/news/id/6683090",
+          "source": "鉅亨",
+          "score": 0.58,
+          "side": "short"
+        },
+        {
+          "title": "營收速報 - 技嘉(2376)11月營收629.53億元年增率高達104.86％",
+          "url": "https://news.cnyes.com/news/id/6683175",
+          "source": "鉅亨",
+          "score": 0.27,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.964,
+      "change_pct": 0.1397,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.147,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "新台幣33元關卡有撐？林啟超：再貶空間有限 估明年美元前高後低",
+          "url": "https://news.cnyes.com/news/id/6682959",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "市場已先踩煞車Fed還要升息？債券投資人憂經濟被推向衰退",
+          "url": "https://news.cnyes.com/news/id/6683713",
+          "source": "鉅亨",
+          "score": 0.39,
+          "side": "long"
+        },
+        {
+          "title": "台灣升息條件已成熟？國泰世華：12月、明年3月都有半碼空間 央行陷兩難",
+          "url": "https://news.cnyes.com/news/id/6682872",
+          "source": "鉅亨",
+          "score": 0.37,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2034,
+      "change_pct": -0.5646,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9525,
+      "change_pct": -0.1572,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.865,
+      "change_pct": 0.7528,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 725,
+    "long": {
+      "n": 329,
+      "hit": 136,
+      "avg": -0.5589
+    },
+    "short": {
+      "n": 133,
+      "hit": 71,
+      "avg": 0.1333
+    },
+    "skip": {
+      "n": 263,
+      "hit": 25
+    },
+    "base": {
+      "n": 725,
+      "hit": 343,
+      "avg": -0.0984
+    },
+    "kinds": {
+      "us": {
+        "n": 290,
+        "hit": 95
+      },
+      "index": {
+        "n": 90,
+        "hit": 37
+      },
+      "sector": {
+        "n": 236,
+        "hit": 63
+      },
+      "fx": {
+        "n": 109,
+        "hit": 37
+      }
+    },
+    "tokens": 594946,
+    "usd": 0.0178
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
