@@ -1,0 +1,435 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T06:41:10.508+08:00",
+  "us_market_date": "2026-12-08",
+  "market_date": "2026-12-08",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/08 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 3,
+    "bear": 0,
+    "neutral": 9
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7257.08,
+      "change_pct": 0.4782,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.268,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/interesting-fact-nvidia-took-enron-200846660.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.88,
+          "side": "long"
+        },
+        {
+          "title": "【盤前】美股反彈靜待Fed升息決策！台指夜盤下跌101點 台股拚重返3萬9",
+          "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BD%88%E9%9D%9C%E5%BE%85fed%E5%8D%87%E6%81%AF%E6%B1%BA%E7%AD%96-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E4%B8%8B%E8%B7%8C101%E9%BB%9E-%E5%8F%B0%E8%82%A1%E6%8B%9A%E9%87%8D%E8%BF%943%E8%90%AC9-222000950.html",
+          "source": "Yahoo奇摩",
+          "score": 0.77,
+          "side": "long"
+        },
+        {
+          "title": "美股開盤／三大指數反彈市場等Fed決策",
+          "url": "https://news.cnyes.com/news/id/6685224",
+          "source": "鉅亨",
+          "score": 0.73,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24026.105,
+      "change_pct": 0.8397,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.363,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "美股收盤／微軟漲4%領科技股反彈輝達連五跌",
+          "url": "https://news.cnyes.com/news/id/6685371",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "Jim Cramer Weighed Selling Microsoft Before Its OpenAI Deal Changed",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-weighed-selling-microsoft-184227578.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.94,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50738.8,
+      "change_pct": 0.6311,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.026,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Stocks Erase Early Gains as Nvidia and Bitcoin Turn Lower",
+          "url": "https://www.barchart.com/story/news/9190353/stocks-erase-early-gains-as-nvidia-and-bitcoin-turn-lower?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.85,
+          "side": "short"
+        },
+        {
+          "title": "Dow Jones Networking Giant Cisco Systems, CrowdStrike Near Buy Points",
+          "url": "https://finance.yahoo.com/m/491cf18b-ffd7-34b1-b93e-234819b35bf8/dow-jones-networking-giant.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.8,
+          "side": "long"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Rise Late Afternoon",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-210228926.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.27,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 8933.823,
+      "change_pct": -0.6453,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.24,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈美股早盤〉輝達反彈救援AI股！主要指數開高 道瓊拚終結連三黑",
+          "url": "https://news.cnyes.com/news/id/6684940",
+          "source": "鉅亨",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "美股收盤／微軟漲4%領科技股反彈輝達連五跌",
+          "url": "https://news.cnyes.com/news/id/6685371",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "輝達延遲財報、OpenAI 營收失速！台股跌破年線後，這兩週重磅事件決定生死？",
+          "url": "https://news.cnyes.com/news/id/6682796",
+          "source": "鉅亨",
+          "score": 0.86,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38976.81,
+      "change_pct": 0.23,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.135,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "三大法人賣281億無效！台股差一哩路光復39K 股民嘆：大哥沒錢了",
+          "url": "https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B3%A3281%E5%84%84%E7%84%A1%E6%95%88-%E5%8F%B0%E8%82%A1%E5%B7%AE-%E5%93%A9%E8%B7%AF%E5%85%89%E5%BE%A939k-%E8%82%A1%E6%B0%91%E5%98%86-%E5%A4%A7%E5%93%A5%E6%B2%92%E9%8C%A2%E4%BA%86-101600912.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "外資大賣249億元 倒貨ETF正二、連4天調節大賣台積電",
+          "url": "https://news.cnyes.com/news/id/6685050",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "〈台股盤前要聞〉11月CPI連7月突破通膨警戒、外資連四天減碼台積電",
+          "url": "https://news.cnyes.com/news/id/6685163",
+          "source": "鉅亨",
+          "score": 0.75,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 362.96,
+      "change_pct": 3.1,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.095,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "《價值型投資 最新產業研究報告》緯穎 (6669-TW) 氣冷機櫃已放量，液冷與新平台接棒",
+          "url": "https://news.cnyes.com/news/id/6684929",
+          "source": "鉅亨",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "〈電子五哥營收〉廣達前11月營收3.68兆元續創高 伺服器出貨以CSP為主不受輝達風波影響",
+          "url": "https://news.cnyes.com/news/id/6684862",
+          "source": "鉅亨",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "〈電子五哥營收〉緯創前11月營收3.85兆元續創高 AI伺服器帶動Q4迎高峰",
+          "url": "https://news.cnyes.com/news/id/6684673",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1331.63,
+      "change_pct": -0.25,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.049,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台日攜手「晶」進！台積電2030年在地採購拚6成 日系半導體廠擴大來台投資",
+          "url": "https://news.cnyes.com/news/id/6685130",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "〈台股開盤〉開盤一度跌逾600點後收斂由黑翻紅 聯發科、鴻海翻紅 台積電跌約1%",
+          "url": "https://news.cnyes.com/news/id/6683955",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "〈台股盤前要聞〉11月CPI連7月突破通膨警戒、外資連四天減碼台積電",
+          "url": "https://news.cnyes.com/news/id/6685163",
+          "source": "鉅亨",
+          "score": 0.77,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 623.34,
+      "change_pct": -0.35,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.351,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "國巨*11月營收續創單月新高 華新科年增5成",
+          "url": "https://news.cnyes.com/news/id/6685153",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "營收速報 - 欣興(3037)11月營收197.51億元年增率高達71.14％",
+          "url": "https://news.cnyes.com/news/id/6685009",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "long"
+        },
+        {
+          "title": "欣興11月營收以197億元再登峰 明起將買回3000張庫藏股護盤",
+          "url": "https://news.cnyes.com/news/id/6685038",
+          "source": "鉅亨",
+          "score": 0.75,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.959,
+      "change_pct": -0.2445,
+      "decimals": 4,
+      "call": "bull",
+      "net": 0.375,
+      "news_count": 4,
+      "fx_hint": "外幣偏強／台幣偏貶",
+      "news": [
+        {
+          "title": "〈台幣〉聯準會決策倒數美元高檔有撐 台幣小貶2.4分收32.979元",
+          "url": "https://news.cnyes.com/news/id/6685025",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "澳元跌至一年新低 澳洲央行按兵不動激發降息押注",
+          "url": "https://news.cnyes.com/news/id/6684218",
+          "source": "鉅亨",
+          "score": 0.42,
+          "side": "long"
+        },
+        {
+          "title": "〈紐約匯市〉美元徘徊21個月高點 市場等待Fed升息",
+          "url": "https://news.cnyes.com/news/id/6685033",
+          "source": "鉅亨",
+          "score": 0.4,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2029,
+      "change_pct": -1.2935,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.945,
+      "change_pct": -0.0707,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.016,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "中國前11月外貿進出口49.8兆元人民幣 背後藏著新亮點",
+          "url": "https://news.cnyes.com/news/id/6685029",
+          "source": "鉅亨",
+          "score": 0.39,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.85,
+      "change_pct": 3.6577,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 761,
+    "long": {
+      "n": 354,
+      "hit": 151,
+      "avg": -0.4927
+    },
+    "short": {
+      "n": 143,
+      "hit": 75,
+      "avg": 0.0756
+    },
+    "skip": {
+      "n": 264,
+      "hit": 25
+    },
+    "base": {
+      "n": 761,
+      "hit": 363,
+      "avg": -0.0726
+    },
+    "kinds": {
+      "us": {
+        "n": 306,
+        "hit": 105
+      },
+      "index": {
+        "n": 94,
+        "hit": 41
+      },
+      "sector": {
+        "n": 248,
+        "hit": 68
+      },
+      "fx": {
+        "n": 113,
+        "hit": 37
+      }
+    },
+    "tokens": 624650,
+    "usd": 0.0187
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
