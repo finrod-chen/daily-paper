@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:01:04.361+08:00",
+  "edition": 30,
+  "headline": {
+    "title": "ADARs 實現精準 DNA 鹼基編輯",
+    "summary": "Nature Biotechnology 發表新研究，展示利用引擎化腺嘌呤去氨酶（ADARs）進行精確 DNA 鹼基編輯。該技術透過錯配程式化的 ADARs，實現了腺嘌呤與胞嘧啶的精確鹼基編輯。",
+    "why": "提供比傳統 CRISPR 更精準的基因修正工具，降低脫靶效應，對遺傳疾病治療研發具重大意義。",
+    "importance": 5,
+    "source_name": "Nature Biotechnology",
+    "source_url": "https://www.nature.com/articles/s41587-026-03367-y",
+    "original_title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+    "original_lang": "en",
+    "published_at": "2026-12-08T00:00:00.000Z",
+    "tags": [
+      "基因編輯",
+      "鹼基編輯",
+      "Nature Biotechnology"
+    ]
+  },
+  "brief": "禮來減重藥 Retatrutide 三期試驗表現優異，提振了企業長期成長信心。美國司法部指控中國商人透過 Megaspeed 轉運輝達晶片以規避管制，凸顯跨國執法難度。市場預期聯準會將升息以對抗高通膨，這將進一步影響全球資本流動與技術產業融資成本。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "Anthropic 禁止 Claude 進行破解加密研究",
+          "summary": "Anthropic 更新使用政策，明確禁止利用 Claude 進行旨在破解或改良加密演算法的安全研究。此舉是基於近期模型展現出的發現密碼學弱點的能力，旨在防止 AI 被用於威脅網際網路安全基礎。",
+          "why": "此舉可能引發業內對於 AI 在資安攻防中雙刃劍效應的監管標準討論，影響防禦性安全研究的資源分配。",
+          "importance": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "original_title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+          "original_lang": "en",
+          "published_at": "2026-12-08T21:31:00.000Z",
+          "tags": [
+            "AI安全",
+            "密碼學",
+            "政策"
+          ]
+        },
+        {
+          "title": "NHN Cloud 遭 Nvidia 驅動漏洞攻擊致大量個資外洩",
+          "summary": "韓國雲端服務商 NHN Cloud 證實遭入侵，攻擊者疑似利用未公開的 Nvidia GPU 驅動程式漏洞進入容器環境。事件波及同集團支付服務 PAYCO，導致逾 600 萬會員資料外洩。初步調查顯示攻擊者已觸及底層虛擬化環境。",
+          "why": "顯示硬體驅動層面漏洞可成為雲端基礎設施的重大攻擊面，且供應鏈依賴帶來的資料外洩風險具有廣泛實體影響。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181117",
+          "original_title": "韓國雲端運算公司NHN Cloud被入侵，駭客疑似利用Nvidia驅動程式弱點得逞",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T03:12:24.000Z",
+          "tags": [
+            "資安",
+            "雲端",
+            "供應鏈風險"
+          ]
+        },
+        {
+          "title": "LG 新能源遭網攻致全球 15 廠一度停工",
+          "summary": "韓國電池大廠 LG 新能源遭網路攻擊，全球 6 國 15 處生產據點一度停工，截至 8 日已有 13 處恢復。同時其旗下資安服務商 LG CNS 亦發現疑似被入侵跡象，兩起事件關聯性尚在確認中。",
+          "why": "突顯了關鍵基礎設施與製造業在面對勒索軟體或破壞性攻擊時的停產風險，影響電動車電池供應鏈穩定性。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181102",
+          "original_title": "韓國電池大廠LG新能源遭網路攻擊，全球15處生產據點一度停工",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T03:12:01.000Z",
+          "tags": [
+            "工業4.0",
+            "資安事件",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "Google Antigravity 週活達 500 萬，強化遠端代理",
+          "summary": "Google Antigravity 週活躍使用者數達 500 萬，並擴充遠端 AI 代理（Remote Agents）功能。該平台允許使用者透過遠端執行環境部署 AI 代理，並重設了 Gemini 模型的使用配額。",
+          "why": "反映 AI 代理從對話轉向執行層面的發展趨勢，提供開發者自動化工作流的具體工具選擇。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43122-google-antigravity-5-million-weekly-active-users-remote-agents-update",
+          "original_title": "Google Antigravity 週活躍使用者達 500 萬，重設 Gemini 配額、強化遠端 AI 代理功能",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T09:30:00.000Z",
+          "tags": [
+            "Google",
+            "AI代理",
+            "產品更新"
+          ]
+        },
+        {
+          "title": "Amazon 投資億美金打造 AI 自主實驗平台",
+          "summary": "Amazon 在 AWS re:Invent 上展示投入最高 1 億美元打造自主科學研究平台。該平台結合機器人與實體實驗，讓 AI 透過迭代實驗發現人類尚未掌握的知識，如催化劑研究突破。",
+          "why": "展示 AI 從純數據驅動轉向結合物理世界實驗的「自動科學研究」路徑，對生技與材料研發的自動化流程具有啟發意義。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43123-aws-reinvent-2026-lila-sciences-bitter-lesson",
+          "original_title": "直擊 AWS re:Invent！從「苦澀的教訓」談起，Amazon 為何投入上億美元讓 AI 自己做實驗？",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T09:31:00.000Z",
+          "tags": [
+            "Amazon",
+            "自動科研",
+            "實驗AI"
+          ]
+        },
+        {
+          "title": "語音轉文字模型量化至 290MB 實現瀏覽器端側執行",
+          "summary": "開發者成功將 Cohere 的 933MB 語音轉文字模型透過 ONNX 量化至 4-bit，縮減至約 290MB。此優化使得該模型能在瀏覽器中透過 WebAssembly 進行即時轉錄，無需雲端連線。",
+          "why": "降低端側部署大型語音模型的硬體門檻，有助於在隱私敏感場景中實作離線即時轉錄功能。",
+          "importance": 2,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/8/earshot/",
+          "original_title": "Earshot: speech to text that stays on your device",
+          "original_lang": "en",
+          "published_at": "2026-12-08T22:38:00.000Z",
+          "tags": [
+            "邊緣AI",
+            "模型壓縮",
+            "端側處理"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "HashiCorp揭露CI系統遭入侵",
+          "summary": "HashiCorp發布安全更新，揭露其CI系統遭遇入侵，攻擊者利用了未經授權的存取權限。公司正在調查事件範圍並修復漏洞，提醒用戶審查相關憑證與部署流程。",
+          "why": "影響全球開發基礎設施供應鏈安全，迫使工程團隊重新檢視第三方工具鏈的信任邊界與憑證管理。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+          "original_title": "Security Update Regarding HashiCorp CI Systems",
+          "original_lang": "en",
+          "published_at": "2026-12-08T12:57:15.000Z",
+          "tags": [
+            "DevSecOps",
+            "資安",
+            "CI/CD"
+          ]
+        },
+        {
+          "title": "Google發布端側AI模型Nano Banana 3",
+          "summary": "Google發布Nano Banana 3模型，專為輕量級應用與端側設備設計。該模型在保持低延遲的同時，顯著提升了多模態理解與生成任務的效率。",
+          "why": "降低本地化部署門檻，讓生技研發單位能更快速地在無網路環境整合AI分析流程。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "original_title": "Nano Banana 3",
+          "original_lang": "en",
+          "published_at": "2026-12-08T17:03:55.000Z",
+          "tags": [
+            "生成式AI",
+            "端側AI",
+            "模型發布"
+          ]
+        },
+        {
+          "title": "n8n：170萬建設者的自動化趨勢",
+          "summary": "n8n發布2026年度回顧，分析170萬名使用者在職場自動化的趨勢。數據顯示AI代理（Agents）與物理世界整合是今年最熱門的應用方向。",
+          "why": "提供實務數據參考，協助決策者評估導入AI代理在現有業務流程中的投資報酬率與落地可行性。",
+          "importance": 3,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/",
+          "original_title": "What 1.7million builders taught us about automation at work in 2026",
+          "original_lang": "en",
+          "published_at": "2026-12-08T08:24:50.000Z",
+          "tags": [
+            "自動化",
+            "AI代理",
+            "產業趨勢"
+          ]
+        },
+        {
+          "title": "GitHub推gh secure強化倉庫安全",
+          "summary": "GitHub推出免費命令列工具gh secure，可一鍵啟用儲存庫的核心安全設定。該工具旨在幫助開發者快速加固公共專案的存取控制與審計日誌。",
+          "why": "簡化開發團隊的資安合規步驟，減少因設定疏失導致的原始碼洩露風險。",
+          "importance": 3,
+          "source_name": "GitHub Blog",
+          "source_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+          "original_title": "Secure your repository in two minutes with gh secure",
+          "original_lang": "en",
+          "published_at": "2026-12-08T20:06:26.000Z",
+          "tags": [
+            "GitHub",
+            "資安",
+            "開發工具"
+          ]
+        },
+        {
+          "title": "n8n自動化實體世界的10個關鍵節點",
+          "summary": "n8n分享10個關鍵節點，用於將自動化工作流延伸至實體環境。內容涵蓋連接感測器、智能插頭、燈具與螢幕的實務案例與專案範例。",
+          "why": "提供實驗室或工廠環境數位化的具體技術路徑，將傳統設備納入自動化監控與控制體系。",
+          "importance": 2,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/10-essential-nodes-for-automating-the-physical-world/",
+          "original_title": "10 Essential Nodes for Automating the Physical World",
+          "original_lang": "en",
+          "published_at": "2026-12-08T16:30:00.000Z",
+          "tags": [
+            "物聯網",
+            "自動化",
+            "n8n"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "禮來減重藥 Retatrutide 三期試驗出色",
+          "summary": "禮來新一代減重針劑 Retatrutide 在第三期臨床試驗中展現優異減重效果。公司 CEO 對該藥物帶來的長期成長表現看好。",
+          "why": "減重藥物市場的競爭格局可能因高效果藥物上市而改變，影響代謝疾病治療標準。",
+          "importance": 5,
+          "source_name": "科技新報 生技",
+          "source_url": "https://finance.technews.tw/2026/12/08/eli-lillys-next-generation-obesity-drug-is-first-to-beat-zepbound-on-weight-loss-in-a-direct-late-stage-trial/",
+          "original_title": "禮來減重新藥試驗結果出色 CEO 看好長期成長",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T00:50:04.000Z",
+          "tags": [
+            "禮來",
+            "減重藥",
+            "臨床試驗"
+          ]
+        },
+        {
+          "title": "FDA 要求 Cogent 罕病藥監測肝毒性",
+          "summary": "FDA 要求 Cogent 罕病藥物在批准前需監測肝毒性，以確保安全性。此突發監管要求使競爭對手 Sanofi 的藥物獲得潛在競爭優勢，導致 Cogent 股價暴跌約 30%。",
+          "why": "突發監管標準改變了罕病藥物市場的競爭動態，顯示監管細節對藥企股價與市場佔有率的重大影響。",
+          "importance": 4,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/cogent-fda-rems-bezuclastinib-systemic-mastocytosis/876649/",
+          "original_title": "FDA demands safeguards before approving Cogent drug for rare disease",
+          "original_lang": "en",
+          "published_at": "2026-12-08T13:32:00.000Z",
+          "tags": [
+            "FDA",
+            "罕病藥物",
+            "肝毒性"
+          ]
+        },
+        {
+          "title": "Tecan 攜手 Anthropic 搶攻 AI 製藥",
+          "summary": "瑞士實驗室自動化設備商 Tecan 與 Anthropic 合作，搶佔 AI 製藥商機。得益於 AI 整合，Tecan 今年股價接近翻倍，成為歐洲表現最佳個股之一。",
+          "why": "顯示實驗室自動化與生成式 AI 結合正在重塑生技研發流程，並直接反映在相關硬體廠商的市場估值上。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://finance.technews.tw/2026/12/08/anthropic-pact-makes-lab-firm-tecan-a-top-stock-on-ai-drug-bets/",
+          "original_title": "攜手 Anthropic 搶搭 AI 製藥商機，瑞士設備商 Tecan 股價今年近翻倍",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T09:40:23.000Z",
+          "tags": [
+            "實驗室自動化",
+            "AI製藥",
+            "Tecan"
+          ]
+        },
+        {
+          "title": "EMBL 發表 HMFF 動態細胞膜模擬方法",
+          "summary": "EMBL 與合作團隊在 Nature Methods 發表 HMFF 方法，將靜態電子顯微鏡影像轉化為動態細胞膜模擬。此技術能更準確地重建細胞膜結構與動態變化。",
+          "why": "提供更高解析度的生物結構分析工具，有助於理解膜蛋白功能與藥物作用機制。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/08/computer-simulations-of-cellular-membranes-offer-a-step-toward-the-virtual-cell/",
+          "original_title": "EMBL 發表 HMFF 方法，把靜態電子顯微鏡影像變成會動的細胞膜模擬",
+          "original_lang": "zh",
+          "published_at": "2026-12-07T23:40:37.000Z",
+          "tags": [
+            "電子顯微鏡",
+            "結構生物學",
+            "細胞膜"
+          ]
+        },
+        {
+          "title": "强生靠 17 款重磅藥看長線成長",
+          "summary": "强生（J&J）發布 2027 年銷售預測，雖低於市場預期，但預測之後成長將加速。其預測基於 17 款預估年銷售額可突破 50 億美元的藥物。",
+          "why": "反映大型藥廠對新藥組合長期營收的規劃，對生技供應鏈與投資決策具參考價值。",
+          "importance": 3,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/",
+          "original_title": "J&J, with latest sales forecast, asks investors to think long-term",
+          "original_lang": "en",
+          "published_at": "2026-12-08T17:10:54.000Z",
+          "tags": [
+            "强生",
+            "財務預測",
+            "重磅藥"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "經濟部擬擴大高階晶片出口管制",
+          "summary": "經濟部擬擴大高階晶片出口管制，經濟部長龔明鑫強調查出違規轉運將依法嚴懲，目前尚未接獲台廠延後出貨的通報。學者提醒，晶片出口管制恐為台灣2027年經濟成長增添變數。",
+          "why": "監管趨嚴可能改變供應鏈合規成本與出貨節奏，直接影響台廠全球市場策略與風險管理。",
+          "importance": 5,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/839194",
+          "original_title": "經濟部擬擴大高階晶片出口管制 龔明鑫：查出違規轉運將嚴懲",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T12:28:03.000Z",
+          "tags": [
+            "晶片管制",
+            "供應鏈",
+            "宏觀經濟"
+          ]
+        },
+        {
+          "title": "涉Megaspeed轉運輝達晶片 中國商人遭美起訴",
+          "summary": "美國司法部指控一名中國籍商人與新加坡雲端服務業者Megaspeed合作，將搭載輝達晶片的伺服器轉運中國。此案件違反美國出口管制法規，凸顯跨國轉運鏈路之執法難度。",
+          "why": "具體執法案例揭示了晶片管制下的灰色地帶與合規風險，為技術導入與採購決策提供風控參考。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612090007.aspx",
+          "original_title": "涉與Megaspeed合作轉運輝達晶片 中國籍商人遭美起訴",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T20:08:46.000Z",
+          "tags": [
+            "出口管制",
+            "輝達",
+            "執法"
+          ]
+        },
+        {
+          "title": "NASA羅曼太空望遠鏡首批影像出爐",
+          "summary": "NASA公布羅曼太空望遠鏡首批影像，利用超廣角視野呈現宇宙全景。該望遠鏡預計產出大規模天文數據，科學家盼其開啟天文學新紀元。",
+          "why": "大規模天文數據的產生將驅動數據處理與分析技術的需求，對依賴數據建模的跨領域研究具有基礎意義。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612080083.aspx",
+          "original_title": "NASA羅曼太空望遠鏡首批影像出爐 超廣角拍下宇宙全貌",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T03:50:04.000Z",
+          "tags": [
+            "天文",
+            "NASA",
+            "大數據"
+          ]
+        },
+        {
+          "title": "聯準會決策會議 市場預期升息1碼",
+          "summary": "美國聯邦準備理事會召開決策會議，市場預期將升息0.25個百分點以對抗高通膨。此次決策將影響全球資本流動與技術產業融資成本。",
+          "why": "利率變動直接影響全球科技與生技產業的融資環境與資本支出規劃，是評估投資回報率的重要變數。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612090003.aspx",
+          "original_title": "美國聯準會召開決策會議 市場預期升息1碼",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T17:26:35.000Z",
+          "tags": [
+            "Fed",
+            "利率",
+            "通膨"
+          ]
+        },
+        {
+          "title": "OpenAI、Anthropic揭AI發展計速指標",
+          "summary": "OpenAI與Anthropic正在公開辯論一套共同計量標準，用以評估AI發展速度並決定何時應放慢開發腳步。兩大開發商正試圖建立一套可衡量AI風險與進度的框架。",
+          "why": "若確立共同計量標準，將為AI開發節奏與安全部署提供量化依據，影響產業界的研發資源配置。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612080323.aspx",
+          "original_title": "為緩AI發展 OpenAI、Anthropic揭各自計速指標",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T14:03:46.000Z",
+          "tags": [
+            "AI",
+            "安全",
+            "業界標準"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "Megaspeed 主管被控轉售 Nvidia 晶片",
+          "summary": "新加坡 Megaspeed 公司主管被控將價值數十億美元的 Nvidia 晶片 divert 至中國。指控稱該公司協助規避美國對中國 AI 技術的出口管制。",
+          "why": "此案件顯示跨國貿易商利用第三地轉口規避晶片管制，直接衝擊全球半導體供應鏈合規與 AI 硬體流通。",
+          "importance": 5,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "original_lang": "en",
+          "published_at": "2026-12-08T18:58:15.000Z",
+          "tags": [
+            "出口管制",
+            "半導體",
+            "AI"
+          ]
+        },
+        {
+          "title": "NSA 合作 AI 業者防範外國間諜",
+          "summary": "美國國家安全局（NSA）表示正與人工智慧公司合作，防範外國間諜組織。NSA 指出這些間諜正積極鎖定 AI 公司的技術與人員。",
+          "why": "凸顯 AI 領域已成資安攻防前線，技術與人才滲透風險上升，企業需強化內部防範機制。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612090009.aspx",
+          "original_title": "美國國安局稱與AI業者合作 防範外國間諜",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T20:59:51.000Z",
+          "tags": [
+            "資安",
+            "AI",
+            "間諜"
+          ]
+        },
+        {
+          "title": "法投入數百億歐元發展核能",
+          "summary": "法國宏觀經濟計劃投入數百億歐元發展核能，以減少對化石燃料依賴。然而首座新反應爐需超過十年才能完工。",
+          "why": "歐洲能源結構長期化，將影響數據中心等 AI 基礎建設的電力來源穩定性與碳足跡。",
+          "importance": 3,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+          "original_title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+          "original_lang": "en",
+          "published_at": "2026-12-08T21:09:23.000Z",
+          "tags": [
+            "能源",
+            "核能",
+            "法國"
+          ]
+        },
+        {
+          "title": "極右翼首次主導德國一州",
+          "summary": "德國選擇性黨（AfD）的 Ulrich Siegmund 成為薩克森-安哈爾州州長，為二戰以來的首次。德國總理稱此為「深刻轉捩點」。",
+          "why": "歐盟極右翼崛起可能影響區域政治穩定與法規走向，增加企業在歐洲營運的政策不確定性。",
+          "importance": 3,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Far right takes power in German state for first time since World War Two",
+          "original_lang": "en",
+          "published_at": "2026-12-08T16:56:50.000Z",
+          "tags": [
+            "德國",
+            "極右翼",
+            "政治"
+          ]
+        },
+        {
+          "title": "伊朗能源短缺流感蔓延設假日",
+          "summary": "伊朗因天然氣供應缺口與流感蔓延，宣布次日為國定假日。官員稱能源短缺部分原因與美伊戰爭導致的損毀有關。",
+          "why": "反映中東地區基礎設施與能源韌性不足，對區域內供應鏈與生產活動構成潛在風險。",
+          "importance": 2,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612080325.aspx",
+          "original_title": "伊朗天然氣短缺且流感蔓延 宣布明天為國定假日",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T14:08:50.000Z",
+          "tags": [
+            "伊朗",
+            "能源",
+            "公共衛生"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "麥克拉倫上訴諾里斯處罰 爭回770萬英鎊損失",
+          "summary": "麥克拉倫車隊正式提出上訴，試圖推翻蘭多・諾里斯在阿布扎比大獎賽中受到的處罰。該處罰被認定導致車隊損失約770萬英鎊。",
+          "why": "賽事技術處罰的財務影響量化，反映頂級體育賽事中規則執行的直接經濟後果。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/formula1/articles/cr62p68j4ve0o?at_medium=RSS&at_campaign=rss",
+          "original_title": "McLaren seek to overturn Norris penalty which cost team £7.7m",
+          "original_lang": "en",
+          "published_at": "2026-12-08T20:53:55.000Z",
+          "tags": [
+            "F1",
+            "McLaren",
+            "Penalty"
+          ]
+        },
+        {
+          "title": "曼城備戰上訴 否認違反百項財務規則",
+          "summary": "曼徹斯特城準備就超級聯賽指控其違反超過100項財務規則一事提出上訴。俱樂部聲稱其辯護理由無懈可擊，並已準備相關論證。",
+          "why": "頂級足球俱樂部的財務合規爭議，影響體育產業商業治理與監管標準。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+          "original_title": "Manchester City say their defence is irrefutable - this is their argument",
+          "original_lang": "en",
+          "published_at": "2026-12-08T16:11:05.000Z",
+          "tags": [
+            "Manchester City",
+            "Premier League",
+            "Financial Fair Play"
+          ]
+        },
+        {
+          "title": "喬舒華富里週五對決 多年網絡論戰轉實質",
+          "summary": "拳擊手安東尼・喬舒華表示，與泰森・富里多年的網絡對罵將於周五在加的夫的比賽週正式轉為實質對抗。前世界冠軍克爾奇科預測喬舒華將憑藉力量獲勝。",
+          "why": "重大體育賽事前輿論與預測變化，顯示媒體敘事對高關注度比賽的實質影響。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/boxing/videos/cm3rg3y2e7l2o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Years of internet beef, now it's about to get real - Joshua",
+          "original_lang": "en",
+          "published_at": "2026-12-08T07:05:19.000Z",
+          "tags": [
+            "Boxing",
+            "Anthony Joshua",
+            "Tyson Fury"
+          ]
+        },
+        {
+          "title": "暴龍巴恩斯狂砍54分 追平隊史單場得分紀錄",
+          "summary": "多倫多暴龍前鋒巴恩斯在NBA對戰夏洛特黃蜂的比賽中獨得54分，率隊以117比111獲勝。該單場得分不僅追平隊史紀錄，也創下本季NBA單場個人最高得分。",
+          "why": "單場數據極端值刷新聯賽紀錄，提供可量化的球員表現極限參照。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612080147.aspx",
+          "original_title": "NBA暴龍巴恩斯狂砍54分退黃蜂 追平隊史紀錄",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T06:27:22.000Z",
+          "tags": [
+            "NBA",
+            "Toronto Raptors",
+            "Scoring Record"
+          ]
+        },
+        {
+          "title": "陳王衡舉重資格賽抓舉居首 總和列第二",
+          "summary": "台灣舉重選手陳王衡在卡達舉行的洛杉磯奧運資格賽男子65公斤級B組中，抓舉135公斤排名組第一，挺舉164公斤排名第三，總和299公斤排名第二。",
+          "why": "奧運資格賽具體數據表現，直接關係選手中獎牌可能性的量化評估。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612080327.aspx",
+          "original_title": "洛杉磯奧運舉重資格賽 陳王衡男子65公斤B組抓舉第1",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T14:13:55.000Z",
+          "tags": [
+            "Weightlifting",
+            "Olympic Qualification",
+            "Chen Wang-heng"
+          ]
+        },
+        {
+          "title": "許皓鋐棋王賽五連霸 距歷史紀錄僅一冠",
+          "summary": "台灣圍棋名將許皓鋐在棋王賽中以白棋中盤戰勝挑戰者賴均輔，連續五年衛冕棋王。其總冠軍數距離周俊勛保持的50冠紀錄僅差一冠。",
+          "why": "職業棋士生涯里程碑數據，反映長期競技表現的統計意義。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612080319.aspx",
+          "original_title": "許皓鋐棋王賽5連霸 離周俊勛50冠紀錄僅差一步",
+          "original_lang": "zh",
+          "published_at": "2026-12-08T13:35:33.000Z",
+          "tags": [
+            "Go",
+            "Xu Hao-feng",
+            "Chess King"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3032,
+    "kept": 33,
+    "jev_cost_usd": 0.00559,
+    "llm_cost_usd": 0.00126
+  }
+}
