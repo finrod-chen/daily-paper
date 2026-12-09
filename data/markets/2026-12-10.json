@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T06:41:12.288+08:00",
+  "us_market_date": "2026-12-09",
+  "market_date": "2026-12-09",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/09 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 0,
+    "bear": 1,
+    "neutral": 11
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7258.07,
+      "change_pct": 0.0136,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.016,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Update: S&P 500 Flat After Fed Signals Additional Hikes Next Year",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-flat-fed-signals-213550223.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.77,
+          "side": "long"
+        },
+        {
+          "title": "美股收盤／聯準會升息1碼標普500收復跌幅",
+          "url": "https://news.cnyes.com/news/id/6687585",
+          "source": "鉅亨",
+          "score": 0.65,
+          "side": "short"
+        },
+        {
+          "title": "〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11%",
+          "url": "https://news.cnyes.com/news/id/6686570",
+          "source": "鉅亨",
+          "score": 0.62,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24063.383,
+      "change_pct": 0.1551,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.267,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Apple Stock And AI Infrastructure Leaders Worth A Closer Look",
+          "url": "https://finance.yahoo.com/technology/articles/apple-stock-ai-infrastructure-leaders-100802924.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "方舟「木頭姐」大幅調倉 減碼輝達480萬美元 加碼特斯拉與火箭實驗室",
+          "url": "https://news.cnyes.com/news/id/6685874",
+          "source": "鉅亨",
+          "score": 0.79,
+          "side": "short"
+        },
+        {
+          "title": "美股盤前／那指期貨跌逾1%市場等Fed決策",
+          "url": "https://news.cnyes.com/news/id/6686512",
+          "source": "鉅亨",
+          "score": 0.77,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50735.17,
+      "change_pct": -0.0072,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.073,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Boeing Plans To Cut 5% Of Workforce, Which Could Slow Struggling 737 Production",
+          "url": "https://finance.yahoo.com/m/f2118470-fd34-32bb-8b95-a875773838fc/boeing-plans-to-cut-5%25-of.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.85,
+          "side": "short"
+        },
+        {
+          "title": "Update: US Equity Indexes Decline as Investors Await Fed's Policy Projections, Nvidia's Regulatory Filing on Quarterly Results",
+          "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-decline-investors-185336391.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.79,
+          "side": "short"
+        },
+        {
+          "title": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-diverge-dollar-edges-fed-113057879.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.65,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9228.145,
+      "change_pct": 3.2945,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.292,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027?",
+          "url": "https://www.fool.com/investing/2026/12/09/chip-stocks-plunged-in-november-is-it-time-to-buy-semiconductor-stocks-for-2027/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11%",
+          "url": "https://news.cnyes.com/news/id/6686570",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "5大事件左右美股走向！觀望氣氛下三大指數震盪「僅費半漲逾1%」 輝達回彈2.8%、台積電ADR漲近1%",
+          "url": "https://tw.stock.yahoo.com/news/5%E5%A4%A7%E4%BA%8B%E4%BB%B6%E5%B7%A6%E5%8F%B3%E7%BE%8E%E8%82%A1%E8%B5%B0%E5%90%91-%E8%A7%80%E6%9C%9B%E6%B0%A3%E6%B0%9B%E4%B8%8B%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B8%E9%9C%87%E7%9B%AA-%E5%83%85%E8%B2%BB%E5%8D%8A%E6%BC%B2%E9%80%BE1-%E8%BC%9D%E9%81%94%E5%9B%9E%E5%BD%882-8-145200682.html",
+          "source": "Yahoo奇摩",
+          "score": 0.91,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38633.29,
+      "change_pct": -0.88,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.075,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "要進入「血腥聖誕節」？台股收跌遭三大法人捲款354億出逃 股民嘆：明天3萬5見",
+          "url": "https://tw.stock.yahoo.com/news/%E8%A6%81%E9%80%B2%E5%85%A5-%E8%A1%80%E8%85%A5%E8%81%96%E8%AA%95%E7%AF%80-%E5%8F%B0%E8%82%A1%E6%94%B6%E8%B7%8C%E9%81%AD%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E6%8D%B2%E6%AC%BE354%E5%84%84%E5%87%BA%E9%80%83-%E8%82%A1%E6%B0%91%E5%98%86-%E6%98%8E%E5%A4%A93%E8%90%AC5%E8%A6%8B-100000427.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "〈台幣〉外資連4賣狂砍台股357億 匯價貶破33元關卡挫3.7分收33.016元",
+          "url": "https://news.cnyes.com/news/id/6686175",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "short"
+        },
+        {
+          "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高",
+          "url": "https://news.cnyes.com/news/id/6677981",
+          "source": "鉅亨",
+          "score": 0.77,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 610.15,
+      "change_pct": -2.12,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.119,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "營收速報 - 台達電(2308)11月營收719.59億元年增率高達42.37％",
+          "url": "https://news.cnyes.com/news/id/6686272",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "台達電11月營收719.59億元 寫同期新高、單月次高",
+          "url": "https://news.cnyes.com/news/id/6686588",
+          "source": "鉅亨",
+          "score": 0.89,
+          "side": "long"
+        },
+        {
+          "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高",
+          "url": "https://news.cnyes.com/news/id/6677981",
+          "source": "鉅亨",
+          "score": 0.67,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1318.52,
+      "change_pct": -0.98,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.314,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "資金流向｜外資賣超357億元投信賣聯發科、買智邦與創意",
+          "url": "https://news.cnyes.com/news/id/6687260",
+          "source": "鉅亨",
+          "score": 0.97,
+          "side": "short"
+        },
+        {
+          "title": "台積電明日除息 台股開盤預計蒸發逾55點",
+          "url": "https://news.cnyes.com/news/id/6686263",
+          "source": "鉅亨",
+          "score": 0.96,
+          "side": "short"
+        },
+        {
+          "title": "〈台股盤前要聞〉台積電除息開盤預計蒸發逾55點、台達電11月營收719.59億元創同期高",
+          "url": "https://news.cnyes.com/news/id/6677981",
+          "source": "鉅亨",
+          "score": 0.89,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:通信網路",
+      "kind": "sector",
+      "market": "TW",
+      "name": "通信網路",
+      "price": 228.73,
+      "change_pct": 3.37,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.18,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股量縮至5,395億元現兩大亮點！智邦飆漲停、創意超車川湖奪回股后",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE%E8%87%B35-395%E5%84%84%E5%85%83%E7%8F%BE%E5%85%A9%E5%A4%A7%E4%BA%AE%E9%BB%9E-%E6%99%BA%E9%82%A6%E9%A3%86%E6%BC%B2%E5%81%9C-%E5%89%B5%E6%84%8F%E8%B6%85%E8%BB%8A%E5%B7%9D%E6%B9%96%E5%A5%AA%E5%9B%9E%E8%82%A1%E5%90%8E-111749364.html",
+          "source": "Yahoo奇摩",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "資金流向｜外資賣超357億元投信賣聯發科、買智邦與創意",
+          "url": "https://news.cnyes.com/news/id/6687260",
+          "source": "鉅亨",
+          "score": 0.86,
+          "side": "long"
+        },
+        {
+          "title": "中華電信ADR9日上漲0.43美元漲幅0.85%折台股168.41元",
+          "url": "https://tw.stock.yahoo.com/news/%E4%B8%AD%E8%8F%AF%E9%9B%BB%E4%BF%A1adr9%E6%97%A5%E4%B8%8A%E6%BC%B20-43%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%850-85-%E6%8A%98%E5%8F%B0%E8%82%A1168-41%E5%85%83-214621034.html",
+          "source": "Yahoo奇摩",
+          "score": 0.75,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.998,
+      "change_pct": 0.1007,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.138,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "知名空頭羅森伯格罕見看多美債 預估聯準會將被迫降息",
+          "url": "https://news.cnyes.com/news/id/6685967",
+          "source": "鉅亨",
+          "score": 0.42,
+          "side": "long"
+        },
+        {
+          "title": "〈紐約匯市〉美元走高後漲勢收斂 Fed暗示明年續升息",
+          "url": "https://news.cnyes.com/news/id/6686407",
+          "source": "鉅亨",
+          "score": 0.41,
+          "side": "long"
+        },
+        {
+          "title": "【盤前】Fed升息美股驚魂夜！費半漲3.2%台指噴1071點 台股今拼強彈",
+          "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-fed%E5%8D%87%E6%81%AF%E7%BE%8E%E8%82%A1%E9%A9%9A%E9%AD%82%E5%A4%9C-%E8%B2%BB%E5%8D%8A%E6%BC%B23-2-%E5%8F%B0%E6%8C%87%E5%99%B41071%E9%BB%9E-222600778.html",
+          "source": "Yahoo奇摩",
+          "score": 0.37,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2028,
+      "change_pct": -1.3523,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9513,
+      "change_pct": 0.1274,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.986,
+      "change_pct": 0.4566,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.096,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "歐洲央行展現抗通膨立場 拉加德：升息布局完善且帶來幫助",
+          "url": "https://news.cnyes.com/news/id/6686377",
+          "source": "鉅亨",
+          "score": 0.4,
+          "side": "long"
+        },
+        {
+          "title": "數位歐元闖最後協商 ECB總裁拉加德：會比美元穩定幣好得多",
+          "url": "https://news.cnyes.com/news/id/6686574",
+          "source": "鉅亨",
+          "score": 0.34,
+          "side": "skip"
+        }
+      ]
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 796,
+    "long": {
+      "n": 383,
+      "hit": 162,
+      "avg": -0.4583
+    },
+    "short": {
+      "n": 148,
+      "hit": 78,
+      "avg": 0.0899
+    },
+    "skip": {
+      "n": 265,
+      "hit": 25
+    },
+    "base": {
+      "n": 796,
+      "hit": 376,
+      "avg": -0.0737
+    },
+    "kinds": {
+      "us": {
+        "n": 321,
+        "hit": 113
+      },
+      "index": {
+        "n": 98,
+        "hit": 42
+      },
+      "sector": {
+        "n": 259,
+        "hit": 70
+      },
+      "fx": {
+        "n": 118,
+        "hit": 40
+      }
+    },
+    "tokens": 655402,
+    "usd": 0.0197
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
