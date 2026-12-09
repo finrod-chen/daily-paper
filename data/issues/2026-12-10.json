@@ -1,0 +1,589 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T07:01:00.354+08:00",
+  "edition": 31,
+  "headline": {
+    "title": "歐盟推「斷電開關」貿易工具，加速限制對第三國進口",
+    "summary": "歐盟委員會周三推出一攬子新措施，包含可更快限制第三國进口的快速反應工具，以及資助企業擺脫單一供應國依賴的多元化工具。提案雖未點名，但實際針對中國。中國外交部同日表示，將堅決維護自身正當權益。",
+    "why": "供應鏈多元化與貿易管制工具可能改變全球半導體與生物醫療設備的供應格局，增加企業合规成本與採購複雜度。",
+    "importance": 5,
+    "source_name": "DW 中文",
+    "source_url": "https://www.dw.com/zh/不点名剑指中国-欧盟今推-断电开关-贸易工具/a-80180562?maca=chi-rss-chi-all-1127-rdf",
+    "original_title": "不点名剑指中国 欧盟今推“断电开关”贸易工具",
+    "original_lang": "zh",
+    "published_at": "2026-12-09T13:08:00.000Z",
+    "tags": [
+      "歐盟貿易",
+      "供應鏈",
+      "地緣政治"
+    ]
+  },
+  "brief": "歐盟推出針對第三國的「斷電開關」貿易工具與美國司法部起訴非法轉運晶片事件，凸顯了科技供應鏈的地緣政治緊張局勢。在技術發展方面，FDA 核准首個質粒 DNA 免疫療法，同時 Google 推出跨平台工作型 Gemini 代理，展示 AI 與生物技術的重大進展。政策與產業同步行動，美國聯準會升息暗示 2027 年可能續調，而賴清德總統宣布投入 489 億元推動健康台灣的 AI 應用計畫。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "MIT 衛星估算 Colossus 2 AI 資料中心時均排放 870 公斤氮氧化物",
+          "summary": "MIT 研究團隊利用 NASA 衛星資料，量化馬斯克旗下 Colossus 2 AI 資料中心天然氣發電設施的氮氧化物排放量，估算平均時排放量達 870 公斤，最高紀錄為 1,250 公斤。該研究發表於《美國國家科學院院刊》，是目前首次利用衛星觀測量化 AI 資料中心空氣汙染的學術成果。",
+          "why": "提供可驗證的衛星數據，讓 AI 基礎建設的環境外部性評估從推測轉向實證，影響資料中心選址與能源採購決策。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181160",
+          "original_title": "AI資料中心空汙情形有多嚴重？MIT透過衛星估算Colossus 2平均每小時排放870公斤氮氧化物",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T02:12:25.000Z",
+          "tags": [
+            "AI 能源",
+            "環境永續",
+            "MIT 研究"
+          ]
+        },
+        {
+          "title": "AWS 重構 IT 基礎架構，針對 AI 代理解決信任、資安與成本挑戰",
+          "summary": "AWS 執行長 Matt Garman 在 re:Invent 大會指出，AI 代理正重塑 IT 基礎架構，需重新審視信任、資安與成本控管。AWS 提出升級算力與網路、使用 DuckDB 重整分析核心，並透過 Bedrock Gateway 控管代理行動成本與信任框架。",
+          "why": "為企業部署自主 AI 代理提供具體的基礎架構升級路徑，解決大規模代理工作負載下的效能與成本瓶頸。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181169",
+          "original_title": "AWS要為AI代理改造IT基礎架構（上）：升級算力與網路，用DuckDB重整分析核心",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T07:12:15.000Z",
+          "tags": [
+            "AI 基礎架構",
+            "AWS",
+            "AI 代理"
+          ]
+        },
+        {
+          "title": "Google 推出工作型 Gemini 代理，支援跨 Workspace 與 Slack 任務執行",
+          "summary": "Google 全球推出專注於工作場景的 Gemini 代理，可執行 Google Workspace 及 Slack 等連結服務內的任務。同時開放用戶建立針對個人或團隊需求的專業化「Minis」AI 代理，所有代理皆執行於雲端環境。",
+          "why": "降低企業部署跨平台自動化工作流的門檻，使 AI 代理能直接整合於現有協作工具鏈中執行具體任務。",
+          "importance": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "original_title": "Google is rolling out its Gemini AI agent for work",
+          "original_lang": "en",
+          "published_at": "2026-12-09T14:30:00.000Z",
+          "tags": [
+            "Google Gemini",
+            "AI 代理",
+            "工作自動化工具"
+          ]
+        },
+        {
+          "title": "新數據顯示 AI 賈夫斯悖論動能減弱，挑戰基礎建設支出合理性",
+          "summary": "Citadel Securities 與 Ramp 最新研究顯示，過去用於 giustificating AI 基礎建設支出狂潮的「AI 賈夫斯悖論」（技術效率提升反而增加總使用量）正出現鬆動跡象。該數據挑戰了 AI 投資回報的既有假設。",
+          "why": "為 AI 基礎建設投資決策提供新的經濟學視角，可能影響未來算力採購與資本預算的分配策略。",
+          "importance": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "original_title": "AI’s Jevons paradox may be losing steam",
+          "original_lang": "en",
+          "published_at": "2026-12-09T20:04:30.000Z",
+          "tags": [
+            "AI 經濟學",
+            "基礎建設投資",
+            "市場趨勢"
+          ]
+        },
+        {
+          "title": "Anthropic 禁止 Claude 用於破解廣泛使用之加密技術",
+          "summary": "Anthropic 更新政策，全面禁止利用 Claude 模型進行現行密碼分析或開發新攻擊，此限制亦適用於資安驗證計畫（CVP）用戶。該舉措旨在防止基礎加密設施遭濫用，以應對其發現的現行密碼學弱點風險。",
+          "why": "設定 AI 模型在關鍵資安領域的使用紅線，影響依賴 AI 進行漏洞挖掘與防禦研究的資安團隊工作模式。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43129-anthropic-claude-cryptanalysis-safeguards-usage-policy",
+          "original_title": "Anthropic 禁止用 Claude 研究破解廣泛使用的加密，資安驗證計畫用戶也不例外",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T09:27:00.000Z",
+          "tags": [
+            "Anthropic",
+            "資安政策",
+            "密碼學"
+          ]
+        },
+        {
+          "title": "Eclipse 基金會推出 AI Registry，建立 AI 代理元件跨組織信任機制",
+          "summary": "Eclipse 基金會推出開源 AI 代理元件登錄服務 AI Registry 測試版，收錄逾 1,500 個元件資訊。該機制允許組織發布及共享元件核准結果，讓企業可查詢元件來源並採用其他可信組織的審查結論。",
+          "why": "透過跨組織共享元件核准結果，大幅減少企業在導入 AI 代理時重複審查第三方元件的時間與成本。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181158",
+          "original_title": "Eclipse基金會推出AI Registry，建立AI代理人元件跨組織信任機制",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T02:12:13.000Z",
+          "tags": [
+            "AI 治理",
+            "開源生態",
+            "元件驗證"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "HashiCorp 確認 HCP Terraform 遭遇未授權存取",
+          "summary": "HashiCorp 確認其 CI 系統遭到未授權存取，並發布了安全更新公告。該事件涉及 HCP Terraform 服務的安全性漏洞，公司正在處理相關影響。此事件突顯了基礎設施即代碼（IaC）工具鏈中潛在的安全風險。",
+          "why": "對依賴 CI/CD 管線的開發與運維團隊而言，上游供應商的安全事件可能觸發內部供應鏈風險評估與合規審查程序。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+          "original_title": "HashiCorp has identified unauthorized access to HCP Terraform",
+          "original_lang": "en",
+          "published_at": "2026-12-09T17:01:47.000Z",
+          "tags": [
+            "資安",
+            "DevOps",
+            "Terraform"
+          ]
+        },
+        {
+          "title": "Weightspace 發布以神經網路權重訓練的基礎模型 Theta",
+          "summary": "Weightspace Labs 發布名為 Theta 的基礎模型，該模型直接以神經網路權重為訓練對象。這種新架構旨在從權重空間而非傳統數據空間學習模式，提供了不一樣的基礎模型訓練範式。目前該項目已開放相關技術細節供社群討論。",
+          "why": "改變基礎模型的訓練對象與範式，可能為小型團隊或特定領域的 AI 開發提供新的優化路徑與資源效率標準。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://weightspacelabs.ai/theta/",
+          "original_title": "Theta – A foundation model trained on neural network weights directly",
+          "original_lang": "en",
+          "published_at": "2026-12-09T14:59:58.000Z",
+          "tags": [
+            "AI",
+            "基礎模型",
+            "研究"
+          ]
+        },
+        {
+          "title": "Google 開源 Anneal 用於 Rust 程式碼的形式化驗證",
+          "summary": "Google 開源了名為 Anneal 的工具，該工具整合了 Rust 程式語言與 Lean 4 證明輔助系統。Anneal 允許開發者在 Rust 專案中進行形式化驗證，確保程式碼邏輯的數學正確性。此專案旨在降低形式化驗證在系統級別程式設計中的使用門檻。",
+          "why": "將形式化驗證嵌入高效能系統語言開發流程中，有助於提升關鍵基礎設施與軟體系統的可靠性與安全標準。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://github.com/google/anneal",
+          "original_title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "original_lang": "en",
+          "published_at": "2026-12-09T03:30:24.000Z",
+          "tags": [
+            "Rust",
+            "形式化驗證",
+            "開源工具"
+          ]
+        },
+        {
+          "title": "AISI 報告指出 Kimi K3.1 Pro 與 Claude 表現相當",
+          "summary": "英國人工智能安全研究所（AISI）發表報告指出，Kimi K3.1 Pro 模型在其新的網路安全測試環境中，表現與 Claude Mythos 5 相當。該測試聚焦於 AI 模型在模擬網路攻擊場景下的能力評估。此研究提供了不同 AI 供應商模型在安全防御領域的相對比較數據。",
+          "why": "建立跨模型、跨供應商的標準化安全評估基準，有助於企業在選擇 AI 工具時更客觀地評估其潛在安全風險。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "original_title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+          "original_lang": "en",
+          "published_at": "2026-12-09T18:24:12.000Z",
+          "tags": [
+            "AI 安全",
+            "模型評估",
+            "網安"
+          ]
+        },
+        {
+          "title": "n8n 推出外部密鑰功能以加強工作流憑證安全",
+          "summary": "n8n 發表文章說明外部密鑰（External Secrets）的功能，建議使用者將憑證儲存在金庫中，而非直接儲存在 n8n 工作流程內。文章以一次憑證洩漏事件為例，展示了如何透過金庫層級的保護機制來提升工作流程的安全性。此功能適用於需要處理敏感資訊的自動化情境。",
+          "why": "強化工作流平台的資料隔離與存取控制能力，降低因自動化腳本洩漏敏感憑證而導致的安全風險。",
+          "importance": 2,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/",
+          "original_title": "The key in the screenshot: one pasted credential, one very long week",
+          "original_lang": "en",
+          "published_at": "2026-12-09T20:22:34.000Z",
+          "tags": [
+            "n8n",
+            "自動化安全",
+            "憑證管理"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "Nature Biotech: 量測單细胞 CRISPR 編輯效率新法",
+          "summary": "Nature Biotechnology 發表了一項可在規模上量化單细胞 CRISPR–Cas9 編輯的新方法。該技術旨在解決基因編輯研究中難以精確量化編輯效率與脫靶風險的痛點，提供更具可驗證性的數據分析架構。",
+          "why": "提供精確的編輯效率數據，有助於優化基因治療臨床試驗的设计與監管標準。",
+          "importance": 4,
+          "source_name": "Nature Biotechnology",
+          "source_url": "https://www.nature.com/articles/s41587-026-03421-9",
+          "original_title": "Quantifying single-cell CRISPR–Cas9 edits at scale",
+          "original_lang": "en",
+          "published_at": "2026-12-09T00:00:00.000Z",
+          "tags": [
+            "CRISPR",
+            "單细胞技術",
+            "基因編輯量化"
+          ]
+        },
+        {
+          "title": "FDA 核准首個質粒 DNA 免疫療法",
+          "summary": "FDA 核准了首個質粒 DNA 免疫療法。這標誌著非病毒載體基因療法在臨床應用上的重大進展，解決了傳統腺相關病毒（AAV）載體的容量限制與免疫原性問題。",
+          "why": "開創無病毒載體基因治療新篇章，降低長期免疫監控成本並擴大適用病種範圍。",
+          "importance": 4,
+          "source_name": "Nature Biotechnology",
+          "source_url": "https://www.nature.com/articles/s41587-026-03412-w",
+          "original_title": "First plasmid DNA immunotherapy gets FDA nod",
+          "original_lang": "en",
+          "published_at": "2026-12-09T00:00:00.000Z",
+          "tags": [
+            "FDA核准",
+            "DNA免疫療法",
+            "基因治療"
+          ]
+        },
+        {
+          "title": "FDA 提出基因編輯治療新規章",
+          "summary": "FDA 提出針對基因編輯治療的新規章草案。此舉旨在建立更明確的監管框架，以規範基因編輯產品在臨床開發中的安全性與有效性評估標準。",
+          "why": "將影響生技公司基因編輯產品的臨床開發策略與審議流程時程。",
+          "importance": 3,
+          "source_name": "Nature Biotechnology",
+          "source_url": "https://www.nature.com/articles/s41587-026-03408-6",
+          "original_title": "FDA proposes new rules for gene-editing therapies",
+          "original_lang": "en",
+          "published_at": "2026-12-09T00:00:00.000Z",
+          "tags": [
+            "FDA監管",
+            "基因編輯",
+            "政策動態"
+          ]
+        },
+        {
+          "title": "FDA 調查 Zolgensma 與腫瘤風險",
+          "summary": "FDA 正在調查 Zolgensma 基因療法與腫瘤發生之間的潛在關聯。監管機構正評估該脊髓肌肉萎縮症治療的長期安全性數據，以決定是否需要更新警語或限制使用。",
+          "why": "突顯基因療法長期追蹤的重要性，可能影響類似 AAV 載體產品的風險評估策略。",
+          "importance": 3,
+          "source_name": "Nature Biotechnology",
+          "source_url": "https://www.nature.com/articles/s41587-026-03413-9",
+          "original_title": "FDA probes tumor links to Zolgensma gene therapy",
+          "original_lang": "en",
+          "published_at": "2026-12-09T00:00:00.000Z",
+          "tags": [
+            "基因療法安全性",
+            "FDA調查",
+            "Zolgensma"
+          ]
+        },
+        {
+          "title": "Roche 洽購多發性硬化症藥廠 Progentos",
+          "summary": "Roche 宣布以最高 14.5 億美元收購多發性硬化症藥廠 Progentos。此交易延续了 Roche 下半年通過收購來強化其神經科學管線的戰略趨勢。",
+          "why": "反映大藥廠透過收購快速進入新興療效領域的趨勢，影響該領域研發資源分配。",
+          "importance": 3,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781/",
+          "original_title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+          "original_lang": "en",
+          "published_at": "2026-12-09T12:18:00.000Z",
+          "tags": [
+            "M&A",
+            "Roche",
+            "多發性硬化症"
+          ]
+        },
+        {
+          "title": "ETH 開發臼齒感測器實現無聲 AI 指令",
+          "summary": "蘇黎世聯邦理工學院開發出口內穿戴裝置 InvisiSpeech，可勾掛在後臼齒以進行非聲音控制。該技術允許使用者不出聲即能對 AI 下指令，擴大人機互動的無障礙應用場景。",
+          "why": "提供低侵入式腦機互動新途徑，可能應用於靜音環境下的工業操作或輔助科技。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/09/3d-printed-molar-clip-turns-silent-mouth-movements-into-ai-prompts/",
+          "original_title": "蘇黎世聯邦理工學院研發臼齒感測器，不出聲也能對 AI 下指令",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T00:10:46.000Z",
+          "tags": [
+            "腦機介面",
+            "穿戴裝置",
+            "人機互動"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "健康台灣計畫5年砸489億導入AI",
+          "summary": "賴清德總統宣布「健康台灣深耕計畫」突破健保總額框架，額外投入5年新台幣489億元。目前第1階段已有255個種子計畫展開，部分院所導入AI科技使文書工時減少近7至9成，明年將邁入第2階段並持續推動至2029年。",
+          "why": "大量資金投入醫療體系數位轉型，直接驅動生技與AI技術在醫療場景的落地應用。",
+          "importance": 4,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612090349.aspx",
+          "original_title": "健康台灣5年489億 賴總統：明年邁入第2階段",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T14:28:10.000Z",
+          "tags": [
+            "醫療",
+            "AI應用",
+            "政策"
+          ]
+        },
+        {
+          "title": "Google發布Nano Banana 3強化修圖",
+          "summary": "Google在Gemini中推出升級版圖片創作介面，並發布圖像模型Nano Banana 3。新模型支援自動物件辨識、一鍵去背及透過@標籤套用自訂風格，用戶可從內建圖庫挑選範本進行精準修圖。",
+          "why": "提升圖像處理自動化程度，降低專業修圖門檻，影響設計與內容創作工具鏈。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612090274.aspx",
+          "original_title": "Google發表新圖像模型 可一鍵去背精準修圖",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T10:15:24.000Z",
+          "tags": [
+            "AI",
+            "圖像生成",
+            "Google"
+          ]
+        },
+        {
+          "title": "Anthropic禁止利用AI開發破解技術",
+          "summary": "Anthropic宣布禁止用戶利用其Claude模型開發或改良密碼破解技術。此舉旨在防堵相關技術擴散，以保護支撐數位世界基礎架構的加密協定免受AI威脅。",
+          "why": "標示AI能力邊界對資安協議的實質衝擊，迫使產業界重新評估加密標準與防護策略。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612090025.aspx",
+          "original_title": "防AI威脅數位加密 Anthropic禁用戶開發新破解技術",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T00:47:30.000Z",
+          "tags": [
+            "資安",
+            "加密",
+            "Anthropic"
+          ]
+        },
+        {
+          "title": "美聯準會升息0.25%",
+          "summary": "美國通膨壓力持續，聯邦準備理事會（Fed）今日宣布升息0.25個百分點，符合市場預期。",
+          "why": "全球貨幣政策影響資本流動與科技產業融資成本，關聯長期投資決策環境。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612100009.aspx",
+          "original_title": "美通膨壓力未歇 聯準會升息1碼",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T19:08:46.000Z",
+          "tags": [
+            "宏觀經濟",
+            "Fed",
+            "利率"
+          ]
+        },
+        {
+          "title": "美司法部指控转运Nvidia晶片案",
+          "summary": "美國司法部指控中國籍商人邵書偉與新加坡公司Megaspeed合作，將Nvidia技術轉運至中國。Megaspeed聲明從未授權邵書偉代表該公司行事，並撇清關係。",
+          "why": "顯示晶片出口管制漏洞與執法重點，影響半導體供應鏈合規風險評估。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612100006.aspx",
+          "original_title": "中國商人遭控轉運輝達晶片 Megaspeed撇清關係",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T18:16:39.000Z",
+          "tags": [
+            "晶片",
+            "地緣政治",
+            "Nvidia"
+          ]
+        },
+        {
+          "title": "行政院指示擴大資安稽核範圍",
+          "summary": "行政院副院長鄭麗君指示推動個資收集最小化，並落實數發部提醒的五大防護行動。政府宣布明年起擴大各機關資安稽核範圍，以降低資安風險。",
+          "why": "監管環境趨嚴，企業數據治理與資安合規成本上升，影響生技與自動化專案的資料處理流程。",
+          "importance": 2,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612090340.aspx",
+          "original_title": "鄭麗君指示推動個資收集最小化 明年擴大資安稽核範圍",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T13:44:50.000Z",
+          "tags": [
+            "資安",
+            "個資法",
+            "政府"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "聯準會升息1碼，主席華許暗示2027年或再調高利率",
+          "summary": "美國聯邦準備理事會決定升息1碼，主席華許表示美國通膨「過高」，但經濟「強勁且具持久性」。華許並發出明確訊號，暗示2027年可能進一步調高利率。此舉發生在川普稱高利率「非常不公平」並主張低利率有助於政府償還債務的背景之下。",
+          "why": "利率政策直接影響全球資本成本與科技產業融資環境，對依賴長期投資的生技與AI基礎設施建設具有實質財務影響。",
+          "importance": 5,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "original_lang": "en",
+          "published_at": "2026-12-09T21:02:37.000Z",
+          "tags": [
+            "聯準會",
+            "利率",
+            "美國經濟"
+          ]
+        },
+        {
+          "title": "首項研究量化USAID削減後實際愛滋病死亡影響",
+          "summary": "研究團隊收集了美國國際開發署（USAID）削減援助後實際發生的愛滋病死亡數據，這是有關此議題的首項研究。此前多項研究僅預估援助削減可能造成的影響，而本研究提供了實際數值。",
+          "why": "提供可驗證的公共衛生數據，有助於評估國際援助政策對全球健康結果的真實影響，對生技產業的全球市場規劃具有參考價值。",
+          "importance": 4,
+          "source_name": "NPR World",
+          "source_url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
+          "original_title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+          "original_lang": "en",
+          "published_at": "2026-12-09T00:00:54.000Z",
+          "tags": [
+            "公共衛生",
+            "愛滋病",
+            "USAID"
+          ]
+        },
+        {
+          "title": "美司法部起訴中國商人，非法轉運英偉達AI芯片伺服器",
+          "summary": "美國司法部周二公布起訴書，指控3名商人共謀違反出口管制法規，透過新加坡公司將裝有英偉達先進AI芯片的高性能伺服器非法運轉至中國。其中一名新增被告被指控旗下公司經營AI運算服務，並持有專門製造導彈與雷達零件企業的逾八成股權。",
+          "why": "顯示AI硬體管制執行趨嚴，可能影響全球AI基礎設施供應鏈的穩定性與合規標準，對自動化與AI工具開發者的硬體獲取造成間接影響。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/涉違反美國出口管制-中國商人遭起訴/a-80177382?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "涉違反美國出口管制 中國商人遭起訴",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T11:17:00.000Z",
+          "tags": [
+            "AI芯片",
+            "出口管制",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "德國對中貿易逆差破千億歐元，出口連續下滑敲警鐘",
+          "summary": "德國聯邦統計局數據顯示，今年1至10月德國對中國貿易逆差達1035億歐元，對華出口下降近14%，自華進口增長11%。10月德國全球出口總額意外環比下滑2.1%。經濟學家警告，中國正從德國最重要的出口市場轉變為強勁競爭對手。",
+          "why": "反映先進製造業在國際市場面臨的競爭壓力與供應鏈重組趨勢，對全球生技與自動化產業的市場拓展策略具警示作用。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/对华贸易逆差破千亿-德国出口连续下滑敲响警钟/a-80180650?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "对华贸易逆差破千亿 德国出口连续下滑敲响警钟",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T13:16:00.000Z",
+          "tags": [
+            "德國經濟",
+            "貿易逆差",
+            "中德關係"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "白雨璐擊敗吳依澤創射擊歷史",
+          "summary": "白雨璐在射擊比賽中擊敗世界排名第一的吳依澤，成為首位在排名賽中擊敗世界排名第一或冠軍的女子射擊運動員。",
+          "why": "打破長期由男性主導的頂尖對抗紀錄，證明女子項目中已出現可挑戰世界頂尖實力的競爭者。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/snooker/articles/c6205259dgr3o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Bai makes history with victory over Wu at Shoot Out",
+          "original_lang": "en",
+          "published_at": "2026-12-09T20:58:16.000Z",
+          "tags": [
+            "射擊",
+            "白雨璐",
+            "歷史紀錄"
+          ]
+        },
+        {
+          "title": "塞爾蒂克、馬刺擊潰對手殺進NBA盃決賽",
+          "summary": "波士頓塞爾蒂克在傑森·塔特姆貢獻33分帶領下，以111比97擊潰亞特蘭大老鷹，取得東區代表權。聖安東尼奧馬刺則在維克托·溫班亞馬拿下35分帶領下，以109比91擊敗曼菲斯灰熊，兩隊將爭奪NBA盃冠軍。",
+          "why": "兩隊展現強大的陣容深度與明星球星表現，提前鎖定季後賽級別的強勢狀態，是評估球隊賽季穩定性的關鍵數據。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612090092.aspx",
+          "original_title": "塔特姆狂飆33分 塞爾蒂克擊潰老鷹殺進NBA盃決賽",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T04:04:53.000Z",
+          "tags": [
+            "NBA",
+            "塞爾蒂克",
+            "馬刺"
+          ]
+        },
+        {
+          "title": "諾威奇城主帥克萊門確診胰臟癌",
+          "summary": "諾威奇城足球俱樂部主帥菲利普·克萊門宣布自己被診斷出胰臟癌，並將從英冠俱樂部請一段「延長醫療假」。",
+          "why": "主帥的長期缺席將直接影響英冠球隊的戰術佈署與人員調整，對球隊賽季表現構成重大變數。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Norwich City boss Clement diagnosed with cancer",
+          "original_lang": "en",
+          "published_at": "2026-12-09T17:37:23.000Z",
+          "tags": [
+            "諾威奇城",
+            "克萊門",
+            "胰臟癌"
+          ]
+        },
+        {
+          "title": "林昀儒錯失5賽末點 惜敗張本智和",
+          "summary": "台灣桌球選手林昀儒在WTT年終總決賽中，與日本好手張本智和激戰7局，可惜錯失5次賽末點，終場以3比4吞敗止步首輪。",
+          "why": "高壓賽末球的轉換率是決定頂尖運動員勝負的關鍵指標，此次表現反映了在高強度對抗下的執行穩定性。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612090343.aspx",
+          "original_title": "WTT年終賽林昀儒錯失5賽末點 惜敗張本智和止步首輪[影]",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T13:52:57.000Z",
+          "tags": [
+            "林昀儒",
+            "張本智和",
+            "WTT"
+          ]
+        },
+        {
+          "title": "皇馬上半場攻入4球擊敗阿仙納",
+          "summary": "皇家馬德里在上半場攻入4球，於愛米路體育場擊敗阿仙納，阿仙納無勝紀錄延長至6場。",
+          "why": "皇馬展現高效率的轉攻速度，阿仙納的連續無勝則凸顯其防禦端在面對頂尖前鋒時的結構性危機。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+          "original_lang": "en",
+          "published_at": "2026-12-09T22:17:22.000Z",
+          "tags": [
+            "皇家馬德里",
+            "阿仙納",
+            "歐冠"
+          ]
+        },
+        {
+          "title": "喬科維奇第22度征戰澳網創公開賽紀錄",
+          "summary": "塞爾維亞名將喬科維奇將於明年1月第22度出戰澳網會內賽，創下公開賽年代紀錄，並力拚第25座大滿貫賽冠軍。",
+          "why": "長年維持頂尖競技狀態的數據紀錄，為運動員長期績效與生理適應的研究提供了極具參考價值的樣本。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612090322.aspx",
+          "original_title": "喬科維奇破紀錄第22度征戰澳網 力拚第25座大滿貫賽冠軍",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T12:48:07.000Z",
+          "tags": [
+            "喬科維奇",
+            "澳網",
+            "大滿貫"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3042,
+    "kept": 34,
+    "jev_cost_usd": 0.005868,
+    "llm_cost_usd": 0.00137
+  }
+}
