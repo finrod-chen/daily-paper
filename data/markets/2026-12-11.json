@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T06:41:11.710+08:00",
+  "us_market_date": "2026-12-10",
+  "market_date": "2026-12-10",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/10 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 1,
+    "bear": 1,
+    "neutral": 10
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7046.57,
+      "change_pct": -2.914,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.055,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈美股早盤〉Fed剛升息市場又承壓！CPI難讓投資人安心 主要指數漲跌互現",
+          "url": "https://news.cnyes.com/news/id/6689189",
+          "source": "鉅亨",
+          "score": 0.59,
+          "side": "short"
+        },
+        {
+          "title": "CPI月減仍難安心！美國11月核心通膨年增2.9% Fed升息預期不退",
+          "url": "https://news.cnyes.com/news/id/6689193",
+          "source": "鉅亨",
+          "score": 0.43,
+          "side": "long"
+        },
+        {
+          "title": "〈分析〉CPI降了通膨仍難壓！華爾街有人主張Fed明年升息4次 有人憂衰退",
+          "url": "https://news.cnyes.com/news/id/6689570",
+          "source": "鉅亨",
+          "score": 0.41,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 23334.34,
+      "change_pct": -3.0297,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.066,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "美股盤後／期貨走高輝達補交季報、博通財報優於預期",
+          "url": "https://news.cnyes.com/news/id/6687693",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "美股盤中／道瓊跌逾千點那指由漲轉跌",
+          "url": "https://news.cnyes.com/news/id/6689735",
+          "source": "鉅亨",
+          "score": 0.86,
+          "side": "short"
+        },
+        {
+          "title": "Fed鷹派利率展望衝擊科技股 那指期一度挫1.7%、美晶片股盤後同步走弱",
+          "url": "https://news.cnyes.com/news/id/6687831",
+          "source": "鉅亨",
+          "score": 0.75,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 49148.59,
+      "change_pct": -3.1272,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.306,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "道瓊狂瀉1586點！川普怒轟Fed利率政策「瘋了」 卻替華許緩頰",
+          "url": "https://news.cnyes.com/news/id/6689823",
+          "source": "鉅亨",
+          "score": 0.9,
+          "side": "long"
+        },
+        {
+          "title": "美股收盤／道瓊重挫近1,600點AI融資疑慮升高",
+          "url": "https://news.cnyes.com/news/id/6689869",
+          "source": "鉅亨",
+          "score": 0.86,
+          "side": "long"
+        },
+        {
+          "title": "Fed如何重創美股？升息訊號引爆賣壓 道瓊暴跌1500點",
+          "url": "https://news.cnyes.com/news/id/6689850",
+          "source": "鉅亨",
+          "score": 0.83,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 8794.945,
+      "change_pct": -4.6943,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.26,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "美股盤後／期貨走高輝達補交季報、博通財報優於預期",
+          "url": "https://news.cnyes.com/news/id/6687693",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "美股早盤／博通漲逾8%帶動那指翻紅道瓊跌逾500點",
+          "url": "https://news.cnyes.com/news/id/6689642",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "美股盤前／那指期貨跌逾1%AI雲端股走弱",
+          "url": "https://news.cnyes.com/news/id/6689097",
+          "source": "鉅亨",
+          "score": 0.87,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38880.12,
+      "change_pct": 0.64,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.723,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "外資賣超82.98億元連五賣 倒貨00981A 2.7萬張 0050 1.8萬張 台指期空單再破十萬口",
+          "url": "https://news.cnyes.com/news/id/6688520",
+          "source": "鉅亨",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "台股開高走低震盪862點！融資增49億「散戶衝了、大戶還在等」",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%96%8B%E9%AB%98%E8%B5%B0%E4%BD%8E%E9%9C%87%E7%9B%AA862%E9%BB%9E-%E8%9E%8D%E8%B3%87%E5%A2%9E49%E5%84%84-%E6%95%A3%E6%88%B6%E8%A1%9D%E4%BA%86-%E5%A4%A7%E6%88%B6%E9%82%84%E5%9C%A8%E7%AD%89-145100172.html",
+          "source": "Yahoo奇摩",
+          "score": 0.98,
+          "side": "short"
+        },
+        {
+          "title": "〈台幣〉股匯甩尾翻紅！台幣小升0.8分收33.008元 台股外資連5賣",
+          "url": "https://news.cnyes.com/news/id/6684084",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 617.7,
+      "change_pct": 1.24,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.015,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "博通看好交換器走進AI機櫃明年下半年部署增",
+          "url": "https://news.cnyes.com/news/id/6689329",
+          "source": "鉅亨",
+          "score": 0.64,
+          "side": "long"
+        },
+        {
+          "title": "融資卡關！AI雲端商Nscale資料中心停工 衝擊工程、發電與散熱供應鏈",
+          "url": "https://news.cnyes.com/news/id/6689826",
+          "source": "鉅亨",
+          "score": 0.33,
+          "side": "short"
+        },
+        {
+          "title": "Fed升息1碼不夠將加碼！台股恐再探底？野村曝3大築底訊號 點名AI「新主角」",
+          "url": "https://news.cnyes.com/news/id/6689397",
+          "source": "鉅亨",
+          "score": 0.28,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:塑膠",
+      "kind": "sector",
+      "market": "TW",
+      "name": "塑膠",
+      "price": 389.17,
+      "change_pct": 2.57,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.034,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台塑：為擴展業務需求向台朔重工購置設備 預計斥資3.57億元",
+          "url": "https://news.cnyes.com/news/id/6687370",
+          "source": "鉅亨",
+          "score": 0.84,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1322,
+      "change_pct": 0.26,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.207,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股盤前要聞〉台積電11月營收5619億元寫同期高、技嘉回應AI伺服器轉運風波：合法合規、違規依法追究",
+          "url": "https://news.cnyes.com/news/id/6684487",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "聯發科11月營收衝破715億元創新高 AI晶片放量年增逾52％",
+          "url": "https://tw.stock.yahoo.com/news/%E8%81%AF%E7%99%BC%E7%A7%9111%E6%9C%88%E7%87%9F%E6%94%B6%E8%A1%9D%E7%A0%B4715%E5%84%84%E5%85%83%E5%89%B5%E6%96%B0%E9%AB%98-ai%E6%99%B6%E7%89%87%E6%94%BE%E9%87%8F%E5%B9%B4%E5%A2%9E%E9%80%BE52-112642980.html",
+          "source": "Yahoo奇摩",
+          "score": 0.63,
+          "side": "long"
+        },
+        {
+          "title": "輝達晶片如何流轉全球？",
+          "url": "https://news.cnyes.com/news/id/6687541",
+          "source": "鉅亨",
+          "score": 0.51,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.035,
+      "change_pct": 0.2254,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.165,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "CPI月減仍難安心！美國11月核心通膨年增2.9% Fed升息預期不退",
+          "url": "https://news.cnyes.com/news/id/6689193",
+          "source": "鉅亨",
+          "score": 0.43,
+          "side": "long"
+        },
+        {
+          "title": "【遠東商銀】三主要央行升息，貨幣漲跌互見",
+          "url": "https://news.cnyes.com/news/id/6682256",
+          "source": "鉅亨",
+          "score": 0.39,
+          "side": "long"
+        },
+        {
+          "title": "「他不想跟理事會對著幹」 川普不滿 Fed 升息仍替華許緩頰",
+          "url": "https://news.cnyes.com/news/id/6689571",
+          "source": "鉅亨",
+          "score": 0.38,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2023,
+      "change_pct": -1.3411,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.047,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "警戒日元持續下挫 策略師：日銀立場若不夠鷹 恐下探163關卡",
+          "url": "https://news.cnyes.com/news/id/6688012",
+          "source": "鉅亨",
+          "score": 0.39,
+          "side": "short"
+        },
+        {
+          "title": "日元套利交易大平倉？日本投資人年內狂賣4.4兆海外債 日銀升息恐掀美債風暴",
+          "url": "https://news.cnyes.com/news/id/6687563",
+          "source": "鉅亨",
+          "score": 0.35,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9521,
+      "change_pct": 0.0829,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.604,
+      "change_pct": -0.5788,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 834,
+    "long": {
+      "n": 409,
+      "hit": 178,
+      "avg": -0.486
+    },
+    "short": {
+      "n": 158,
+      "hit": 84,
+      "avg": 0.1876
+    },
+    "skip": {
+      "n": 267,
+      "hit": 25
+    },
+    "base": {
+      "n": 834,
+      "hit": 396,
+      "avg": -0.1227
+    },
+    "kinds": {
+      "us": {
+        "n": 337,
+        "hit": 119
+      },
+      "index": {
+        "n": 102,
+        "hit": 44
+      },
+      "sector": {
+        "n": 271,
+        "hit": 80
+      },
+      "fx": {
+        "n": 124,
+        "hit": 44
+      }
+    },
+    "tokens": 683767,
+    "usd": 0.0205
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
