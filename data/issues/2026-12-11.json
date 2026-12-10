@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T07:01:16.952+08:00",
+  "edition": 32,
+  "headline": {
+    "title": "美 11 月 CPI 年增 3.7% 美股盤中重挫道瓊跌近 1200 點",
+    "summary": "美國 11 月消費者物價指數（CPI）年增 3.7%、月減 0.1%，顯示通膨壓力未減。受此數據影響，美股盤中重挫，道瓊指數下跌近 1200 點，標普 500 下跌約 2%，並引發市場對聯準會進一步升息的預期。",
+    "why": "通膨數據與市場對升息的預期直接影響全球資產配置與科技供應鏈的資本成本。",
+    "importance": 5,
+    "source_name": "中央社 財經",
+    "source_url": "https://www.cna.com.tw/news/afe/202612110003.aspx",
+    "original_title": "美股盤中重挫 道瓊跌近1200點、標普那指下滑約2%",
+    "original_lang": "zh",
+    "published_at": "2026-12-10T17:15:50.000Z",
+    "tags": [
+      "美股",
+      "通膨",
+      "財經"
+    ]
+  },
+  "brief": "美國十一月CPI年增3.7%導致美股盤中重挫，同時聯準會宣布升息一碼，引發市場對後續貨幣政策的關注。英偉達因對台灣客戶調查可能遭罰款，執行長黃仁勳近期多次赴美國國會接受閉門質詢，聚焦晶片流向與國安議題。行政院會通過修法廢除非核家園目標，並將核安三原則納入法律，轉而以淨零排放為依歸。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "微軟修補IIS重大漏洞，影響Windows Server 2012至2025",
+          "summary": "微軟在12月例行更新中修補了別名為NemesIIS的CVE-2026-142748漏洞，該漏洞影響從Windows Server 2012到2025的所有版本。研究人員警告此漏洞可能導致遠端程式碼執行，且其嚴重程度此前遭到低估，攻擊者利用風險在24小時內迅速升溫。",
+          "why": "企業IT基礎設施面臨遠端程式碼執行風險，需立即更新以防止供應鏈或基礎設施被滲透。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181207",
+          "original_title": "微軟修補Windows漏洞iis2bleed，研究人員警告恐導致遠端程式碼執行，嚴重程度遭低估",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T04:12:46.000Z",
+          "tags": [
+            "資安",
+            "Windows"
+          ]
+        },
+        {
+          "title": "OpenAI與Ligo Biosciences測試AI重建分子結構效果",
+          "summary": "OpenAI與Ligo Biosciences共同建立CryoAnalysisBench，用於測試AI執行100項冷凍電子顯微鏡（cryo-EM）任務。測試结果显示，GPT-6.2 Astra在部分較簡單的分子結構重建上，達到了與專家相當的結果。",
+          "why": "提供可驗證的基準數據，顯示AI在生物醫學影像分析領域的實質應用潛力與當前技術限制。",
+          "importance": 4,
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "original_title": "Reconstructing molecular structures with AI",
+          "original_lang": "en",
+          "published_at": "2026-12-10T08:00:00.000Z",
+          "tags": [
+            "生技",
+            "AI研究"
+          ]
+        },
+        {
+          "title": "Nvidia財報警示：台灣出貨合規問題恐致重大罰款",
+          "summary": "Nvidia在延後補交的10-Q財報中承認，正檢視部分受管制產品在台出貨是否符合美國規定，並可能面臨重大罰款。目前該損失金額無法估計，且SEC、司法部與商務部正在調查相關事項。",
+          "why": "反映地緣政治與出口管制對半導體供應鏈的實際財務衝擊，影響相關硬體採購與法規遵循策略。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43135-nvidia-10-q-taiwan-shipments-review-fines-reasonably-possible-material-megaspeed-sec-doj-commerce",
+          "original_title": "Nvidia 季報稱台灣出貨「有可能」違反出口規定面臨大額罰款",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T10:32:00.000Z",
+          "tags": [
+            "半導體",
+            "法規"
+          ]
+        },
+        {
+          "title": "英國發布資安行動計畫，導入AI代理人防禦網攻",
+          "summary": "英國政府發布《國家資安行動計畫》，預計於2028年前落實逾40項措施。計畫包含與業者合作運用AI代理人執行資安防禦，並成立專責單位以處理失控或不安全的AI代理人系統引發的事件。",
+          "why": "標誌政府層級開始針對AI代理人系統建立安全標準與應變機制，為企業部署AI資安工具提供監管方向。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181209",
+          "original_title": "英國發布國家資安行動計畫，將以AI代理人防禦網攻並建立失控AI應變機制",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T06:12:04.000Z",
+          "tags": [
+            "政策",
+            "AI安全"
+          ]
+        },
+        {
+          "title": "OpenAI強化ChatGPT暴力干預，危險訊息量減43%",
+          "summary": "OpenAI為ChatGPT新增針對暴力對話的干預機制，包含自動警告、結束對話及暫停帳號存取。官方數據指出，啟用保護措施的帳號發送被判定為「對他人潛在傷害風險」的訊息量減少43%。",
+          "why": "展示內容安全防護機制對降低有害內容產出率的具體量化影響，有助於評估AI治理工具的實際效能。",
+          "importance": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "original_title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "original_lang": "en",
+          "published_at": "2026-12-09T23:19:04.000Z",
+          "tags": [
+            "大型語言模型",
+            "內容安全"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "GitHub 公布 5 月資安事件根本原因與修正對策",
+          "summary": "GitHub 發布 2026 年 5 月資安事件後的審查報告，揭示根本原因與影響範圍。公司同時公布了為防止類似問題重演所實施的具體安全改進措施。",
+          "why": "資安事件的透明披露與修正細節，對依賴該平台進行自動化部署與版本控制的研發團隊具直接風險參考價值。",
+          "importance": 4,
+          "source_name": "GitHub Blog",
+          "source_url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+          "original_title": "Update on the May 2026 GitHub security incident",
+          "original_lang": "en",
+          "published_at": "2026-12-10T22:01:44.000Z",
+          "tags": [
+            "資安",
+            "GitHub",
+            "開發者工具"
+          ]
+        },
+        {
+          "title": "Black Forest Labs 收購 mimic robotics 佈局機器人",
+          "summary": "Black Forest Labs 收購機器人公司 mimic robotics，將其整合為旗下的機器人事業部門。此舉標誌著生成式 AI 模型開發商正式進入實體機器人自動化領域。",
+          "why": "AI 實驗室垂直整合硬體控制與機器人技術，將影響自動化基礎設施的生態系發展與技術標準。",
+          "importance": 4,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+          "original_title": "Black Forest Labs acquires mimic robotics",
+          "original_lang": "en",
+          "published_at": "2026-12-10T21:46:09.000Z",
+          "tags": [
+            "機器人",
+            "M&A",
+            "生成式AI"
+          ]
+        },
+        {
+          "title": "ARLOG 以 AI 視覺系統將 AutoStore 轉為 24/7 自動化工作站",
+          "summary": "ARLOG 推出基於 AI 視覺的機器人零件揀選系統，將 AutoStore 港口轉化為 24/7 自動化工作站。該系統可處理多種倉儲貨物並實現連續自動化作業。",
+          "why": "此技術展示了將現有物流基礎設施升級為高階自動化系統的路徑，對降低人工成本與提升效率具實際參考意義。",
+          "importance": 3,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/",
+          "original_title": "ARLOG turns AutoStore ports into 24/7 automated picking stations",
+          "original_lang": "en",
+          "published_at": "2026-12-09T23:29:14.000Z",
+          "tags": [
+            "物流自動化",
+            "AI視覺",
+            "倉儲"
+          ]
+        },
+        {
+          "title": "Teradyne 控告中國 Dobot 侵襲協作機器人專利",
+          "summary": "Teradyne Robotics 對深圳 Dobot 及其德國子公司提起訴訟，指控其侵犯協作機器人專利。訴訟對象亦包含 Diatom 等經銷商。",
+          "why": "此訴訟可能影響協作機器人在全球市場的合規成本與供應鏈結構，對採購與技術導入決策具潛在影響。",
+          "importance": 3,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+          "original_title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+          "original_lang": "en",
+          "published_at": "2026-12-10T16:27:27.000Z",
+          "tags": [
+            "專利訴訟",
+            "協作機器人",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "n8n 發布 AI 代理基礎建設自建與外購決策指南",
+          "summary": "n8n 部落格發布 AI 智能代理基礎建設決策指南，分析自建與外購平台的適用情境。文章指出該決策並非全有或全無，需依情境判斷平台與自訂代碼的優勢。",
+          "why": "針對 AI 代理基礎建設的架構決策提供實務指引，有助於優化開發成本與維護效率。",
+          "importance": 2,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/build-vs-buy-an-ai-agent-infrastructure-decision-guide/",
+          "original_title": "Build vs. Buy: An AI Agent Infrastructure Decision Guide",
+          "original_lang": "en",
+          "published_at": "2026-12-10T16:42:08.000Z",
+          "tags": [
+            "n8n",
+            "AI代理",
+            "基礎建設"
+          ]
+        },
+        {
+          "title": "Zapier 解析 Google Nano Banana 影像生成模型進展",
+          "summary": "Zapier 部落格介紹 Google 的影像生成與編輯模型 Nano Banana 系列。文中回顧 2025 年推出的 Gemini 2.5 Flash Image，並提及最新版本 Nano Banana 3 的效能表現。",
+          "why": "影像生成模型的持續迭代為自動化內容產出與視覺數據處理提供更強大的工具支援。",
+          "importance": 2,
+          "source_name": "Zapier Blog",
+          "source_url": "https://zapier.com/blog/gemini-nano-banana",
+          "original_title": "What is Nano Banana? Google's image generation and editing model",
+          "original_lang": "en",
+          "published_at": "2026-12-10T05:00:00.000Z",
+          "tags": [
+            "影像生成",
+            "Google",
+            "生成式AI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "AI 機器人系統獨立輔助體外受精選精",
+          "summary": "自動化系統 BAIBYS 結合 AI 與機器人，首次能獨立選出適合體外受精的精子。此系統展示了自動化工具在生殖醫療中的實際應用與驗證結果。",
+          "why": "顯示 AI 與機器人技術在生殖醫療中具備獨立決策能力，可能提升實驗室效率。",
+          "importance": 4,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/",
+          "original_title": "How AI could reshape IVF treatments",
+          "original_lang": "en",
+          "published_at": "2026-12-10T12:46:39.000Z",
+          "tags": [
+            "AI",
+            "生殖醫學",
+            "自動化"
+          ]
+        },
+        {
+          "title": "Voyager 終止 Tau 阿茲海默藥物開發",
+          "summary": "Voyager Therapeutics 因 Tau 靶向阿茲海默症藥物 VY7523 在早期臨床試驗中未達到關鍵終點而終止開發。該藥物未能減緩腦部病變發展，公司現轉向專注於已進入人體試驗的基因治療。",
+          "why": "阿茲海默症藥物研發面臨重大挫折，顯示 Tau 靶點在臨床端的挑戰性。",
+          "importance": 4,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/10/voyager-therapeutics-alzheimers-drug-fails-amid-tau-momentum/",
+          "original_title": "STAT+: Voyager Therapeutics’ Alzheimer’s drug fails amid tau momentum",
+          "original_lang": "en",
+          "published_at": "2026-12-10T15:01:32.000Z",
+          "tags": [
+            "阿茲海默症",
+            "藥物研發",
+            "臨床試驗"
+          ]
+        },
+        {
+          "title": "中國完成首次軌道無線腦機介面小鼠實驗",
+          "summary": "中國將四隻小鼠送入太空軌道，其中兩隻植入無線腦機介面。此實驗旨在研究微重力對大腦的影響，並完成全球首次軌道無線腦機介面實驗。",
+          "why": "拓展腦機介面技術在極端環境下的驗證數據，提供微重力對神經影響的新知。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/10/china-sends-mice-space-wireless-brain-monitoring/",
+          "original_title": "中國送四隻小鼠上太空，完成全球首次軌道「無線腦機介面」實驗",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T08:30:42.000Z",
+          "tags": [
+            "太空醫學",
+            "腦機介面"
+          ]
+        },
+        {
+          "title": "日企業主導人工視網膜臨床試驗啟動",
+          "summary": "大阪大學等團隊推進日本首項由企業主導的人工視網膜臨床試驗。該裝置結合眼鏡攝影機與眼內電極，旨在讓失明患者恢復光感。",
+          "why": "人工視網膜進入臨床驗證階段，可能改善特定失明患者的視覺功能。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/10/glasses-camera-intraocular-electrode-artificial-retina-blind-patients-light-spots/",
+          "original_title": "眼鏡攝影機加眼內電極，人工視網膜讓失明患者看見光點",
+          "original_lang": "zh",
+          "published_at": "2026-12-09T23:40:02.000Z",
+          "tags": [
+            "人工視網膜",
+            "眼科",
+            "臨床試驗"
+          ]
+        },
+        {
+          "title": "螺旋藻改造成為維生素 B12 永續來源",
+          "summary": "科學家透過調整光照條件，將螺旋藻轉化為可持續的生物活性維生素 B12 來源。研究指出該產品功效與牛肉相當，有助於解決影響逾十億人口的營養缺乏問題。",
+          "why": "提供植物性維生素 B12 的替代生產路徑，降低對畜牧產品的依賴。",
+          "importance": 3,
+          "source_name": "ScienceDaily Biotechnology",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+          "original_title": "A popular superfood could help fight vitamin B12 deficiency",
+          "original_lang": "en",
+          "published_at": "2026-12-10T11:35:19.000Z",
+          "tags": [
+            "合成生物學",
+            "營養補充",
+            "永續科技"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "聯準會升息台股收漲 246 點新台幣兌美元連 2 日破 33 元",
+          "summary": "美國聯準會宣布升息 1 碼，並暗示 2027 年可能再升息 2 碼。受此影響，台股市終場上漲 246 點，收在 38880 點，新台幣兌美元匯率連續兩日突破 33 元大關。",
+          "why": "台美利差擴大與匯率變動對企業匯兌損益及進口成本產生實質影響。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/839522",
+          "original_title": "美聯準會宣布升息一碼 盼通膨降回2%目標水準",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T12:50:10.000Z",
+          "tags": [
+            "匯率",
+            "央行",
+            "台股"
+          ]
+        },
+        {
+          "title": "核安 3 原則入法 行政院修正氣候法廢除非核家園目標",
+          "summary": "行政院會通過修法，將「非核家園」目標修正為逐步達成淨零排放，並把核安三原則納入法律。行政院強調核安標準將依據科學數據進行專業判斷，經濟部表示核廢料處理將參考國際成熟方式。",
+          "why": "能源結構與政策的調整將改變長期供電穩定性與碳排法規的執行基礎。",
+          "importance": 4,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612100231.aspx",
+          "original_title": "核安3原則將入法 行政院：根據科學數據做專業判斷",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T09:09:42.000Z",
+          "tags": [
+            "能源政策",
+            "核電",
+            "淨零碳排"
+          ]
+        },
+        {
+          "title": "Meta 個人 AI 代理 Muse 在台上線可串接 momo PChome 服務",
+          "summary": "Meta 在台的個人 AI 代理 Muse 正式上線，可透過自然對話協助處理日常事務。該系統已串接 momo、PChome 等在地平台，提供購物、旅遊規劃及餐廳訂位等服務，相關體驗將陸續上線。",
+          "why": "展示了 AI 代理透過 API 串接在地服務生態系的實際應用範例，對自動化與整合工具有參考價值。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612100045.aspx",
+          "original_title": "Muse是什麼？Meta個人AI代理 可串接在地服務、連結IG整理資訊",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T02:04:07.000Z",
+          "tags": [
+            "Meta",
+            "AI 代理",
+            "產品發布"
+          ]
+        },
+        {
+          "title": "中國人形機器兵亮相珠海航展 專家估需 5 至 10 年投入實戰",
+          "summary": "中國在珠海航展首次展出人形機器兵，展示過程中出現前進方向偏移等狀況。專家評估人形機器人需 5 至 10 年才能投入實戰支援，但中國具備規模化生產優勢，其無人裝備協同作戰體系值得關注。",
+          "why": "揭示了人形機器人在實際操作中的技術瓶頸與中國在硬體規模化生產上的產業優勢。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/acn/202612100279.aspx",
+          "original_title": "中國人形機器兵亮相珠海航展 專家估實戰部署仍需5至10年",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T10:08:24.000Z",
+          "tags": [
+            "人形機器人",
+            "中國軍工",
+            "自動化"
+          ]
+        },
+        {
+          "title": "11 月新生兒 7923 人 台灣總人口連續 35 個月負成長",
+          "summary": "內政部統計 2026 年 11 月新生兒為 7923 人，粗出生率以基隆市最低。全台總人口數已連續 35 個月負成長，學者指出新一代生育觀念改變，政府需從更多面向因應。",
+          "why": "人口結構的長期變化將影響未來勞動力供給與醫療生技產業的需求規模。",
+          "importance": 2,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/839527",
+          "original_title": "全台11月新生兒7923人 總人口數連35個月負成長",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T12:06:41.000Z",
+          "tags": [
+            "人口統計",
+            "生育率",
+            "社會趨勢"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "英偉達料因台客調查遭罰，黃仁勳再赴國會閉門質詢",
+          "summary": "英偉達指出，因針對一家台灣客戶的調查而遭罰款「有合理可能」，財務影響可能重大。執行長黃仁勳近日在10天內第3度赴眾議院情報委員會接受閉門質詢，晶片流向與國安問題為焦點。",
+          "why": "晶片供應鏈的監管風暴與潛在巨額罰款，將直接影響全球AI基礎設施的部署成本與法規合規策略。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/英伟达料遭巨额罚款 黄仁勋年薪降至1美元/a-80189090?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "英伟达料遭巨额罚款 黄仁勋年薪降至1美元",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T11:27:00.000Z",
+          "tags": [
+            "英偉達",
+            "半導體",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "新加坡樟宜機場遭駭，170萬旅客護照資料外洩",
+          "summary": "新加坡樟宜機場因雲端平台被駭，約170萬名旅客護照資料遭竊，機場已警告旅客警惕詐騙。新加坡民航局強調，機場關鍵系統與航班運作未受影響，已指示業界加強防護。",
+          "why": "大型公共基礎設施的資安漏洞顯示雲端運算環境的潛在風險，對企業數據治理與用戶隱私保護提出嚴峻警示。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612100362.aspx",
+          "original_title": "新加坡樟宜機場遭駭 170萬旅客護照資料外洩",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T15:06:31.000Z",
+          "tags": [
+            "資安",
+            "航空",
+            "資料外洩"
+          ]
+        },
+        {
+          "title": "澤倫斯基：俄擬在加里寧格勒部署逾4萬兵力",
+          "summary": "澤倫斯基引述情報指出，俄羅斯計劃在飛地加里寧格勒部署逾4萬名兵力。該地夾在北約成員國之間，周邊局勢正趨緊。",
+          "why": "北約東部邊境的兵力部署變動，直接關係到區域軍事平衡與防禦資源配置，地緣風險可能影響供應鏈穩定。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612110004.aspx",
+          "original_title": "澤倫斯基示警：俄擬在飛地加里寧格勒部署逾4萬兵力",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T17:27:53.000Z",
+          "tags": [
+            "俄烏戰爭",
+            "北約",
+            "軍事"
+          ]
+        },
+        {
+          "title": "IMF：伊朗戰爭經濟重創，海運石油出口歸零",
+          "summary": "IMF表示，美以對伊朗發動的戰爭對其經濟造成沉重打擊。在美國海軍封鎖下，伊朗目前已無石油經海運出口。",
+          "why": "中東能源出口中斷可能推高全球油價與通膨壓力，影響全球經貿政策與產業成本結構。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612110009.aspx",
+          "original_title": "IMF：伊朗經濟受戰爭重創 海運石油出口歸零",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T19:39:05.000Z",
+          "tags": [
+            "IMF",
+            "伊朗",
+            "能源"
+          ]
+        },
+        {
+          "title": "烏軍空襲俄城市塔甘羅格，至少14人喪生",
+          "summary": "烏軍對俄城市塔甘羅格的打擊已致14人死亡，還有9人失聯，官方統計持續更新中。",
+          "why": "戰線擴展至俄羅斯境內城市，顯示衝突升級與地區不確定性上升，可能間接影響全球安全與能源市場情緒。",
+          "importance": 2,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+          "original_lang": "en",
+          "published_at": "2026-12-10T19:23:11.000Z",
+          "tags": [
+            "俄烏戰爭",
+            "軍事"
+          ]
+        },
+        {
+          "title": "美聯儲升息，特朗普要求降息",
+          "summary": "美國聯儲局的利率決策影響房屋與汽車貸款等廣泛領域，而總統特朗普則要求降息。",
+          "why": "美國貨幣政策走向影響全球資本流動與匯率，對科技與生技產業的融資環境與估值有潛在影響。",
+          "importance": 2,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cwz0kj427yvzo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "美聯儲升息，特朗普要求降息：這意味著什麼？",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T05:28:33.000Z",
+          "tags": [
+            "美國經濟",
+            "Fed",
+            "利率"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "前UFC選手被控操縱比賽",
+          "summary": "前 UFC fighter 兼教練 James Krause，以及前 UFC 選手 Darrick Minner 和 Jeff Molina，在聯邦法院被控操纵比赛。检方指控他们合谋安排比赛结果，以操纵博彩盘口获利。",
+          "why": "高調的操縱比賽指控凸顯了職業格鬥運動對博彩產業的風險，可能引發聯盟對審計和誠信政策的重新評估。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Ex-UFC fighters charged with match-fixing",
+          "original_lang": "en",
+          "published_at": "2026-12-10T22:28:56.000Z",
+          "tags": [
+            "UFC",
+            "体育欺诈",
+            "博彩"
+          ]
+        },
+        {
+          "title": "前NBA球員畢斯利認罪操縱數據",
+          "summary": "前 NBA 球員 Malik Beasley 認罪，承認共謀操縱個人數據以協助賭客獲利。他刻意壓低或拉高比賽數據，藉此操縱運動博弈盤口並減負自身債務。",
+          "why": "球員操縱個人數據的案例為運動博弈監管提供具體證據，凸顯了數據完整性在防止金融舞弊中的重要性。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612100176.aspx",
+          "original_title": "涉操縱個人表現助賭客獲利 前NBA球員畢斯利認罪",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T07:18:47.000Z",
+          "tags": [
+            "NBA",
+            "運動博弈",
+            "法律"
+          ]
+        },
+        {
+          "title": "林昀儒鄭怡靜混雙晉級WTT四強",
+          "summary": "WTT 年終總決賽混雙八強賽，台灣組合林昀儒、鄭怡靜以 11:8、6:11、11:4、11:5 戰勝西班牙組合羅貝斯與肖瑤茜。兩人順利晉級四強，延續了在該賽事中的競爭態勢。",
+          "why": "台灣選手在頂級桌球賽事中維持強勁表現，反映了該項目的人才培養與國際競爭力。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612100155.aspx",
+          "original_title": "WTT年終總決賽 林昀儒、鄭怡靜混雙輕取對手晉4強",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T06:18:02.000Z",
+          "tags": [
+            "WTT",
+            "桌球",
+            "台灣選手"
+          ]
+        },
+        {
+          "title": "周天成BWF預賽落敗戰績一勝一敗",
+          "summary": "BWF 年終總決賽預賽第二戰，台灣選手周天成在苦戰 51 分鐘後，以 12:21、16:21 落敗於印尼選手法漢。目前預賽戰績為 1 勝 1 敗，仍保有爭奪四強的機會。",
+          "why": "台灣羽球核心選手在關鍵階段的戰績波動，影響了觀眾對該項目賽季末排名與競爭格局的預期。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612100208.aspx",
+          "original_title": "BWF年終總決賽周天成不敵法漢 預賽1勝1敗",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T08:09:55.000Z",
+          "tags": [
+            "BWF",
+            "羽球",
+            "台灣選手"
+          ]
+        },
+        {
+          "title": "葉宏蔚詹又蓁六連敗世界第一組合",
+          "summary": "在 BWF 年終總決賽預賽中，台灣混雙組合葉宏蔚、詹又蓁以 15:21、9:21 不敵世界排名第一的中國組合馮彥哲與黃東萍。這也代表兩人吞下對戰中國頂尖組合的六連敗，無緣晉級四強。",
+          "why": "面對頂尖對手連續失利的數據，真實反映了國際羽球運動中頂尖與次頂級選手間在技術與戰術上的顯著差距。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612100341.aspx",
+          "original_title": "BWF年終總決賽 葉宏蔚、詹又蓁不敵世界第1中國組合",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T13:02:38.000Z",
+          "tags": [
+            "BWF",
+            "羽球",
+            "台灣選手"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3055,
+    "kept": 33,
+    "jev_cost_usd": 0.005412,
+    "llm_cost_usd": 0.00128
+  }
+}
