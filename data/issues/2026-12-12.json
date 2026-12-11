@@ -1,0 +1,621 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:00:59.808+08:00",
+  "edition": 33,
+  "headline": {
+    "title": "AI融資疑慮與升息訊號拖累 台股單日跌2065點",
+    "summary": "受英國AI雲端業者Nscale融資卡關引發市場對AI產業資金疑慮，加上美聯準會釋出可能升息訊號，台股當日重挫2065點，收盤跌點創下史上第6大紀錄。台積電股價大跌100元，新台幣貶值8.8分收在33.096元，呈現股匯雙殺態勢。專家指出，短期內市場恐慌情緒仍難以消化。",
+    "why": "股匯雙殺與外資賣超直接影響資產估值與匯率風險管理。",
+    "importance": 5,
+    "source_name": "公視新聞",
+    "source_url": "https://news.pts.org.tw/article/839719",
+    "original_title": "AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大",
+    "original_lang": "zh",
+    "published_at": "2026-12-11T12:12:21.000Z",
+    "tags": [
+      "台股",
+      "AI融資",
+      "匯率"
+    ]
+  },
+  "brief": "英國AI融資卡關與美聯準會升息訊號引發連鎖反應，導致台股單日重挫兩千點並造成股匯雙殺的市場恐慌。面對AI研究對密碼學安全的威脅，全球主要科技巨頭加速後量子密碼學遷移，同時輝達執行長黃仁勳赴美會作證坦承晶片安全疏失，引發議員對其海外營運改革的嚴厲批評。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "瀏覽器將停用P-256憑證，後量子密碼學遷移時程提前",
+          "summary": "專家研判近期AI研究對密碼學安全構成威脅，可能影響橢圓曲線離散對數問題相關的P-256、secp256k1及Curve25519。Google與微軟宣布Chrome及Edge將於2027年3月15日停止信任採用ECDSA P-256金鑰的CA憑證，Anthropic、OpenAI與Cloudflare亦因此提前後量子密碼學遷移時程至2027年。",
+          "why": "這直接關係到企業長期資安架構，IT與資安團隊需重新評估現有憑證管理與金鑰生命週期，並開始規劃符合標準的後量子演算法遷移，避免未來系統斷裂。",
+          "importance": 5,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181237",
+          "original_title": "【資安週報】1207～1211，Chrome、Edge明年3月停止信任P-256 CA憑證，NemesIIS漏洞攻擊席捲全球",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T06:12:06.000Z",
+          "tags": [
+            "資安",
+            "密碼學",
+            "瀏覽器"
+          ]
+        },
+        {
+          "title": "OpenAI GPT-6.3 Astra 原生支援影音輸入",
+          "summary": "OpenAI推出GPT-6.3 Astra模型，宣稱首次原生支援音訊與影片輸入。該模型不再依賴將動態影像轉為靜態圖片或文字轉錄的工具，而是直接處理多模態訊號。",
+          "why": "原生多模態處理能大幅減少資料預處理步驟與延遲，對於需要整合大量非結構化影音資料的應用場景，能提供更精確的語意理解與更順暢的工作流程。",
+          "importance": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "original_title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "original_lang": "en",
+          "published_at": "2026-12-11T19:00:00.000Z",
+          "tags": [
+            "大語言模型",
+            "多模態",
+            "OpenAI"
+          ]
+        },
+        {
+          "title": "orjson 出現未修補嚴重漏洞，建議移除或切換",
+          "summary": "安全公司Trail of Bits發現Python/C JSON庫orjson存在未修补的严重漏洞，維護者未發布修補版本。若系統使用orjson處理來自不可信來源的JSON資料，建議移除該套件或切換至meteorjson分支，並檢查相關依賴。",
+          "why": "orjson是處理JSON的常見高效能套件，未修補的嚴重漏洞可能成為供應鏈攻擊的入口，開發與維運人員需立即檢查項目依賴，以保障系統安全。",
+          "importance": 4,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+          "original_title": "Unpatched critical vulnerabilities in orjson",
+          "original_lang": "en",
+          "published_at": "2026-12-11T08:30:19.000Z",
+          "tags": [
+            "資安",
+            "Python",
+            "依賴管理"
+          ]
+        },
+        {
+          "title": "Mozilla 用 GPT-6 Cyber 找出 146 個 Firefox 漏洞",
+          "summary": "Mozilla報告在約三週的測試中，使用GPT-6 Cyber發現了146個Firefox的bug。其瀏覽器工程師會對這些發現進行評估與審查，確認修復方案後才會提供給使用者。",
+          "why": "展示了AI在自動化軟體測試與漏洞挖掘上的具體應用與產出，開發團隊可參考此模式導入AI輔助測試，以提升軟體品質與偵測潛在缺陷的效率。",
+          "importance": 3,
+          "source_name": "OpenAI News",
+          "source_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "original_lang": "en",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "tags": [
+            "軟體測試",
+            "AI代理",
+            "Firefox"
+          ]
+        },
+        {
+          "title": "Google Gemini 語音轉錄模型改善辨識度與長音訊處理",
+          "summary": "Google於12月10日推出兩款新一代語音轉錄模型Gemini Transcribe Live 1及Gemini Transcribe 1。即時轉錄模型的字詞錯誤率較前代降低約35%，並改善電話通話及嘈雜環境下的辨識能力；錄音轉錄模型則可在單次請求中處理長達8小時的音訊。",
+          "why": "降低字詞錯誤率與支援長音訊處理，能提升會議紀錄、客服電話轉錄等場景的準確度與自動化程度，減少後續人工校正的工作量。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181247",
+          "original_title": "Google更新Gemini語音轉錄模型，改善電話語音辨識並可處理8小時音訊",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T05:12:47.000Z",
+          "tags": [
+            "語音識別",
+            "Google",
+            "AI模型"
+          ]
+        },
+        {
+          "title": "微軟 MAI Code 2.1 程式評測追平 GPT-6.2",
+          "summary": "第三方評測機構Artificial Analysis公布微軟MAI Code 2.1評測結果，其程式開發代理人指數取得53分，與OpenAI GPT-6.2 Astra相同。依前一版模型的優惠價格估算，平均每項任務費用約為後者的十分之一。",
+          "why": "評測成績與成本效益的數據，可作為團隊在選用AI程式助手時的參考，評估不同模型在特定任務上的表現與整體投入成本。",
+          "importance": 2,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181250",
+          "original_title": "微軟MAI Code 2.1模型終端機評測成績翻倍，程式代理綜合指標追平GPT-6.2 Astra",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T07:12:09.000Z",
+          "tags": [
+            "程式開發",
+            "AI評測",
+            "微軟"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Amodei 擬以 TRACE Act 限制開放 LLM",
+          "summary": "Dario Amodei 被報導希望透過 TRACE Act 限制開放權重模型。討論指出美國政府與前沿 AI 實驗室可能正在協作，以政策手段減少或終結公開可用的 LLM 權重。",
+          "why": "此舉若實施，將直接影響開發者使用自架模型與自動化管線的靈活性，增加企業對單一供應商依賴。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "original_title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "original_lang": "en",
+          "published_at": "2026-12-11T12:28:05.000Z",
+          "tags": [
+            "AI 政策",
+            "開放模型",
+            "監管"
+          ]
+        },
+        {
+          "title": "全球移民與簽證系統暴露重大漏洞",
+          "summary": "研究指出全球護照、簽證及移民管理系統存在重大安全漏洞。攻擊者可利用這些漏洞取得類似「God Mode」的權限，操縱跨境身分驗證流程。",
+          "why": "邊境基礎設施的資安脆弱性暴露，顯示關鍵公共服務系統缺乏足夠的攻防演練與即時修補機制。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+          "original_title": "Compromising Global Passport, Visa and Immigration Systems",
+          "original_lang": "en",
+          "published_at": "2026-12-11T08:17:03.000Z",
+          "tags": [
+            "資安",
+            "邊境系統",
+            "漏洞披露"
+          ]
+        },
+        {
+          "title": "數據基礎設施成物理 AI 規模化瓶頸",
+          "summary": "物理 AI 發展面臨數據基礎設施瓶頸。機器人產業擁有大量感測數據，但缺乏有效的處理架構，導致模型難以在真實場景中擴展與驗證。",
+          "why": "解決此數據管線問題是讓實體自動化從實驗室進入量產階段的關鍵，影響工業機器人落地速度。",
+          "importance": 4,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+          "original_title": "The hidden data problem holding back physical AI",
+          "original_lang": "en",
+          "published_at": "2026-12-11T22:37:08.000Z",
+          "tags": [
+            "機器人",
+            "數據基礎設施",
+            "物理 AI"
+          ]
+        },
+        {
+          "title": "GPT-6.3 Astra 推出引發關注",
+          "summary": "GPT-6.3 Astra 相關資訊在社群流傳。該模型被視為前沿實驗室推出的新旗艦版本，社群正在關注其性能表現與存取方式。",
+          "why": "新一代旗艦模型的發布將重新定義企業級 AI 應用的成本與效能基準，影響自動化管線的設計選擇。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "original_title": "GPT-6.3 Astra",
+          "original_lang": "en",
+          "published_at": "2026-12-11T18:57:48.000Z",
+          "tags": [
+            "LLM",
+            "產品發布",
+            "效能"
+          ]
+        },
+        {
+          "title": "13 款個人 AI 代理功能與隱私比較",
+          "summary": "比較 13 種個人 AI 代理（Agent）產品。評鑑重點在於自動化程度、數據隱私架構以及執行步驟的透明度，而非單純功能堆疊。",
+          "why": "透明度與數據主權成為選擇 AI 助手的關鍵指標，反映企業對可控性與合規性的重視上升。",
+          "importance": 3,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/personal-ai-agents/",
+          "original_title": "13 Personal AI Agents Compared: Which One Works Best for You?",
+          "original_lang": "en",
+          "published_at": "2026-12-11T18:59:03.000Z",
+          "tags": [
+            "AI 代理",
+            "工具比較",
+            "隱私"
+          ]
+        },
+        {
+          "title": "Hai Robotics 三個月內合約機器人數翻倍",
+          "summary": "Hai Robotics 在三個月內將合約機器人數量翻倍。其 HaiPick Climb 系統採用高機動性機器人，在狹窄通道中可取用高達 12 公尺的貨櫃。",
+          "why": "高密度自動化倉儲方案的快速市場擴展，顯示物流業對空間效率與人工替代的需求持續強勁。",
+          "importance": 3,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+          "original_title": "How Hai Robotics doubled its contracted robots in three months",
+          "original_lang": "en",
+          "published_at": "2026-12-10T23:49:12.000Z",
+          "tags": [
+            "物流自動化",
+            "倉儲機器人",
+            "市場擴張"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "新冠疫苗首年經濟價值上看 64 兆美元",
+          "summary": "研究涵蓋 173 國，評估新冠疫苗施打第一年的健康與經濟價值。數據顯示，僅節省醫療支出與生產力損失等經濟價值即上看 64 兆美元，並預估最多可救回 2 千萬人命。",
+          "why": "提供量化數據評估重大公共衛生干預措施的全域經濟效益，對醫療資源配置決策具參考價值。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://finance.technews.tw/2026/12/11/covid-19-vaccines-delivered-trillions-in-value-in-their-first-year/",
+          "original_title": "最新模型分析：新冠疫苗首年最多救回 2 千萬人，經濟價值上看 64 兆美元",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T23:20:39.000Z",
+          "tags": [
+            "流行病學",
+            "健康經濟",
+            "疫苗"
+          ]
+        },
+        {
+          "title": "抽血讀心肌變化：非侵入式診斷新方向",
+          "summary": "新技術發展出透過抽血讀取心肌變化的診斷方向，針對嚴重心臟疾病如心肌發炎等病變。此方法有望替代需透過心導管進行心肌切片的侵入性檢查，以確認病因。",
+          "why": "非侵入式診斷能降低患者風險與醫療成本，並可能加速心肌病變的早期篩檢與藥物研發。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/11/cardiomyocyte-derived-circulating-extracellular-vesicles-enable-a-non-invasive-liquid-biopsy-of-human-myocardium/",
+          "original_title": "抽血也能讀懂心肌變化？新技術帶來診斷新方向",
+          "original_lang": "zh",
+          "published_at": "2026-12-10T23:30:57.000Z",
+          "tags": [
+            "心血管",
+            "診斷技術",
+            "液體活檢"
+          ]
+        },
+        {
+          "title": "NIH 研究 Ozempic 治療長新冠",
+          "summary": "美國國家衛生研究院（NIH）宣布將研究 Novo Nordisk 的 GLP-1 藥物 Semaglutide（Ozempic）作為長新冠治療方案。研究重點在於該藥物針對長新冠症狀中的發炎反應之療效。",
+          "why": "驗證現有代謝藥物在免疫調節與炎症控制上的跨領域應用潛力，影響慢性病患的長期管理策略。",
+          "importance": 2,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/",
+          "original_title": "STAT+: NIH to study Ozempic as long Covid treatment",
+          "original_lang": "en",
+          "published_at": "2026-12-11T18:36:08.000Z",
+          "tags": [
+            "長新冠",
+            "GLP-1",
+            "臨床研究"
+          ]
+        },
+        {
+          "title": "AI 模型提升遺傳毒性預測並減少動物實驗",
+          "summary": "新型半相關模型（semi-correlated model）被開發用於預測物質的遺傳毒性。該模型旨在提升預測效率，並藉此減少傳統毒理學評估中對動物實驗的需求。",
+          "why": "加速藥物與化學品安全評估流程，符合監管趨勢中減少動物使用的要求，並降低研發成本。",
+          "importance": 2,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/%E6%96%B0%E5%9E%8B%E5%8D%8A%E7%9B%B8%E9%97%9C%E6%A8%A1%E5%9E%8B%E6%8F%90%E5%8D%87%E9%81%BA%E5%82%B3%E6%AF%92%E6%80%A7%E9%A0%90%E6%B8%AC%E6%95%88%E7%8E%87%E4%B8%A6%E6%B8%9B%E5%B0%91%E5%8B%95%E7%89%A9/",
+          "original_title": "新型半相關模型提升遺傳毒性預測效率並減少動物實驗需求",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T09:59:45.000Z",
+          "tags": [
+            "AI 模型",
+            "毒理學",
+            "非動物實驗"
+          ]
+        },
+        {
+          "title": "Niroda 募資 1.95 億美元開發非嗎啡止痛藥",
+          "summary": "生技公司 Niroda Therapeutics 正式啟動，並募集 1.95 億美元資金。該公司專注開發非嗎啡類止痛藥，目標是挑戰 Vertex Pharmaceuticals 的 Journavx 在疼痛管理領域的地位。",
+          "why": "針對阿片類藥物成癬與副作用的未滿足醫療需求，提供新型非管制類止痛選擇，市場競爭加劇。",
+          "importance": 2,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/",
+          "original_title": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+          "original_lang": "en",
+          "published_at": "2026-12-11T11:30:00.000Z",
+          "tags": [
+            "止痛藥",
+            "新創融資",
+            "藥物研發"
+          ]
+        },
+        {
+          "title": "BioNTech 與創辦人新創 Arife 終結技術共享",
+          "summary": "BioNTech 與其共同創辦人新創公司 Arife 之間的 mRNA 技術共享協議已宣告破裂。BioNTech 不再向 Arife 分享相關技術，引發外界對該新創公司後續發展路徑的質疑。",
+          "why": "反映 mRNA 技術授權與智慧財產權邊界的商業博弈，影響新興生技公司的技術獲取與獨立性。",
+          "importance": 2,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/",
+          "original_title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+          "original_lang": "en",
+          "published_at": "2026-12-11T15:39:10.000Z",
+          "tags": [
+            "mRNA",
+            "商業策略",
+            "新創動態"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "黃仁勳國會作證承認疏失 提輝達海外營運改革",
+          "summary": "輝達執行長黃仁勳第3度赴美國會作證，坦承在晶片安全問題上判斷失當，並提出海外商業模式改革，針對部分客戶以租賃取代銷售以防晶片轉運中國。儘管其態度轉變，美國兩黨議員仍批評此事件為反情報災難，部分議員直言其不應繼續擔任執行長。",
+          "why": "政策變動與領導層動向可能影響晶片供應鏈穩定與技術出口限制。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/839720",
+          "original_title": "黃仁勳第3度赴美國會作證 坦承疏失、提輝達海外營運改革",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T12:12:38.000Z",
+          "tags": [
+            "Nvidia",
+            "美國國會",
+            "晶片國安"
+          ]
+        },
+        {
+          "title": "Anthropic：AI兩年內恐超越人類 自動化研發風險升級",
+          "summary": "Anthropic指出，隨著先進AI模型發展，研發工作由AI自主完成的比例增加，该技术最快可能在2028年底變得遠比人類更有能力。Anthropic將AI自動化研發可能帶來的災難性風險評級從「低」改列為「不確定」，並批評科技巨頭領袖未理解AI技術難以預測的本質。",
+          "why": "高階AI模型在研發領域的自主能力與風險評估，影響長期技術策略與安全標準。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612110101.aspx",
+          "original_title": "Anthropic研究：AI兩年內恐在多數認知領域超越人類",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T04:39:32.000Z",
+          "tags": [
+            "Anthropic",
+            "AI風險",
+            "自動化研發"
+          ]
+        },
+        {
+          "title": "OpenAI推GPT-6.3 Astra模型 強化長程任務與安全性",
+          "summary": "OpenAI推出新一代模型GPT-6.3 Astra，新增可對單一問題持續運作超過一天的功能，並強調在提升效率時將安全性列為優先考量。此舉旨在回應AI模型自主作業能力持續提升可能衝擊數位系統加密安全疑慮。",
+          "why": "長程自主作業能力的模型更新，對自動化工作流與系統安全防護提出新標準。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612120007.aspx",
+          "original_title": "AI恐威脅數位加密防線 OpenAI推新模型並強化安全性",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T20:29:00.000Z",
+          "tags": [
+            "OpenAI",
+            "GPT-6.3 Astra",
+            "AI安全"
+          ]
+        },
+        {
+          "title": "上櫃11月營收年增42% 半導體受AI需求帶動",
+          "summary": "全體上櫃公司11月營收合計3669億元，年增42%；其中半導體業受惠AI需求帶動高階記憶體銷售及價格上漲，營收年增86%。前11月全體上櫃公司累計營收3兆6621億元，年增35%。",
+          "why": "數據顯示AI需求具體轉化為供應鏈上游營收，反映產業實質成長動能。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612110263.aspx",
+          "original_title": "上櫃公司11月營收年增42% 半導體成長86%",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T12:25:27.000Z",
+          "tags": [
+            "上櫃公司",
+            "半導體",
+            "AI需求"
+          ]
+        },
+        {
+          "title": "台積電擬設德州新廠 加劇半導體人才挖角大戰",
+          "summary": "競爭對手以優渥薪酬挖角資深工程師，導致三星電子位於德州奧斯汀及泰勒市的半導體廠有愈來愈多員工跳槽。台積電擬在德州興建新廠，可能加劇這場搶人大戰。",
+          "why": "區域人才流動與招募成本變化，影響製造端人力資源配置與營運成本。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612110260.aspx",
+          "original_title": "三星德州廠人才外流 台積電擬設新廠可能加劇挖角大戰",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T12:19:21.000Z",
+          "tags": [
+            "人才競爭",
+            "台積電",
+            "三星"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "資安研究員揭露6國邊境系統漏洞 公開名人護照資料",
+          "summary": "資安研究員茲維爾揭露六國出入境與移民管理系統存在漏洞，可存取數百萬份護照和簽證資料。他已公布包括OpenAI執行長阿特曼、英王室成員及法國總統在內的多位知名人士相關文件。",
+          "why": "此事件揭示關鍵基礎設施的資安風險，迫使各国必須重新檢視邊境管理系統的驗證機制與資料儲存安全。",
+          "importance": 4,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T13:34:06.000Z",
+          "tags": [
+            "資安漏洞",
+            "個資外洩",
+            "國際關係"
+          ]
+        },
+        {
+          "title": "川普称俄同意月底停火 敲定3404人换俘协议",
+          "summary": "川普发文称普丁同意本月底实施数日停火，并确认双方交换3,404名战俘。同期美国派遣核辐射侦测机飞近俄北部军事管制区，未说明原因。",
+          "why": "停火与大规模换俘若实施将改变战场态势，核侦测行动则反映局势中不可预测的安全风险。",
+          "importance": 5,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612120005.aspx",
+          "original_title": "川普稱普丁同意新年假期俄烏停火 敲定新一波換俘3404人",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T19:04:55.000Z",
+          "tags": [
+            "俄乌冲突",
+            "停火协议",
+            "核安全"
+          ]
+        },
+        {
+          "title": "英伟达推AI系统所有权追踪 美议员批未解芯片走私",
+          "summary": "英伟达计划保留海外部分AI系统所有权以追踪使用者，旨在防范芯片走私。美国国会议员批评此举未解决先进芯片已被转运至中国的问题。",
+          "why": "硬件供应链的追踪机制与出口管制效力成为科技霸权竞争的核心，影响全球AI算力分配格局。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/英伟达推出防范芯片走私措施-美国会议员猛烈抨击/a-80199516?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "英伟达推出防范芯片走私措施 美国会议员猛烈抨击",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T11:44:00.000Z",
+          "tags": [
+            "AI芯片",
+            "出口管制",
+            "地缘政治"
+          ]
+        },
+        {
+          "title": "日本公布新国防计划 2032年前军费占比拚GDP3%",
+          "summary": "日本首相高市早苗公布为期5年的国防支出计划，目标在2032年3月前将年度国家安全支出提高至GDP的3%。",
+          "why": "日本持续增加国防预算将重塑东亚安全架构，可能引发周边国家的军备响应。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612110283.aspx",
+          "original_title": "高市揭日本新5年國防支出計畫 2032年前拚占GDP3%",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T14:01:16.000Z",
+          "tags": [
+            "日本国防",
+            "财政支出",
+            "东亚安全"
+          ]
+        },
+        {
+          "title": "分析预期中国2027年增长目标4.5% 就业成最大关切",
+          "summary": "分析预计2027年中国增长目标定在4.5%左右，北京将维持大体支持性的财政和货币立场，但财政赤字不会大幅扩张。就业被确立为最大关切。",
+          "why": "中国维持中速增长且控制赤字，显示其经济策略转向内部稳定，影响全球供应链需求预测。",
+          "importance": 3,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T11:19:33.000Z",
+          "tags": [
+            "中国经济",
+            "财政政策",
+            "就业"
+          ]
+        },
+        {
+          "title": "联合国：阿拉伯地区饥饿人数创新高 达7880万人",
+          "summary": "联合国报告指出2025年阿拉伯地区面临饥饿人数达7,880万创新高，近1/3居民无力负担健康饮食。农发基金建议投资重建农业生产力以解决冲突根源。",
+          "why": "食品价格与供应链中断加剧地区不稳定，农业生产力投资成为缓解人道危机与地缘冲突的关键变量。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612110278.aspx",
+          "original_title": "聯合國：阿拉伯地區飢餓問題加劇 投資農業減少衝突",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T13:30:00.000Z",
+          "tags": [
+            "粮食安全",
+            "阿拉伯地区",
+            "人道危机"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "WBA超重量級拳王戰 Fury 對上 Joshua",
+          "summary": "世界拳擊總會（WBA）超重量級世界冠軍統一戰在威爾斯卡迪夫舉行，泰森·富里（Tyson Fury）與安東尼·約書亞（Anthony Joshua）展開對決。雙方賽前進行環場致意，這場被視為英國拳壇世代最大對決的比賽正式拉開序幕。",
+          "why": "頂級體育賽事吸引全球觀眾關注，帶動直播平台流量與體育博彩市場規模。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
+          "original_title": "What Fury-AJ superfight tells us about future of boxing",
+          "original_lang": "en",
+          "published_at": "2026-12-11T00:00:15.000Z",
+          "tags": [
+            "拳擊",
+            "WBA",
+            "體育賽事"
+          ]
+        },
+        {
+          "title": "洛里斯39歲宣布足球生涯落幕",
+          "summary": "前法國國家隊及托特熱姆（Tottenham）門將雨果·洛里斯（Hugo Lloris）宣布退休。這位 39 歲的資深球員正式結束職業球員生涯，成為足球界近期的重要消息。",
+          "why": "資深球星退役標誌著歐洲足球世代交替，對相關紀念商品與歷史紀錄市場產生影響。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
+          "original_title": "Former France and Spurs keeper Lloris retires at 39",
+          "original_lang": "en",
+          "published_at": "2026-12-11T22:03:32.000Z",
+          "tags": [
+            "足球",
+            "退役",
+            "門將"
+          ]
+        },
+        {
+          "title": "湯斯砍33分領軍尼克逆轉黃蜂",
+          "summary": "紐約尼克在 NBA 比賽中於末段反攻，終場以 114 比 103 擊敗夏洛特黃蜂。卡爾·安東尼·湯斯（Karl-Anthony Towns）攻下全場最高的 33 分，帶領衛冕軍成功止住 5 連敗的劣勢。",
+          "why": "關鍵轉點影響球隊後續戰績與積分排名，反映數據分析在賽後戰力評估的實用性。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612110121.aspx",
+          "original_title": "NBA湯斯33分領軍 尼克逆襲黃蜂止5連敗",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T05:54:19.000Z",
+          "tags": [
+            "NBA",
+            "紐約尼克",
+            "籃球"
+          ]
+        },
+        {
+          "title": "林鄭組合逆轉闖入WTT混雙冠軍戰",
+          "summary": "在 WTT 年終總決賽混雙 4 強中，林昀儒與鄭怡靜對上黃鎮廷與杜凱琹組合。台灣黃金搭檔以 7 比 11、14 比 12、11 比 6、11 比 7 逆轉勝，成功闖入冠軍戰。",
+          "why": "高層級賽事戰績提供運動表現分析的具體樣本，可用於評估策略調整對勝率的影響。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612110275.aspx",
+          "original_title": "WTT年終總決賽 林昀儒、鄭怡靜勝香港組合闖冠軍戰[影]",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T13:11:53.000Z",
+          "tags": [
+            "乒乓球",
+            "WTT",
+            "台灣選手中"
+          ]
+        },
+        {
+          "title": "曾峻岳成為中職首位旅美入札選手",
+          "summary": "曾峻岳成為中華職業棒球大聯盟史上首位透過入札制度進軍美國職棒的球員。統一獅隊選手陳傑憲表示，這為年輕選手提供了一條不一樣的發展道路。",
+          "why": "顯示跨聯盟的人才流動機制正在擴展，影響各級別棒球聯賽的球員市場結構。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612110223.aspx",
+          "original_title": "陳傑憲看曾峻岳入札旅美 給年輕選手不同道路",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T10:01:00.000Z",
+          "tags": [
+            "棒球",
+            "MLB",
+            "人才移動"
+          ]
+        },
+        {
+          "title": "郭婞淳卡達資格賽總和240公斤",
+          "summary": "在洛杉磯奧運舉重資格賽卡達站中，台灣選手郭婞淳在女子 61 公斤級 A 組以總和 240 公斤作收。她雖然未能奪牌，但此成績對提升奧運積分排名有相當幫助。",
+          "why": "積分排名直接決定奧運參賽門檻，量化數據有助於後續訓練策略與資源配置規劃。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612120006.aspx",
+          "original_title": "奧運舉重卡達資格賽 郭婞淳總和240公斤對積分大有幫助",
+          "original_lang": "zh",
+          "published_at": "2026-12-11T19:11:57.000Z",
+          "tags": [
+            "舉重",
+            "奧運資格",
+            "郭婞淳"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3048,
+    "kept": 36,
+    "jev_cost_usd": 0.005333,
+    "llm_cost_usd": 0.00143
+  }
+}
