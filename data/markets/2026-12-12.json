@@ -1,0 +1,436 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T06:41:11.371+08:00",
+  "us_market_date": "2026-12-11",
+  "market_date": "2026-12-11",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/11 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 2,
+    "bear": 3,
+    "neutral": 7
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change_pct": 0.2782,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.302,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Update: Wall Street Logs Weekly Losses Despite Nasdaq, S&P 500 Rebound",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-logs-weekly-losses-214644781.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "美股遭血洗！華爾街市值蒸發1.5兆美元 輝達跌至11月低點",
+          "url": "https://news.cnyes.com/news/id/6689851",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "美股「這次跌得不一樣」 華爾街怕聯準會親手終結4年牛市",
+          "url": "https://news.cnyes.com/news/id/6690177",
+          "source": "鉅亨",
+          "score": 0.79,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 23587.96,
+      "change_pct": 1.0869,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.003,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Opinion: “The Air Is Coming Out” of the Nasdaq’s AI Concentration, per Jeffrey Gundlach. Nvidia and Microsoft Lose the Most",
+          "url": "https://www.tikr.com/blog/opinion-the-air-is-coming-out-of-the-nasdaqs-ai-concentration-per-jeffrey-gundlach-nvidia-and-microsoft-lose-the-most?ref=yahoofinance&tlnk=yf-261211-gm4fwx8h&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.99,
+          "side": "short"
+        },
+        {
+          "title": "美股遭血洗！華爾街市值蒸發1.5兆美元 輝達跌至11月低點",
+          "url": "https://news.cnyes.com/news/id/6689851",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 48993.88,
+      "change_pct": -0.3148,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.017,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
+          "url": "https://www.fool.com/investing/2026/12/11/nike-is-the-dow-s-biggest-loser-of-2026-is-it-a-buy-before-2027/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.92,
+          "side": "skip"
+        },
+        {
+          "title": "Tech Attempted a Recover After Thursday's Brutal Selloff. Stocks Mostly Climbed.",
+          "url": "https://www.ibtimes.com/stocks-tech-rebound-oil-prices-plunge-inflation-concerns-3810808?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.56,
+          "side": "long"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Slump Friday",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-slump-friday-210946132.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.52,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9167.838,
+      "change_pct": 4.2398,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.264,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "費半自高點重挫近四成 花旗估2027年仍有震盪 點名博通、德儀等5檔防禦型晶片股",
+          "url": "https://news.cnyes.com/news/id/6689870",
+          "source": "鉅亨",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "美股早盤／四大指數均震盪「費半漲近0.8%」！博通、美光續揚 台積電ADR小跌0.29%",
+          "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E6%97%A9%E7%9B%A4-%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%9D%87%E9%9C%87%E7%9B%AA-%E8%B2%BB%E5%8D%8A%E6%BC%B2%E8%BF%910-8-%E5%8D%9A%E9%80%9A-145500863.html",
+          "source": "Yahoo奇摩",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "AMD Is Down 19% in a Month as NVIDIA’s Turmoil Hits AI Chip Stocks. What Will It Take to Get AMD Stock Back to $500?",
+          "url": "https://247wallst.com/investing/2026/12/11/amd-is-down-19-in-a-month-as-nvidias-turmoil-hits-ai-chip-stocks-what-will-it-take-to-get-amd-stock-back-to-500/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 36814.39,
+      "change_pct": -5.31,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.064,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "三大法人聯手賣超台股707.9億元 但外資回補期貨空單3386口",
+          "url": "https://news.cnyes.com/news/id/6690841",
+          "source": "鉅亨",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "台股崩跌逾2000點 融資餘額單日大減95億元 散戶也撤退",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B4%A9%E8%B7%8C%E9%80%BE2000%E9%BB%9E-%E8%9E%8D%E8%B3%87%E9%A4%98%E9%A1%8D%E5%96%AE%E6%97%A5%E5%A4%A7%E6%B8%9B95%E5%84%84%E5%85%83-%E6%95%A3%E6%88%B6%E4%B9%9F%E6%92%A4%E9%80%80-131201881.html",
+          "source": "Yahoo奇摩",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大",
+          "url": "https://tw.news.yahoo.com/ai%E8%9E%8D%E8%B3%87%E7%96%91%E6%85%AE-fed%E5%8D%87%E6%81%AF%E9%9A%B1%E6%86%82-%E5%8F%B0%E8%82%A1%E6%94%B6%E7%9B%A4%E8%B7%8C2065%E9%BB%9E%E5%8F%B2%E4%B8%8A%E7%AC%AC6%E5%A4%A7-115626268.html",
+          "source": "Yahoo奇摩",
+          "score": 0.91,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1249.54,
+      "change_pct": -5.48,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.306,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台積電ADR跌約5%較台股溢價收斂至約1.5%",
+          "url": "https://news.cnyes.com/news/id/6689914",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "short"
+        },
+        {
+          "title": "如果不內亂沒人打得贏？ 中芯前高層揭台積電3大優勢：技術只是基本盤",
+          "url": "https://tw.stock.yahoo.com/news/%E5%A6%82%E6%9E%9C%E4%B8%8D%E5%85%A7%E4%BA%82%E6%B2%92%E4%BA%BA%E6%89%93%E5%BE%97%E8%B4%8F-%E4%B8%AD%E8%8A%AF%E5%89%8D%E9%AB%98%E5%B1%A4%E6%8F%AD%E5%8F%B0%E7%A9%8D%E9%9B%BB3%E5%A4%A7%E5%84%AA%E5%8B%A2-%E6%8A%80%E8%A1%93%E5%8F%AA%E6%98%AF%E5%9F%BA%E6%9C%AC%E7%9B%A4-105002180.html",
+          "source": "Yahoo奇摩",
+          "score": 0.89,
+          "side": "long"
+        },
+        {
+          "title": "聯準會1月升息機率衝上8成 態度更偏鷹 台積電又陷2000元保衛戰",
+          "url": "https://news.cnyes.com/news/id/6690336",
+          "source": "鉅亨",
+          "score": 0.56,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 562.87,
+      "change_pct": -8.88,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.404,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股庫藏股潮來了！欣興、信驊等 100 家備妥 4,956 億元銀彈進場護盤",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%BA%AB%E8%97%8F%E8%82%A1%E6%BD%AE%E4%BE%86%E4%BA%86-%E6%AC%A3%E8%88%88-%E4%BF%A1%E9%A9%8A%E7%AD%89-100-%E5%AE%B6%E5%82%99%E5%A6%A5-221350919.html",
+          "source": "Yahoo奇摩",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "欣興護盤急 執行買回庫藏3天來已砸6.56億元買回1050張執行率35%",
+          "url": "https://news.cnyes.com/news/id/6690763",
+          "source": "鉅亨",
+          "score": 0.89,
+          "side": "short"
+        },
+        {
+          "title": "〈台股開盤〉AI投資疑慮及Fed升息陰影夾擊 台股早盤大跌逾1800點",
+          "url": "https://news.cnyes.com/news/id/6684488",
+          "source": "鉅亨",
+          "score": 0.85,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 342.88,
+      "change_pct": -4.99,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.324,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "營收速報 - 鴻海(2317)11月營收1.26兆元年增率高達49.33％",
+          "url": "https://news.cnyes.com/news/id/6689957",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "AI債務風暴來襲！大盤崩跌，資金避風港?!",
+          "url": "https://news.cnyes.com/news/id/6691013",
+          "source": "鉅亨",
+          "score": 0.79,
+          "side": "short"
+        },
+        {
+          "title": "Megaspeed 撇清輝達轉運案新被告 路透：黃樂早核准過與其旗下公司合作",
+          "url": "https://news.cnyes.com/news/id/6691368",
+          "source": "鉅亨",
+          "score": 0.26,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.043,
+      "change_pct": 0.1333,
+      "decimals": 4,
+      "call": "bull",
+      "net": 0.37,
+      "news_count": 4,
+      "fx_hint": "外幣偏強／台幣偏貶",
+      "news": [
+        {
+          "title": "股匯雙殺台股重挫2千點 新台幣收33.096元逾半個月低點",
+          "url": "https://tw.stock.yahoo.com/news/%E8%82%A1%E5%8C%AF%E9%9B%99%E6%AE%BA%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB2%E5%8D%83%E9%BB%9E-%E6%96%B0%E5%8F%B0%E5%B9%A3%E6%94%B633-096%E5%85%83%E9%80%BE%E5%8D%8A%E5%80%8B%E6%9C%88%E4%BD%8E%E9%BB%9E-094916080.html",
+          "source": "Yahoo奇摩",
+          "score": 0.85,
+          "side": "long"
+        },
+        {
+          "title": "Fed放鷹後日元承壓逼近低位 日本央行下周升息成最後救命稻草？",
+          "url": "https://news.cnyes.com/news/id/6689956",
+          "source": "鉅亨",
+          "score": 0.44,
+          "side": "long"
+        },
+        {
+          "title": "大摩預測亞洲降息路線圖：2027下半年啟動、2028年初更多央行跟進",
+          "url": "https://news.cnyes.com/news/id/6691419",
+          "source": "鉅亨",
+          "score": 0.41,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2026,
+      "change_pct": -1.0974,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.04,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Fed放鷹後日元承壓逼近低位 日本央行下周升息成最後救命稻草？",
+          "url": "https://news.cnyes.com/news/id/6689956",
+          "source": "鉅亨",
+          "score": 0.4,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9529,
+      "change_pct": -0.0182,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.014,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈陸股盤後〉滬指跌0.65%險守三千六大關 周線仍漲0.3% 周K三連紅",
+          "url": "https://news.cnyes.com/news/id/6690643",
+          "source": "鉅亨",
+          "score": 0.36,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.673,
+      "change_pct": -0.7493,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 869,
+    "long": {
+      "n": 432,
+      "hit": 186,
+      "avg": -0.5391
+    },
+    "short": {
+      "n": 170,
+      "hit": 90,
+      "avg": 0.362
+    },
+    "skip": {
+      "n": 267,
+      "hit": 25
+    },
+    "base": {
+      "n": 869,
+      "hit": 410,
+      "avg": -0.1938
+    },
+    "kinds": {
+      "us": {
+        "n": 353,
+        "hit": 126
+      },
+      "index": {
+        "n": 106,
+        "hit": 48
+      },
+      "sector": {
+        "n": 280,
+        "hit": 82
+      },
+      "fx": {
+        "n": 130,
+        "hit": 45
+      }
+    },
+    "tokens": 712009,
+    "usd": 0.0214
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
