@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T06:41:09.634+08:00",
+  "us_market_date": "2026-12-11",
+  "market_date": "2026-12-11",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/11 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 1,
+    "bear": 0,
+    "neutral": 11
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change_pct": 0.2782,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.023,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Nearly Half of the S&P 500 Rides on Just 20 Stocks. Here's What That Means for Your Portfolio.",
+          "url": "https://www.fool.com/investing/2026/12/12/nearly-half-of-the-s-and-p-500-rides-on-just-20-stocks-here-s-what-that-means-for-your-portfolio/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "skip"
+        },
+        {
+          "title": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.69,
+          "side": "long"
+        },
+        {
+          "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
+          "url": "https://www.fool.com/investing/2026/12/12/this-unstoppable-cybersecurity-etf-obliterated-s-and-p-500-in-2026-buy-heading-2027/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.34,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 23587.96,
+      "change_pct": 1.0869,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.064,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests.",
+          "url": "https://www.fool.com/investing/2026/12/11/will-nvidia-and-openai-pop-the-ai-bubble-here-s-what-history-suggests/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.98,
+          "side": "short"
+        },
+        {
+          "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
+          "url": "https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.69,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 48993.88,
+      "change_pct": -0.3148,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Dow Jones Futures: Market Damaged With Oracle, Micron Due; Anthropic, Meta Lead 7 Strong Stocks",
+          "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.94,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9167.838,
+      "change_pct": 4.2398,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.092,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/12/nvidia-vs-taiwan-semiconductor-manufacturing-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "分析師2027年最看好「這5檔」！台積電、輝達雙雙上榜",
+          "url": "https://tw.news.yahoo.com/%E5%88%86%E6%9E%90%E5%B8%AB2027%E5%B9%B4%E6%9C%80%E7%9C%8B%E5%A5%BD-%E9%80%995%E6%AA%94-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E8%BC%9D%E9%81%94%E9%9B%99%E9%9B%99%E4%B8%8A%E6%A6%9C-181500745.html",
+          "source": "Yahoo奇摩",
+          "score": 0.88,
+          "side": "long"
+        },
+        {
+          "title": "輝達改採「以租代售」引爆AI算力雲端賣壓！Nscale融資卡關、戴爾訂單恐受衝擊",
+          "url": "https://news.cnyes.com/news/id/6691557",
+          "source": "鉅亨",
+          "score": 0.82,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 36814.39,
+      "change_pct": -5.31,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.512,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "本周台股重挫10.1%、周線紅翻黑 法人：AI融資疑慮增溫 台股回探支撐",
+          "url": "https://tw.news.yahoo.com/%E6%9C%AC%E5%91%A8%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB10-1-%E5%91%A8%E7%B7%9A%E7%B4%85%E7%BF%BB%E9%BB%91-%E6%B3%95%E4%BA%BA-ai%E8%9E%8D%E8%B3%87%E7%96%91%E6%85%AE%E5%A2%9E%E6%BA%AB-090302297.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "台股本週狂殺逾4100點退守36K！外資放血0050捲239億 再脫手「瑤池金母師兄弟」47萬張",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%9C%AC%E9%80%B1%E7%8B%82%E6%AE%BA%E9%80%BE4100%E9%BB%9E%E9%80%80%E5%AE%8836k-%E5%A4%96%E8%B3%87%E6%94%BE%E8%A1%800050%E6%8D%B2239%E5%84%84-%E5%86%8D%E8%84%AB%E6%89%8B-%E7%91%A4%E6%B1%A0%E9%87%91%E6%AF%8D%E5%B8%AB%E5%85%84%E5%BC%9F-47%E8%90%AC%E5%BC%B5-103500665.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "台股狂瀉逾2千點該進場？法人點名半導體與AI具長線價值 4類非電股可留意",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%8B%82%E7%80%89%E9%80%BE2%E5%8D%83%E9%BB%9E%E8%A9%B2%E9%80%B2%E5%A0%B4-%E6%B3%95%E4%BA%BA%E9%BB%9E%E5%90%8D%E5%8D%8A%E5%B0%8E%E9%AB%94%E8%88%87ai%E5%85%B7%E9%95%B7%E7%B7%9A%E5%83%B9%E5%80%BC-4%E9%A1%9E%E9%9D%9E%E9%9B%BB%E8%82%A1%E5%8F%AF%E7%95%99%E6%84%8F-230400293.html",
+          "source": "Yahoo奇摩",
+          "score": 0.98,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1249.54,
+      "change_pct": -5.48,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.028,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台積電2027徵才鳴槍 元月5日起展開一對一面談 鎖定副工程師與技術員",
+          "url": "https://news.cnyes.com/news/id/6691090",
+          "source": "鉅亨",
+          "score": 0.88,
+          "side": "long"
+        },
+        {
+          "title": "台積電Q4財測達陣近7成、Fed升息1碼、11月CPI年增2.53%通膨拉警報 本周大事回顧",
+          "url": "https://news.cnyes.com/news/id/6684556",
+          "source": "鉅亨",
+          "score": 0.83,
+          "side": "long"
+        },
+        {
+          "title": "美國再祭半導體出口管制！量子、先進晶片技術納入全球許可制度",
+          "url": "https://news.cnyes.com/news/id/6691563",
+          "source": "鉅亨",
+          "score": 0.7,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 562.87,
+      "change_pct": -8.88,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 342.88,
+      "change_pct": -4.99,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.091,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "分析師2027年最看好「這5檔」！台積電、輝達雙雙上榜",
+          "url": "https://tw.news.yahoo.com/%E5%88%86%E6%9E%90%E5%B8%AB2027%E5%B9%B4%E6%9C%80%E7%9C%8B%E5%A5%BD-%E9%80%995%E6%AA%94-%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E8%BC%9D%E9%81%94%E9%9B%99%E9%9B%99%E4%B8%8A%E6%A6%9C-181500745.html",
+          "source": "Yahoo奇摩",
+          "score": 0.55,
+          "side": "short"
+        },
+        {
+          "title": "輝達股價距Polymarket「AI泡沫破裂」門檻僅剩4.6%！較峰值已下跌約47%",
+          "url": "https://news.cnyes.com/news/id/6691585",
+          "source": "鉅亨",
+          "score": 0.53,
+          "side": "short"
+        },
+        {
+          "title": "美股「23小時交易」首周：輝達夜盤成交22億美元 亞洲投資人成主力",
+          "url": "https://news.cnyes.com/news/id/6691431",
+          "source": "鉅亨",
+          "score": 0.39,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.043,
+      "change_pct": 0.1333,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.13,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "川普要求降息遭Fed沃勒無視！警告：過早降息恐推高美債殖利率、反增借貸成本",
+          "url": "https://news.cnyes.com/news/id/6691558",
+          "source": "鉅亨",
+          "score": 0.4,
+          "side": "long"
+        },
+        {
+          "title": "〈貴金屬盤後〉Fed明年預料進一步升息 黃金周線下跌1.7%",
+          "url": "https://news.cnyes.com/news/id/6690828",
+          "source": "鉅亨",
+          "score": 0.39,
+          "side": "long"
+        },
+        {
+          "title": "白宮代川普發信要求降息 Fed理事華勒：我看完就刪了",
+          "url": "https://news.cnyes.com/news/id/6691477",
+          "source": "鉅亨",
+          "score": 0.36,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2026,
+      "change_pct": -1.0974,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9529,
+      "change_pct": -0.0182,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.673,
+      "change_pct": -0.7493,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 874,
+    "long": {
+      "n": 434,
+      "hit": 186,
+      "avg": -0.5366
+    },
+    "short": {
+      "n": 171,
+      "hit": 90,
+      "avg": 0.3599
+    },
+    "skip": {
+      "n": 269,
+      "hit": 27
+    },
+    "base": {
+      "n": 874,
+      "hit": 410,
+      "avg": -0.1926
+    },
+    "kinds": {
+      "us": {
+        "n": 357,
+        "hit": 127
+      },
+      "index": {
+        "n": 106,
+        "hit": 48
+      },
+      "sector": {
+        "n": 280,
+        "hit": 82
+      },
+      "fx": {
+        "n": 131,
+        "hit": 46
+      }
+    },
+    "tokens": 733230,
+    "usd": 0.022
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
