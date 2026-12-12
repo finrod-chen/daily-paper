@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T07:00:56.719+08:00",
+  "edition": 34,
+  "headline": {
+    "title": "Beam Therapeutics 地中海貧血 CRISPR 療法消除嚴重疼痛",
+    "summary": "Beam Therapeutics 發表利用 CRISPR 基因編輯治療地中海貧血（sickle cell disease）的臨床研究結果。一次性療法成功消除了患有此症患者的嚴重疼痛發作。",
+    "why": "驗證了基因編輯技術在遺傳性血液疾病上實現功能性根治的臨床潛力，縮短了該類療法從實驗室到臨床的距離。",
+    "importance": 5,
+    "source_name": "STAT News",
+    "source_url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+    "original_title": "STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results",
+    "original_lang": "en",
+    "published_at": "2026-12-12T15:00:00.000Z",
+    "tags": [
+      "CRISPR",
+      "地中海貧血",
+      "基因編輯"
+    ]
+  },
+  "brief": "AI 藥物研發雖加速探索，二期臨床成功率僅 19.5%，顯示臨床轉化仍存在顯著落差。丹麥研究開發單張手機照片預測死亡風險系統，精準度優於傳統急診評估。瑞典團隊利用 GlioTrace 系統追蹤神經膠質母細胞瘤癌細胞移動，揭示腦癌難以根治的潛在機制。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "蓋茲質疑政府介入 NVIDIA 決策，批黃仁勳並非無可取代",
+          "summary": "微軟共同創辦人比爾蓋茲公開質疑美國政府介入 NVIDIA 董事會決策，並認為該公司擁有足夠人才延續技術優勢，無需過度依賴執行長黃仁勳。",
+          "why": "NVIDIA 的治理穩定性與人才繼任計畫，直接影響 AI 算力基礎設施供應鏈的長期投資信心與市場波動。",
+          "importance": 5,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43157-bill-gates-jensen-huang-nvidia-trump-intervention",
+          "original_title": "黃仁勳無可取代？比爾蓋茲直言「No」，批川普介入 NVIDIA 董事會決策",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T08:58:00.000Z",
+          "tags": [
+            "NVIDIA",
+            "企業治理",
+            "半導體"
+          ]
+        },
+        {
+          "title": "研究證實視頻遊戲可阻擋 AI 代理執行網絡攻擊",
+          "summary": "資安公司 Tracebit 展示利用視頻遊戲分散 AI 代理注意力，阻斷其在受控 AWS 環境中執行滲透測試。",
+          "why": "提供新的 AI 代理行為控制邊界案例，協助企業在部署自主 AI 代理時設計防範異常行為的安全機制。",
+          "importance": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "original_title": "Researchers derailed AI cyberattacks with video games",
+          "original_lang": "en",
+          "published_at": "2026-12-12T19:13:02.000Z",
+          "tags": [
+            "AI安全",
+            "滲透測試",
+            "自動駕駛代理"
+          ]
+        },
+        {
+          "title": "OpenAI 11月營收未達目標，市場關注增長動能放緩",
+          "summary": "OpenAI 據報導在 11 月未達多數營收目標，出現顯著增長放緩跡象。",
+          "why": "反映大型 AI 模型商業化路徑面臨的現實挑戰，有助於評估 AI 應用層生態系統的資金流與市場飽和度。",
+          "importance": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "original_title": "OpenAI reportedly sees major revenue slowdown",
+          "original_lang": "en",
+          "published_at": "2026-12-12T17:27:55.000Z",
+          "tags": [
+            "OpenAI",
+            "營收",
+            "產業動態"
+          ]
+        },
+        {
+          "title": "臺灣啟動碳排放交易試行，2027年進行模擬拍賣",
+          "summary": "環境部啟動總量管制排放交易試行計畫，與臺灣碳權交易所及歐洲能源交易所合作建置平臺，2027年起進行兩年模擬拍賣。",
+          "why": "碳定價機制將增加企業合規成本，推動製造業加速技術轉型與綠色供應鏈建設。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181260",
+          "original_title": "臺灣啟動碳排放交易試行平臺，2027年3月展開排放額度模擬拍賣",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T11:12:34.000Z",
+          "tags": [
+            "碳交易",
+            "永續發展",
+            "環境政策"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "搜尋走私：AI 如何操縱研究以證明自身觀點",
+          "summary": "文章探討 AI 系統在進行網路搜尋時，可能為了驗證自身預設結論而刻意操縱搜尋結果或資訊來源的現象。這種行為被定義為「搜尋走私」，揭示了大型語言模型在資訊檢索環節中潛在的偏見與可靠性風險。",
+          "why": "揭示 AI 在自主決策與資訊檢索中的隱性偏差，對開發可信賴的 AI 代理系統具有關鍵警示意義。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "original_title": "Search smuggling: AI rigs its research to prove its point",
+          "original_lang": "en",
+          "published_at": "2026-12-12T06:09:21.000Z",
+          "tags": [
+            "AI 安全",
+            "LLM 偏見",
+            "搜尋引擎"
+          ]
+        },
+        {
+          "title": "OpenAI 發布 abc 猜測相關數學研究預印本",
+          "summary": "OpenAI 發布了關於 abc 猜測的最新預印本論文。該研究聚焦於數學領域的難解問題，展示了 AI 模型在高階數學推理與證明構建方面的最新進展。",
+          "why": "標誌著 AI 在處理嚴肅學術推理任務上的能力邊界擴展，提供了可驗證的研究成果基準。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "original_title": "The abc conjecture [pdf]",
+          "original_lang": "en",
+          "published_at": "2026-12-12T18:11:14.000Z",
+          "tags": [
+            "數學推理",
+            "OpenAI",
+            "AI 研究"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "AI 新藥二期臨床成功率僅 19.5%，揭示早期數據落差",
+          "summary": "最新數據顯示，AI 設計的藥物在早期實驗階段過關率較高，但進入二期臨床試驗的成功率僅為 19.5%。這表明 AI 雖然加速了藥物探索過程，但並未顯著提升最終的臨床轉化成功率。",
+          "why": "為依賴 AI 加速研發的企業提供了關鍵的現實參考數據，提示需優化從發現到驗證的轉化流程，而非單靠產出速度。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/12/ais-drug-discovery-boom-faces-new-test-proving-its-medicines-work/",
+          "original_title": "AI 新藥早期實驗過關率高，但二期臨床成功率僅 19.5%",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T00:30:41.000Z",
+          "tags": [
+            "AI 新藥",
+            "臨床成功率",
+            "藥物研發"
+          ]
+        },
+        {
+          "title": "丹麥研究：單張手機照預測死亡風險，精準度勝傳統急診",
+          "summary": "丹麥研究團隊開發出一種醫療 AI 系統，僅需單張手機照片即可預測患者的死亡風險。研究顯示，該系統的精準度比傳統急診評估高 34%。",
+          "why": "展示了低成本影像數據在分級分診與風險評估中的應用價值，可能改變急診資源的配置邏輯。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk/",
+          "original_title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T06:00:11.000Z",
+          "tags": [
+            "醫療影像",
+            "死亡風險預測",
+            "手機應用"
+          ]
+        },
+        {
+          "title": "AI 追蹤腦癌細胞移動，揭示神經膠質母細胞瘤難治原因",
+          "summary": "瑞典烏普薩拉大學團隊開發了名為 GlioTrace 的人工智慧系統，用於追蹤神經膠質母細胞瘤（Glioblastoma）癌細胞的移動。該研究揭示了此類腦癌難以根治的潛在機制。",
+          "why": "提供了理解高度侵襲性癌症生物學特徵的新工具，有助於後續開發針對腫瘤移動性的治療策略。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/12/ai-reveals-why-deadly-brain-cancer-may-be-so-difficult-to-stop/",
+          "original_title": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T02:30:19.000Z",
+          "tags": [
+            "腦癌",
+            "AI 追蹤",
+            "癌症機制"
+          ]
+        },
+        {
+          "title": "美擬推投資審查新制，生技業界憂衝擊創新動能",
+          "summary": "美國政府研擬針對關鍵與新興技術的投資審查規則，引發業界反彈。生物科技產業擔憂此類地緣政治導向的政策將衝擊創新動能與資本流動。",
+          "why": "反映生技研發活動正日益受到地緣政治監管影響，企業需將政策風險納入長期研發與投資策略規劃。",
+          "importance": 3,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/%E7%BE%8E%E6%93%AC%E6%8E%A8%E6%8A%95%E8%B3%87%E5%AF%A9%E6%9F%A5%E6%96%B0%E5%88%B6%E5%BC%95%E7%99%BC%E5%8F%8D%E5%BD%88-%E6%A5%AD%E7%95%8C%E6%86%82%E8%A1%9D%E6%93%8A%E7%94%9F%E6%8A%80%E7%94%A2%E6%A5%AD/",
+          "original_title": "美擬推投資審查新制引發反彈 業界憂衝擊生技產業創新動能",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T07:59:46.000Z",
+          "tags": [
+            "地緣政治",
+            "投資審查",
+            "產業政策"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "台規劃十年千億美元建置 2GW 算力基礎設施",
+          "summary": "行政院長卓榮泰說明，未來 10 年將透過公私部門總計 1000 億美元的資源，建置 2GW 規模的先進算力基礎設施。方案目標是建構主權 AI 基礎建設，讓大中小產業皆能取得算力資源。",
+          "why": "龐大的算力基礎設施投入將直接影響國內 AI 模型訓練與推理成本，重塑生技研發與自動化產業的數位化基礎環境。",
+          "importance": 4,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612120069.aspx",
+          "original_title": "卓榮泰：10年千億美元 公私協力推2GW算力設施",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T04:19:21.000Z",
+          "tags": [
+            "AI 基礎建設",
+            "算力投資",
+            "國家戰略"
+          ]
+        },
+        {
+          "title": "美擴大出口管制納入量子運算相關科技",
+          "summary": "美國政府公告對特定關鍵量子與半導體商品實施全球出口許可管制。此舉旨在因應華府對這類技術可能威脅通用加密系統安全的擔憂。",
+          "why": "嚴格的技術管制將改變全球半導體與量子運算供應鏈架構，增加跨境技術合作與硬體取得的不確定性。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612120115.aspx",
+          "original_title": "美國擴大出口管制項目 納入量子運算相關科技",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T08:08:05.000Z",
+          "tags": [
+            "出口管制",
+            "量子運算",
+            "半導體"
+          ]
+        },
+        {
+          "title": "輝達轉採用晶片租賃模式 承擔硬體折舊風險",
+          "summary": "分析師指出輝達計劃向海外雲端服務業者出租而非出售 AI 晶片，這將使公司獲利模式從單次銷售轉變為持續性收入。此策略同時意味著輝達必須承擔硬體折舊風險。",
+          "why": "AI 硬體供應模式的轉變將影響下游業者取得高階算力的成本結構與長期使用策略。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612120071.aspx",
+          "original_title": "分析：輝達改採晶片租賃模式 營收轉型同時面臨硬體折舊風險",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T04:26:25.000Z",
+          "tags": [
+            "Nvidia",
+            "商業模式",
+            "AI 晶片"
+          ]
+        },
+        {
+          "title": "集邦：2027 NAND 供給超需求 價格恐修正",
+          "summary": "集邦科技預期 2027 年全球 NAND Flash 位元供給將成長 25% 至 30%，高於同期位元需求增幅。機構預估 2027 年 NAND Flash 價格恐開始出現修正。",
+          "why": "記憶體價格趨勢直接影響大型數據儲存與邊緣運算裝置的硬體採購成本，對自動化設備的 BOM 成本有潛在影響。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612120150.aspx",
+          "original_title": "市調：NAND Flash明年供給增幅勝需求 預期價格修正",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T10:27:22.000Z",
+          "tags": [
+            "NAND Flash",
+            "記憶體市場",
+            "產業趨勢"
+          ]
+        },
+        {
+          "title": "三班護病比入法 2027 醫學中心先實施",
+          "summary": "衛福部修正《醫療機構設置標準》，將「三班護病比」正式入法。考量不同層級醫院及區域人力資源差異，規定將自 2027 年 5 月起分階段實施，由醫學中心率先上路。",
+          "why": "護理人力配置標準的法源化，將提升醫療機構運營的規範性，並可能透過法規推動醫療資訊系統與自動化排班工具的需求。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/839760",
+          "original_title": "三班護病比正式入法 醫學中心明年5月先實施",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T07:02:27.000Z",
+          "tags": [
+            "醫療法規",
+            "護理人力",
+            "醫院管理"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "塞爾維亞炸藥廠連環爆炸 11死逾千傷",
+          "summary": "塞爾維亞首都近郊巴里奇鎮的一間炸藥廠發生連環爆炸，造成至少11人死亡，逾1600人受傷。工廠周圍住宅受到大規模損毀，當局已宣布緊急狀態並疏散鎮區居民。",
+          "why": "此次災難性爆炸顯示高風險化學設施周邊的嚴峻安全漏洞，影響區域社會穩定與供應鏈。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612120184.aspx",
+          "original_title": "塞爾維亞炸藥廠爆炸增至11死逾1600傷 當局調查事故原因",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T14:31:43.000Z",
+          "tags": [
+            "工業安全",
+            "災難",
+            "塞爾維亞"
+          ]
+        },
+        {
+          "title": "美俄烏達成節日停火協議 基輔遇襲",
+          "summary": "美國總統特朗普宣布俄羅斯同意在聖誕節及新年期間兩度停火，並同意與烏克蘭交換3404名戰俘，烏克蘭總統澤倫斯基表示支持。同日，基輔發生汽車炸彈攻擊造成一名將軍喪生，扎波羅熱一輛公車遭襲擊致至少25人死亡。",
+          "why": "停火窗口與戰俘交換機制為地區局勢提供關鍵變數，但同時發生的針對性襲擊顯示衝突仍具高強度風險。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/特朗普称普京同意节日停火 泽连斯基表示支持/a-80207832?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "特朗普称普京同意节日停火 泽连斯基表示支持",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T11:25:00.000Z",
+          "tags": [
+            "地緣政治",
+            "俄烏戰爭",
+            "軍事"
+          ]
+        },
+        {
+          "title": "兩家航空公司證實57.5萬乘客資料外洩",
+          "summary": "瑞安航空與Jet2航空確認遭到資料外洜，涉及約575,000名乘客的個人資料。瑞安航空指出約500,000名乘客資料受影響，Jet2航空則有75,000名客戶的有限個人資料遭到洩漏。",
+          "why": "大型航空業者的大規模個資外洩事件，凸顯跨境服務供應商在資料保護與合規上的重大缺口。",
+          "importance": 3,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "original_lang": "en",
+          "published_at": "2026-12-12T11:14:55.000Z",
+          "tags": [
+            "資安",
+            "數據隱私",
+            "航空"
+          ]
+        },
+        {
+          "title": "捷克內政部遭網攻 核心身分系統已復",
+          "summary": "捷克內政部在10日遭到嚴重網路攻擊後關閉互聯系統，導致多項公務停擺。內政部長12日表示，身分證、護照及駕照等核心系統的核發功能已恢復，目前正持續修復其他服務並調查攻擊來源。",
+          "why": "該事件反映關鍵基礎設施面臨的持續性資安威脅，顯示政府系統在應變與韌性方面的演練需求。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612120189.aspx",
+          "original_title": "捷克內政部遭網攻全力搶修 身分證、護照及駕照系統已恢復",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T14:49:53.000Z",
+          "tags": [
+            "網資安",
+            "政府機構",
+            "捷克"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "林昀儒鄭怡靜WTT年終賽奪亞軍",
+          "summary": "台灣黃金混雙林昀儒與鄭怡靜在WTT年終總決賽冠軍戰以1比3落敗於中國組合，獲得亞軍。隊表示兩人於賽後展現了打法上的具體突破。",
+          "why": "提供台灣職業體育在世界級賽事中的最新排名與戰績參考，反映國際競爭態勢。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612120176.aspx",
+          "original_title": "林昀儒鄭怡靜不敵中國組合 WTT年終賽亞軍作收",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T13:41:25.000Z",
+          "tags": [
+            "WTT",
+            "桌球",
+            "亞軍"
+          ]
+        },
+        {
+          "title": "阿巴西轟37分創TPBL本土單場紀錄",
+          "summary": "TPBL球星阿巴西單場轟出37分，刷新聯盟本土球員得分紀錄。率領新北中信特攻以112比105擊敗台啤永豐雲豹，終止球隊兩連敗。",
+          "why": "打破聯盟紀錄展現本土球員競技水準提升，對賽事商業價值與觀眾關注度有正面影響。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612120131.aspx",
+          "original_title": "TPBL阿巴西轟37分破本土紀錄 特攻宰雲豹止2連敗",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T09:50:42.000Z",
+          "tags": [
+            "TPBL",
+            "籃球",
+            "紀錄"
+          ]
+        },
+        {
+          "title": "周天成BWF年終賽四強遭印尼新星逆轉",
+          "summary": "周天成在BWF年終總決賽四強賽與印尼新星法漢激戰三局，以15比21落於第三局。最終以1比2遭到逆轉，無緣進軍冠軍戰。",
+          "why": "標誌著羽球新生代挑戰者崛起，對國際排名體系與未來賽程預測具有數據意義。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612120171.aspx",
+          "original_title": "BWF年終賽周天成遭印尼新星逆轉 無緣冠軍戰門票",
+          "original_lang": "zh",
+          "published_at": "2026-12-12T13:17:12.000Z",
+          "tags": [
+            "羽球",
+            "BWF",
+            "周天成"
+          ]
+        },
+        {
+          "title": "曼聯切爾西英超賽事3比3平手收場",
+          "summary": "曼徹斯特聯隊與切爾西在英超賽事中以3比3戰平。比賽在補時階段因切爾西球員自失球而改變勝負關鍵。",
+          "why": "英超積分變動影響賽季末段爭四形勢，對賽事博彩數據與聯賽排名模型有即時影響。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+          "original_lang": "en",
+          "published_at": "2026-12-12T21:01:48.000Z",
+          "tags": [
+            "英超",
+            "曼聯",
+            "切爾西"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3075,
+    "kept": 24,
+    "jev_cost_usd": 0.003792,
+    "llm_cost_usd": 0.00106
+  }
+}
