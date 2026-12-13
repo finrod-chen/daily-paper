@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T06:41:09.886+08:00",
+  "us_market_date": "2026-12-11",
+  "market_date": "2026-12-11",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/11 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 1,
+    "bear": 0,
+    "neutral": 11
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change_pct": 0.2782,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.294,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Schwab: 80% of S&P 500’s P/E Decline Was “Driven by the Tech Sector.” Tech Isn’t the Expensive Part Anymore",
+          "url": "https://www.tikr.com/blog/schwab-80-of-sp-500s-p-e-decline-was-driven-by-the-tech-sector-tech-isnt-the-expensive-part-anymore?ref=yahoofinance&tlnk=yf-261213-pw6fwg66&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "UBS Expects Two Further Fed Rate Hikes in Early 2027 but Forecasts 15% S&P 500 Earnings Growth",
+          "url": "https://investorshub.advfn.com/market-news/article/41731/ubs-expects-two-further-fed-rate-hikes-in-early-2027-but-forecasts-15-sp-500-earnings-growth?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.75,
+          "side": "long"
+        },
+        {
+          "title": "甲骨文美光財報來襲！Fed升息衝擊美股 AI交易能否扛住新一輪考驗？",
+          "url": "https://news.cnyes.com/news/id/6692158",
+          "source": "鉅亨",
+          "score": 0.7,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 23587.96,
+      "change_pct": 1.0869,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
+          "url": "https://www.tikr.com/blog/92-of-the-earnings-growth-comes-through-20-names-per-rick-rieder-nvidia-carries-the-index-microsoft-pays?ref=yahoofinance&tlnk=yf-261213-q46p386x&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "The AI Sell-Off Puts \"Magnificent Seven\" Spending Under the Microscope. Meta Platforms Has the Most to Prove.",
+          "url": "https://www.fool.com/investing/2026/12/13/the-ai-sell-off-puts-magnificent-seven-spending-under-the-microscope-meta-platforms-has-the-most-to-prove/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.98,
+          "side": "long"
+        },
+        {
+          "title": "The Nasdaq Is in Correction. Is Now the Time to Rotate to Healthcare?",
+          "url": "https://www.fool.com/investing/2026/12/13/the-nasdaq-is-in-correction-history-says-healthcare-stocks-do-this-next/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.93,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 48993.88,
+      "change_pct": -0.3148,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.089,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Oil Sinks and Exxon Mobil Falls 5%. A 68-Year-Old Who Bought 2,000 Shares the Day the Dow Replaced It With Salesforce Lost $17,000 and Is Still Up $225,000",
+          "url": "https://247wallst.com/investing/2026/12/12/oil-sinks-and-exxon-mobil-falls-5-a-68-year-old-who-bought-2000-shares-the-day-the-dow-replaced-it-with-salesforce-lost-17000-and-is-still-up-225000/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.9,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9167.838,
+      "change_pct": 4.2398,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.152,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.98,
+          "side": "short"
+        },
+        {
+          "title": "美股每週5天、每天23小時交易首週成績出爐！輝達、美光領軍夜盤 60%機構投資人沒興趣",
+          "url": "https://news.cnyes.com/news/id/6691578",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "黃仁勳CEO大位不保？余茂春疾呼「這人」接掌輝達 台積電供應鏈成國會聽證焦點",
+          "url": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3ceo%E5%A4%A7%E4%BD%8D%E4%B8%8D%E4%BF%9D-%E4%BD%99%E8%8C%82%E6%98%A5%E7%96%BE%E5%91%BC-%E9%80%99%E4%BA%BA-%E6%8E%A5%E6%8E%8C%E8%BC%9D%E9%81%94-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BE%9B%E6%87%89%E9%8F%88%E6%88%90%E5%9C%8B%E6%9C%83%E8%81%BD%E8%AD%89%E7%84%A6%E9%BB%9E-060223809.html",
+          "source": "Yahoo奇摩",
+          "score": 0.89,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 36814.39,
+      "change_pct": -5.31,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.298,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股黑色星期五跌超2000點 明開盤前風險",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%BB%91%E8%89%B2%E6%98%9F%E6%9C%9F%E4%BA%94%E8%B7%8C%E8%B6%852000%E9%BB%9E-%E6%98%8E%E9%96%8B%E7%9B%A4%E5%89%8D%E9%A2%A8%E9%9A%AA-140500402.html",
+          "source": "Yahoo奇摩",
+          "score": 0.98,
+          "side": "short"
+        },
+        {
+          "title": "台股回測守前低！「16」檔各擁亮點",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%9B%9E%E6%B8%AC%E5%AE%88%E5%89%8D%E4%BD%8E-16-%E6%AA%94%E5%90%84%E6%93%81%E4%BA%AE%E9%BB%9E-220500946.html",
+          "source": "Yahoo奇摩",
+          "score": 0.97,
+          "side": "short"
+        },
+        {
+          "title": "台股急跌洗籌碼、本益比低於十年均線 法人看2027年AI應用變現成多空分水嶺",
+          "url": "https://news.cnyes.com/news/id/6692007",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1249.54,
+      "change_pct": -5.48,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.404,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "先進製程明年有望漲價5%至10%！法人再度喊買台積電 成熟製程「 2檔」 同步受惠",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E6%98%8E%E5%B9%B4%E6%9C%89%E6%9C%9B%E6%BC%B2%E5%83%B95-%E8%87%B310-%E6%B3%95%E4%BA%BA%E5%86%8D%E5%BA%A6%E5%96%8A%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%88%90%E7%86%9F%E8%A3%BD%E7%A8%8B-2%E6%AA%94-090500883.html",
+          "source": "Yahoo奇摩",
+          "score": 0.99,
+          "side": "long"
+        },
+        {
+          "title": "台積電晶圓代工市佔74% 外媒：最佳逢低買進龍頭股",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%99%B6%E5%9C%93%E4%BB%A3%E5%B7%A5%E5%B8%82%E4%BD%9474-%E5%A4%96%E5%AA%92-%E6%9C%80%E4%BD%B3%E9%80%A2%E4%BD%8E%E8%B2%B7%E9%80%B2%E9%BE%8D%E9%A0%AD%E8%82%A1-064841711.html",
+          "source": "Yahoo奇摩",
+          "score": 0.96,
+          "side": "long"
+        },
+        {
+          "title": "台積電布局日、德 台灣要守住人才與研發根基",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B8%83%E5%B1%80%E6%97%A5-%E5%BE%B7-%E5%8F%B0%E7%81%A3%E8%A6%81%E5%AE%88%E4%BD%8F%E4%BA%BA%E6%89%8D%E8%88%87%E7%A0%94%E7%99%BC%E6%A0%B9%E5%9F%BA-220000785.html",
+          "source": "Yahoo奇摩",
+          "score": 0.88,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 562.87,
+      "change_pct": -8.88,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.012,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "PCB鑽針需求高張 繼尖點後凱崴也擬籌資因應資本支出",
+          "url": "https://news.cnyes.com/news/id/6692004",
+          "source": "鉅亨",
+          "score": 0.24,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 342.88,
+      "change_pct": -4.99,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.047,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股攻防2／AI股還有未爆彈！輝達重審訂單恐卡出貨2個月 法人逆勢看好3族群",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%BB%E9%98%B22-ai%E8%82%A1%E9%82%84%E6%9C%89%E6%9C%AA%E7%88%86%E5%BD%88-%E8%BC%9D%E9%81%94%E9%87%8D%E5%AF%A9%E8%A8%82%E5%96%AE%E6%81%90%E5%8D%A1%E5%87%BA%E8%B2%A82%E5%80%8B%E6%9C%88-%E6%B3%95%E4%BA%BA%E9%80%86%E5%8B%A2%E7%9C%8B%E5%A5%BD3%E6%97%8F%E7%BE%A4-220000881.html",
+          "source": "Yahoo奇摩",
+          "score": 0.95,
+          "side": "short"
+        },
+        {
+          "title": "黃仁勳要複製台積電營運？他舉1例喊若成功了輝達將迎一波大盛世 股民示警：台白牌衝擊大",
+          "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E4%BB%81%E5%8B%B3%E8%A6%81%E8%A4%87%E8%A3%BD%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%87%9F%E9%81%8B-%E4%BB%96%E8%88%891%E4%BE%8B%E5%96%8A%E8%8B%A5%E6%88%90%E5%8A%9F%E4%BA%86%E8%BC%9D%E9%81%94%E5%B0%87%E8%BF%8E-%E6%B3%A2%E5%A4%A7%E7%9B%9B%E4%B8%96-%E8%82%A1%E6%B0%91%E7%A4%BA%E8%AD%A6-%E5%8F%B0%E7%99%BD%E7%89%8C%E8%A1%9D%E6%93%8A%E5%A4%A7-054200945.html",
+          "source": "Yahoo奇摩",
+          "score": 0.78,
+          "side": "long"
+        },
+        {
+          "title": "先進製程明年有望漲價5%至10%！法人再度喊買台積電 成熟製程「 2檔」 同步受惠",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E6%98%8E%E5%B9%B4%E6%9C%89%E6%9C%9B%E6%BC%B2%E5%83%B95-%E8%87%B310-%E6%B3%95%E4%BA%BA%E5%86%8D%E5%BA%A6%E5%96%8A%E8%B2%B7%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%88%90%E7%86%9F%E8%A3%BD%E7%A8%8B-2%E6%AA%94-090500883.html",
+          "source": "Yahoo奇摩",
+          "score": 0.64,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.044,
+      "change_pct": 0.0224,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.237,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股風向球〉多國央行利率決策將至 等待曙光打持久戰",
+          "url": "https://news.cnyes.com/news/id/6692272",
+          "source": "鉅亨",
+          "score": 0.41,
+          "side": "long"
+        },
+        {
+          "title": "台股急跌洗籌碼、本益比低於十年均線 法人看2027年AI應用變現成多空分水嶺",
+          "url": "https://news.cnyes.com/news/id/6692007",
+          "source": "鉅亨",
+          "score": 0.41,
+          "side": "long"
+        },
+        {
+          "title": "甲骨文美光財報來襲！Fed升息衝擊美股 AI交易能否扛住新一輪考驗？",
+          "url": "https://news.cnyes.com/news/id/6692158",
+          "source": "鉅亨",
+          "score": 0.39,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2025,
+      "change_pct": -0.9373,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9567,
+      "change_pct": 0.0585,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.689,
+      "change_pct": 0.363,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 883,
+    "long": {
+      "n": 441,
+      "hit": 186,
+      "avg": -0.528
+    },
+    "short": {
+      "n": 172,
+      "hit": 90,
+      "avg": 0.3581
+    },
+    "skip": {
+      "n": 270,
+      "hit": 28
+    },
+    "base": {
+      "n": 883,
+      "hit": 410,
+      "avg": -0.1907
+    },
+    "kinds": {
+      "us": {
+        "n": 357,
+        "hit": 127
+      },
+      "index": {
+        "n": 106,
+        "hit": 48
+      },
+      "sector": {
+        "n": 280,
+        "hit": 82
+      },
+      "fx": {
+        "n": 140,
+        "hit": 47
+      }
+    },
+    "tokens": 754289,
+    "usd": 0.0226
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
