@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T07:00:59.945+08:00",
+  "edition": 35,
+  "headline": {
+    "title": "美對台關稅率將降至13%以下",
+    "summary": "美國對台灣產品的關稅率預計將降至13%以下。此變化將直接影響進出口成本結構與貿易政策規劃。",
+    "why": "降低關稅有助於緩解台企出口成本壓力，並影響供應鏈布局決策。",
+    "importance": 5,
+    "source_name": "Taipei Times",
+    "source_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/14/2003869428",
+    "original_title": "US tariff rate on Taiwan to fall below 13 percent",
+    "original_lang": "en",
+    "published_at": "2026-12-14T00:00:00.000Z",
+    "tags": [
+      "貿易",
+      "關稅",
+      "美中關係"
+    ]
+  },
+  "brief": "北京決策層在邁阿密與川普會晤時，因人工智慧監管對話停滯而加劇了中美貿易談判的複雜性。在此背景下，美國對台關稅率預計將降至13%以下，直接影響台灣的進出口成本結構與貿易規劃。與此同時，塞爾維亞炸藥廠發生嚴重爆炸事故造成14人死亡，顯示全球安全與穩定仍面臨多重挑戰。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "Datasette 支援 AT Protocol 登入",
+          "summary": "Datasette 發布了新插件 datasette-auth-atproto 0.1，支援使用 Bluesky 或 AT Protocol 身分進行登入。此插件無需設定第三方 OAuth 服務，安裝後即可運作，並提供簡化的權限管理功能。",
+          "why": "降低自架數據儀表板的驗證配置門檻，適合偏好輕量級自動化工具的工程團隊。",
+          "importance": 3,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+          "original_title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "original_lang": "en",
+          "published_at": "2026-12-12T23:54:53.000Z",
+          "tags": [
+            "Datasette",
+            "AT Protocol",
+            "開發工具"
+          ]
+        },
+        {
+          "title": "安碁推出 AI 紅隊演練服務",
+          "summary": "安碁資訊推出 AI 紅隊安全評估與 AI 輔助進階紅隊演練服務。該方案旨在利用 AI 提升偵測與應變效率，並透過主動演練縮小攻擊面，以應對 AI 威脅帶來的資安挑戰。",
+          "why": "將 AI 應用於主動防禦策略，有助於企業在複雜威脅環境中精確識別並縮小系統弱點。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181251",
+          "original_title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T06:12:05.000Z",
+          "tags": [
+            "AI 資安",
+            "紅隊演練",
+            "威脅防護"
+          ]
+        },
+        {
+          "title": "Claude 使用者調查：AI 安全為首要",
+          "summary": "Anthropic 針對 490,074 名 Claude 與 Claude Code 使用者進行調查。研究發現，使用者對 AI 影響生活的回饋中，AI 安全是首要關注事項。",
+          "why": "反映開發者社群對 AI 部署風險的高度重視，為模型供應商的安全設計提供實證依據。",
+          "importance": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "original_title": "Claude users’ biggest request is AI safety",
+          "original_lang": "en",
+          "published_at": "2026-12-13T19:33:17.000Z",
+          "tags": [
+            "Anthropic",
+            "使用者調查",
+            "AI 安全"
+          ]
+        },
+        {
+          "title": "GPT-6.3 Astra 強化 3D 建模",
+          "summary": "OpenAI 推出的 GPT-6.3 Astra 在一般可用僅 48 小時後，展現出優異的 2D 與 3D 動畫及建模能力。開發者透過實驗顯示，該模型在處理複雜視覺內容生成時具有顯著優勢。",
+          "why": "AI 在空間理解與幾何生成上的突破，可能縮短資產製作週期，影響多媒體與虛擬仿真產業流程。",
+          "importance": 3,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "original_title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "original_lang": "en",
+          "published_at": "2026-12-13T22:16:51.000Z",
+          "tags": [
+            "OpenAI",
+            "GPT-6.3 Astra",
+            "3D 建模"
+          ]
+        },
+        {
+          "title": "研究：遊戲或可輔助抵禦 AI 攻擊",
+          "summary": "研究人員指出，像 Tetris 這類電子遊戲可能有助於抵禦 AI 驅動的網絡攻擊。這項發現提供了對抗日益增長的 AI 網絡威脅的新穎工具視角。",
+          "why": "探索非傳統方法增強系統韌性，為資安團隊提供多維度的防禦思維。",
+          "importance": 2,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+          "original_title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "original_lang": "en",
+          "published_at": "2026-12-13T15:00:00.000Z",
+          "tags": [
+            "網絡安全",
+            "AI 攻擊",
+            "遊戲理論"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "AI 產出文字量相當於全球公開網路 15 天產出",
+          "summary": "研究指出，大型語言模型目前的輸出量已相當於人類在 15 天內撰寫的公開網際網路文字。數據顯示 AI 生成的內容佔比持續快速上升，改變了數位資訊生態的組成結構。",
+          "why": "量化 AI 內容對資訊環境的滲透率，協助理解數據污染與內容真實性挑戰的規模。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "original_title": "AI is writing the equivalent of the public internet every 15 days",
+          "original_lang": "en",
+          "published_at": "2026-12-13T19:06:06.000Z",
+          "tags": [
+            "AI",
+            "數據分析",
+            "內容生產"
+          ]
+        },
+        {
+          "title": "編譯時檢查內存安全的 C 與 C++ 工具發布",
+          "summary": "Safe-C 專案推出能在編譯時檢查內存安全的 C 與 C++ 解決方案。該工具旨在消除傳統語言中的內存漏洞，同時保持與現有代碼庫的兼容性，降低遷移成本。",
+          "why": "解決底層系統開發中的常見安全漏洞，提升軟硬件自動化測試流水線的穩定性。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://safe-c-project.github.io/",
+          "original_title": "Memory safe C and C++, checked at compile time",
+          "original_lang": "en",
+          "published_at": "2026-12-13T05:21:47.000Z",
+          "tags": [
+            "編程語言",
+            "安全性",
+            "開發工具"
+          ]
+        },
+        {
+          "title": "新型工程織物極端熱度下降溫達 12°C",
+          "summary": " KAUST 大學工程團隊開發出一種新型纖維材料，可在極端高溫環境下使皮膚溫度降低多達 12°C。該材料通過特定結構設計實現高效散熱，已在實驗中驗證其性能。",
+          "why": "提供可量化的散熱解決方案，適用於高溫作業環境的個人防護或設備熱管理。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+          "original_title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+          "original_lang": "en",
+          "published_at": "2026-12-13T11:30:43.000Z",
+          "tags": [
+            "材料科學",
+            "熱管理",
+            "工程應用"
+          ]
+        },
+        {
+          "title": "Gravity Linux 支援 M4 Mac 與 Vulkan 1.4",
+          "summary": "Gravity Linux 發布支援 M4 Mac 的版本，並導入 Vulkan 1.4 支援。該發布預示 M5 晶片即將上市，同時提供针对 Apple Silicon 架構的開源系統替代方案。",
+          "why": "擴展 Apple 硬體上的開源開發環境選項，影響跨平台自動化部署與測試策略。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://gravitylinux.org/blog/m4-release/",
+          "original_title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+          "original_lang": "en",
+          "published_at": "2026-12-13T19:39:58.000Z",
+          "tags": [
+            "作業系統",
+            "硬體適配",
+            "開源軟體"
+          ]
+        },
+        {
+          "title": "開放權重 AI 模型採用決定性 BitTorrent 哈希",
+          "summary": "Pirateface 工具引入決定性 BitTorrent infohash 機制，專門用於分發開放權重 AI 模型。此方法確保模型文件在不同節點間的一致性，簡化大檔案的驗證與同步流程。",
+          "why": "改進大型 AI 模型的分發效率與完整性驗證，利於團隊間快速同步實驗資源。",
+          "importance": 2,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+          "original_title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+          "original_lang": "en",
+          "published_at": "2026-12-13T14:26:20.000Z",
+          "tags": [
+            "AI 模型",
+            "數據分發",
+            "分散式系統"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "糞便微生物膠囊降低血癌移植併發症",
+          "summary": "美國血液學與生物學會（ASH）數據顯示，血細胞移植患者服用一週糞便微生物膠囊後，嚴重移植物對宿主疾病（graft vs. host disease）發生率降低。此結果為血液癌治療併發症管理提供新的臨床依據。",
+          "why": "為血液病學臨床提供減少嚴重移植物對宿主疾病的具體治療策略。",
+          "importance": 4,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/",
+          "original_title": "STAT+: Fecal microbiota capsules may cut risk of complications in blood cancer treatment",
+          "original_lang": "en",
+          "published_at": "2026-12-13T12:00:00.000Z",
+          "tags": [
+            "血癌",
+            "糞便移植",
+            "ASH"
+          ]
+        },
+        {
+          "title": "鴻海佈局醫療模型，三年內完成取證",
+          "summary": "鴻海宣布醫療模型佈局，旨在將資深醫師的臨床經驗轉化為AI模型，並計畫於三年內完成系列取證。此舉著重於醫學知識的結構化與數位化應用。",
+          "why": "顯示大型工業企業介入醫學影像與診斷AI的商業化進程，可能影響醫療科技產業格局。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/",
+          "original_title": "鴻海揭醫療模型布局，「把名醫的腦袋變成 AI！」拚三年內完成系列取證",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T07:00:43.000Z",
+          "tags": [
+            "醫療AI",
+            "鴻海",
+            "數位健康"
+          ]
+        },
+        {
+          "title": "菸草植物工程化生產抗癌藥物紫杉醇",
+          "summary": "研究人員解鎖強效抗癌藥物紫杉醇（Taxol）的完整生物合成路徑，並成功工程化菸草植物以生產該藥物。此突破有望降低藥物成本並擴大全世界範圍的醫療可及性。",
+          "why": "可能根本性改變昂貴化學藥物紫杉醇的供應鏈與定價模式。",
+          "importance": 3,
+          "source_name": "ScienceDaily Biotechnology",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+          "original_title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+          "original_lang": "en",
+          "published_at": "2026-12-13T02:00:44.000Z",
+          "tags": [
+            "紫杉醇",
+            "生物製造",
+            "合成生物學"
+          ]
+        },
+        {
+          "title": "AI分析腹部3D外觀預測內臟脂肪風險",
+          "summary": "美國研究團隊開發出AI模型，僅需分析腹部3D外觀即可估算內臟脂肪含量，並據此預測心臟衰竭與慢性腎臟病的風險。该方法無需侵入性影像檢查。",
+          "why": "提供低成本的早期代謝性疾病風險評估工具，優化篩查流程。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
+          "original_title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T01:30:36.000Z",
+          "tags": [
+            "AI診斷",
+            "內臟脂肪",
+            "慢性病預測"
+          ]
+        },
+        {
+          "title": "大腦發現新食慾抑制機制BRP3胜肽",
+          "summary": "科學家發現新胜肽BRP3，提供另一套抑制食慾的大腦機制。此發現有助於理解GLP-1類藥物（如司美格魯肽）可能引發噁心等副作用的背後的生理基礎。",
+          "why": "深化對體重調節神經路徑的理解，為開發副作用較小的減重藥物提供理論基礎。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/13/a-brinp3-derived-peptide-suppresses-food-ingestion-without-taste-aversion/",
+          "original_title": "大腦還有另一套抑制食慾的機制？科學家找到新胜肽 BRP3",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T06:00:17.000Z",
+          "tags": [
+            "神經科學",
+            "肥胖治療",
+            "GLP-1"
+          ]
+        },
+        {
+          "title": "極端節食致蛋白質流失率翻倍傷肌肉",
+          "summary": "研究指出極端節食導致體重快速下降時，蛋白質流失率會翻倍，肌肉量隨之大幅減少。該結論強調單純熱量限制對肌肉組織的負面影響。",
+          "why": "為體重管理與運動科學提供警示，強調保留肌肉量對長期健康的重要性。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/13/rapid-weight-loss-protein-loss/",
+          "original_title": "瘦太快當心連肌肉一起減，研究：極端節食恐讓蛋白質流失率翻倍",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T06:30:02.000Z",
+          "tags": [
+            "運動營養",
+            "肌肉流失",
+            "節食"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "境外業者誘導架設導航站 恐助中共精準打擊",
+          "summary": "安全單位指出，境外業者以利益誘因招募民眾在屋頂架設全球導航衛星系統（GNSS）基準站，該設備與中國軍工及北斗衛星系統相關。官員警示此舉可能提升中共飛彈與無人機的精準打擊能力。",
+          "why": "揭露潛在的國家安全漏洞，提醒公眾與企業注意基礎設施被滲透的風險。",
+          "importance": 4,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612130151.aspx",
+          "original_title": "境外業者誘架導航基準站 安全單位：恐助中共精準打擊",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T12:12:47.000Z",
+          "tags": [
+            "資安",
+            "國防",
+            "衛星"
+          ]
+        },
+        {
+          "title": "晶呈以氣體蝕刻搶攻AI先進封裝商機",
+          "summary": "晶呈科技透過購買鐳射機台搭配化學蝕刻氣體，完成先進封裝玻璃通孔（TGV）技術並獲得客戶認證。由於AI產業對半導體先進製程需求旺盛，此技術有助台廠跨域進入供應鏈，但目前仍需等待整體產業鏈就緒方可量產。",
+          "why": "展示半導體材料與製程在AI硬體基礎建設中的具體技術突破，對研發與供應鏈管理具參考價值。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612130028.aspx",
+          "original_title": "特化廠晶呈擴大應用 以氣體蝕刻搶攻先進封裝商機",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T01:48:14.000Z",
+          "tags": [
+            "半導體",
+            "AI",
+            "先進封裝"
+          ]
+        },
+        {
+          "title": "學者估央行17日升息半碼機率高 房市審慎",
+          "summary": "央行理監事會議將決定是否升息，學者認為考量匯率與通膨預期，升息半碼機率較高。若升息將加重低薪族貸款負擔，且預期房市信用管制將維持審慎基調，不會大幅鬆綁。",
+          "why": "貨幣政策走向影響企業融資成本與個人資產配置，對經濟活動有實質衝擊。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612130032.aspx",
+          "original_title": "學者看央行17日升息半碼機率高 房市管制維持審慎基調",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T02:12:23.000Z",
+          "tags": [
+            "貨幣政策",
+            "房市",
+            "經濟"
+          ]
+        },
+        {
+          "title": "Meta AI助理Muse引資安疑慮 專家籲謹慎授權",
+          "summary": "Meta推出的AI助理Muse具備處理郵件與網購功能，但傳出因連動社群帳號遭盜用引發資安疑慮。專家建議使用者應謹慎開放權限，在涉及交易或發送訊息前務必進行本人確認，以避免AI越權操作導致個資外洩。",
+          "why": "揭示生成式AI在整合多帳號時帶來的新資安風險，對企業部署AI工具的安全規範具警示作用。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/839846",
+          "original_title": "請AI助理代勞訂票、回信 憂Muse連動多帳號資安外洩",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T11:53:12.000Z",
+          "tags": [
+            "AI安全",
+            "個資保護",
+            "資通安全"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "習近平赴美國出席G20峰會",
+          "summary": "中國國家主席習近平週日赴美國邁阿密出席二十國集團（G20）峰會，這是他今年第二次訪美，也是中美元首今年的第四次會晤。報導指出，川普與習近平的會晤聚焦於貿易、人工智慧與能源等四大領域，而據金融時報報導，美中雙方在AI監管與技術交流上的對話目前陷入停滯，增加了貿易談判的複雜性。",
+          "why": "G20峰會期間的高層互動將直接影響全球科技供應鏈規則、AI出口管制及關稅戰的走向，對全球生技與自動化產業的國際佈局具有指標意義。",
+          "importance": 5,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T03:08:13.000Z",
+          "tags": [
+            "G20峰會",
+            "美中關係",
+            "人工智慧政策"
+          ]
+        },
+        {
+          "title": "塞爾維亞炸藥廠爆炸致14死",
+          "summary": "塞爾維亞首都貝爾格萊德西南郊的一家炸藥廠發生連環爆炸，造成至少14人死亡、逾1,800人受傷，數百棟民宅受損。當局已宣布進入緊急狀態並疏散居民，目前仍在調查原因，暫不排除人為蓄意破壞的可能。",
+          "why": "重大工業爆炸事件凸顯了危化品存儲與工廠安管系統失效的極端風險，為全球製造業與研發機構的實驗室安全管理提供警訊。",
+          "importance": 5,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/塞尔维亚炸药厂严重爆炸-至少13死-逾1800人伤/a-80209004?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "塞尔维亚炸药厂严重爆炸 至少13死 逾1800人伤",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T08:58:00.000Z",
+          "tags": [
+            "工業安全",
+            "重大災難",
+            "塞爾維亞"
+          ]
+        },
+        {
+          "title": "DeepSeek 衝刺科創板估值達2500億美元",
+          "summary": "DeepSeek 據報尋求約 2,500 億美元估值，並計畫於 2027 年年中前後在科創板上市。該估值約為其 10 月融資時的三倍，公司同時面臨美國芯片出口管制及打擊模型蒸餾技術的壓力。",
+          "why": "頂尖AI公司的高額資本化與地緣政治監管壓力並存，反映出海內外AI技術生態系競爭與供應鏈風險正在加剧，影響自動化與AI工具的技術獲取成本。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/deepseek冲刺科创板-估值目标2500亿美元/a-80191197?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "DeepSeek冲刺科创板 估值目标2500亿美元",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T07:55:00.000Z",
+          "tags": [
+            "人工智慧",
+            "資本市場",
+            "科技監管"
+          ]
+        },
+        {
+          "title": "美眾院擬禁中國汽車進口生產",
+          "summary": "美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至 2042 年。分析指出，中國車企正透過市場份額擴張取代日本車地位，但面臨比四十年前更密集的政策壁壘。",
+          "why": "產業政策壁壘的上升顯示全球汽車供應鏈正加速地緣化，影響跨國生技與自動化企業的市場策略與國際物流規劃。",
+          "importance": 3,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T05:02:29.000Z",
+          "tags": [
+            "汽車工業",
+            "貿易戰",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "大眾以高額遣散費因應產業轉型",
+          "summary": "大眾汽車集團正提供最高五萬歐元的遣散費，鼓勵員工結束工作合約。由於電動汽車不需要如內燃機汽車般多的員工，該措施反映了德國汽車工業轉型期間面臨的結構性就業危機。",
+          "why": "传统製造業透過自動化與電動化減員，反映全球產業結構調整趨勢，對勞動密集型研發團隊的組織彈性提出挑戰。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/最高五万欧元：大众以高额遣散费鼓励员工离职/a-80202984?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "最高五万欧元：大众以高额遣散费鼓励员工离职",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T07:56:00.000Z",
+          "tags": [
+            "汽車轉型",
+            "勞動市場",
+            "工業自動化"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "台日棒球交流賽門票18日開賣，最貴2680元",
+          "summary": "日本武士隊將於2027年3月6日、7日來台進行棒球交流賽，睽違14年再度來台。官方今日公布售票資訊，門票價格區間為新台幣580元至2680元，將於12月18日中午12時起全面開賣。",
+          "why": "提供球迷具體的购票時間窗口與價格資訊，並標記日本隊14年未來台的高關注賽事節點。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612130134.aspx",
+          "original_title": "台日棒球交流賽門票18日全面開賣 最貴票價2680元",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T09:30:06.000Z",
+          "tags": [
+            "棒球",
+            "台日交流",
+            "售票"
+          ]
+        },
+        {
+          "title": "曼聯敗於墊底水晶宮，持續陷落降級區",
+          "summary": "英超球隊水晶宮憑藉馬塔拉雙響，擊敗曼徹斯特聯隊，取得寶貴勝利。此役讓墊底的水晶宮積分追近，而曼聯則繼續停留在降級區，未能脫離險境。",
+          "why": "顯示英超爭冠與爭冠形勢劇烈波動，曼聯作為傳統大將陷入降級區對聯賽競爭格局有實質影響。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+          "original_lang": "en",
+          "published_at": "2026-12-13T21:37:00.000Z",
+          "tags": [
+            "英超",
+            "曼聯",
+            "降級"
+          ]
+        },
+        {
+          "title": "海神洋將洛斯柯32分，TPBL收5連勝居龍頭",
+          "summary": "TPBL高雄全家海神作客新北中信特攻，靠著65%的2分球命中率與洋將洛斯柯32分、11籃板表現，以108比103勝出。此役讓海神收下近期5連勝，繼續穩坐聯盟龍頭寶座。",
+          "why": "呈現TPBL龍頭球隊的穩定戰績與關鍵洋將數據，對關注體育競技層次的讀者具參考價值。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612130137.aspx",
+          "original_title": "TPBL洋將洛斯柯轟32分、11籃板 海神淹沒特攻收5連勝",
+          "original_lang": "zh",
+          "published_at": "2026-12-13T09:45:15.000Z",
+          "tags": [
+            "TPBL",
+            "籃球",
+            "戰績"
+          ]
+        },
+        {
+          "title": "亞斯頓馬汀終止與以色列無人機供應商合作",
+          "summary": "亞斯頓馬汀宣布終止與一家為以色列軍隊製造無人機的公司的贊助合約。該公司提供的無人機技術被視為敏感議題，品牌方選擇切割以回應供應鏈倫理爭議。",
+          "why": "反映企業在複雜地緣政治與供應鏈倫理下的品牌風險管理決策，具有產業觀測意義。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+          "original_title": "Aston Martin ditch sponsor that supplies Israeli army",
+          "original_lang": "en",
+          "published_at": "2026-12-13T21:14:00.000Z",
+          "tags": [
+            "汽車",
+            "企業倫理",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "阿仙奴2比0堡頓，擴大英超榜首優勢",
+          "summary": "阿仙奴在英超聯賽中以壓制性優勢擊敗堡頓，奧德加德梅開二度協助球隊取勝。此役讓阿仙奴在英格蘭超級足球聯賽的積分榜首優勢進一步擴大，重新掌握冠軍爭奪節奏。",
+          "why": "確認阿仙奴在英超積分榜的領先地位，為聯賽最終冠軍歸屬提供關鍵數據支撐。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Arsenal thrash Bournemouth to extend lead at top of table",
+          "original_lang": "en",
+          "published_at": "2026-12-13T21:29:13.000Z",
+          "tags": [
+            "英超",
+            "阿仙奴",
+            "足球"
+          ]
+        },
+        {
+          "title": "賀爾獲頒BBC 2026年度體育人物",
+          "summary": "英格蘭隊長賀爾（Harry Kane）獲頒2026年BBC體育年度人物獎，同時獲選為年度男子足球員。該獎項旨在表彰其對體育界的貢獻與表現。",
+          "why": "標誌國際體育界對頂尖球員的認可，但對一般讀者僅具娛樂新聞價值，缺乏數據或實質影響。",
+          "importance": 1,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Kane wins BBC Sports Personality of the Year 2026",
+          "original_lang": "en",
+          "published_at": "2026-12-13T19:42:44.000Z",
+          "tags": [
+            "足球",
+            "獎項",
+            "賀爾"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3064,
+    "kept": 32,
+    "jev_cost_usd": 0.00401,
+    "llm_cost_usd": 0.0012
+  }
+}
