@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:00:58.919+08:00",
+  "edition": 38,
+  "headline": {
+    "title": "Google Settles FTC Charges, Allows School Opt-Out",
+    "summary": "Alphabet agreed to pay $1 billion to settle FTC charges. Schools will be able to opt out of AI features in Chrome and Gmail. The company must also make it easier for parents to delete accounts.",
+    "why": "Sets a regulatory precedent that limits mandatory AI deployment in educational environments, affecting global product compliance strategies.",
+    "importance": 5,
+    "source_name": "Hacker News Front Page 200+",
+    "source_url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "original_title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "original_lang": "en",
+    "published_at": "2026-12-16T15:54:59.000Z",
+    "tags": [
+      "AI regulation",
+      "Education",
+      "Data privacy"
+    ]
+  },
+  "brief": "台積電宣布德州建廠並研擬導入2奈米製程，帶動台股於16日上漲764點重新站回3萬6000點大關。同日消息指出中芯國際評估中國先進製程落後台積電約5至6年，凸顯技術差距仍存。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "中芯國際評估中國先進製程落後台積電 5 至 6 年",
+          "summary": "中芯國際共同創辦人謝志峰評估，中國先進製程目前落後台積電約 5 至 6 年，且差距曾縮至約 1 年後又擴大。他歸因於 EUV 微影設備、檢測設備、EDA 軟體與材料方面的限制。",
+          "why": "揭示了中國在地緣政治限制下的技術瓶頸，影響全球晶片供應鏈布局與長期競爭態勢。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43172-smic-co-founder-xie-zhifeng-china-five-six-years-behind-tsmc-euv-duv-n-plus-3-memory-shortage",
+          "original_title": "中芯國際共同創辦人謝志峰稱中國先進製程落後台積電 5 至 6 年，差距曾縮至約 1 年後又拉大",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T01:14:00.000Z",
+          "tags": [
+            "半導體",
+            "地緣政治",
+            "先進製程"
+          ]
+        },
+        {
+          "title": "美國擬對 AI 資料中心用電課徵聯邦稅，估十年徵收 4,410 億美元",
+          "summary": "美國議員提案對 AI 資料中心課徵聯邦消費稅，凡尖峰用電逾 20 MW 之設施依級距課徵每度電 10 或 20 美分。此案預估十年可徵收逾 4,400 億美元稅收，用以應對 AI 衍生的外部成本。",
+          "why": "若法案通過，將顯著提高大規模 AI 訓練基礎設施的營運成本，可能影響科技巨頭的資料中心擴建規劃與能源採購策略。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43188-us-ai-data-center-electricity-tax-bill-warren",
+          "original_title": "AI 資料中心用電擬課聯邦稅，美國新法案估 10 年徵收 4,410 億美元",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T05:42:00.000Z",
+          "tags": [
+            "AI",
+            "政策法規",
+            "能源成本"
+          ]
+        },
+        {
+          "title": "Google 推出 Gemini Decision 2，決策評測分數提升 13 分",
+          "summary": "Google 推出第二代多模態決策模型 Gemini Decision 2，強化多步驟推理及工具選擇能力。該模型在 Artificial Analysis 決策指數評測中取得 79 分，較前一代提高 13 分，API 端到端延遲降至 120 至 170 毫秒。",
+          "why": "提供了具體的效能數據與延遲改善指標，對構建高並發、低延遲的 AI 代理系統具有實際參考價值。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181393",
+          "original_title": "Google推出多模態決策模型Gemini Decision 2，強化任務分流與工具選擇",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T05:12:29.000Z",
+          "tags": [
+            "大語言模型",
+            "多模態",
+            "效能優化"
+          ]
+        },
+        {
+          "title": "美國四州控告 AI 巨頭，要求停止開發「超高危險」模型",
+          "summary": "美國四個州對 OpenAI、Anthropic、Google、Meta 及 SpaceX 等公司提起訴訟，試圖阻止其開發被稱為「超高危險」的 AI 模型。訴訟主張這些模型對公共安全構成威脅，此舉正值各界對 AI 公司責任關切加深之際。",
+          "why": "訴訟結果可能成為 AI 開發者的重大法律先例，影響後續模型發布策略與安全合規成本。",
+          "importance": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "original_title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "original_lang": "en",
+          "published_at": "2026-12-16T13:13:06.000Z",
+          "tags": [
+            "AI",
+            "法律訴訟",
+            "安全監管"
+          ]
+        },
+        {
+          "title": "16 個 Open VSX 惡意套件假冒 Solidity 工具，散布記憶體木馬",
+          "summary": "資安業者揭露駭客透過 Open VSX 套件市集散布 16 個假冒 Solidity 開發工具的惡意延伸套件，鎖定 Windows、macOS 及 Linux 環境。其中 Windows 版惡意程式利用以太坊智慧合約取得下載網址，並透過 JPEG 圖片載入記憶體執行木馬。",
+          "why": "顯示軟體供應鏈攻擊手法升級，開發人員需謹慎審視第三方延伸套件來源，防止開發環境被入侵。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181389",
+          "original_title": "16個Open VSX惡意延伸套件假冒Solidity工具，利用以太坊智慧合約散布木馬",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T04:12:03.000Z",
+          "tags": [
+            "資安",
+            "軟體供應鏈",
+            "惡意軟體"
+          ]
+        },
+        {
+          "title": "OpenAI 提議設立聯邦 AI 監管機構，設能力上限與安全檢查點",
+          "summary": "OpenAI 提案成立美國 AI 專責聯邦機構，為頂尖 AI 系統設下能力上限與安全檢查點。該倡議主張建立國際組織制定共同安全標準，確保 AI 發展由民主機構掌控，而非僅由開發公司決定。",
+          "why": "反映了業界對 AI 監管框架的務實態度，未來合規要求可能迫使技術團隊在模型訓練階段導入額外的安全驗證流程。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43186-openai-federal-ai-agency-international-body-proposal",
+          "original_title": "OpenAI 提議設立聯邦 AI 監管機構，頂尖模型須通過安全檢查點才能突破能力上限",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T03:46:00.000Z",
+          "tags": [
+            "AI",
+            "監管框架",
+            "安全標準"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Study: AI Use Correlates With Reduced Problem-Finding",
+          "summary": "Researchers argue that LLMs shift cognitive load from problem identification to execution. The study suggests this automation may reduce the development of critical thinking skills. It calls for new pedagogical approaches to maintain human problem-finding abilities.",
+          "why": "Highlights the risk of cognitive atrophy in complex problem-solving, a critical consideration for training AI-augmented engineering and R&D teams.",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "original_title": "AI undermines decades of research on effective problem solving",
+          "original_lang": "en",
+          "published_at": "2026-12-16T16:23:17.000Z",
+          "tags": [
+            "Cognitive science",
+            "AI impact",
+            "Education"
+          ]
+        },
+        {
+          "title": "Robotics Investment Hits Record $60B in 2026",
+          "summary": "Venture capital investment in robotics reached a record $60 billion in 2026. This surge was driven primarily by massive funding rounds. However, exit options remain scarce, and public market performance for robotics firms is weak.",
+          "why": "The widening gap between investment volume and exit liquidity signals a potential valuation correction, influencing funding strategies for automation startups.",
+          "importance": 4,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+          "original_title": "The best of times, the worst of times: robotics investing in 2026",
+          "original_lang": "en",
+          "published_at": "2026-12-16T20:37:46.000Z",
+          "tags": [
+            "Robotics",
+            "Venture capital",
+            "Investment"
+          ]
+        },
+        {
+          "title": "Anna's Archive Shuts Down Operations",
+          "summary": "Anna's Archive, a major shadow library, has announced it is ceasing operations. The site cites legal pressure and hosting constraints as reasons. This removes a significant source of freely accessible academic papers and books.",
+          "why": "The loss of a primary shadow library creates an immediate gap in accessible research data, forcing a shift in how practitioners and researchers source literature.",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://annas-archive.gl/",
+          "original_title": "The end of Anna's Archive",
+          "original_lang": "en",
+          "published_at": "2026-12-16T18:58:40.000Z",
+          "tags": [
+            "Open access",
+            "Publishing",
+            "Research"
+          ]
+        },
+        {
+          "title": "OpenSky: Open-Source Model for Scientific Data",
+          "summary": "OpenSky is an open-source alternative to OpenAI's Skydive model. It is designed for analyzing and interpreting complex scientific datasets. The project is currently available for community contribution and use.",
+          "why": "Provides a verifiable, community-audited tool for scientific data analysis, offering a transparent alternative to proprietary AI research assistants.",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://github.com/saadkamal/opensky",
+          "original_title": "Opensky – Open-source alternative to OpenAI Skydive",
+          "original_lang": "en",
+          "published_at": "2026-12-16T15:19:06.000Z",
+          "tags": [
+            "Open source",
+            "Scientific AI",
+            "LLM"
+          ]
+        },
+        {
+          "title": "iOS Camera Permission Bypass Flaw Reported",
+          "summary": "A security flaw allows apps to access the camera in iOS even after the user denies permission. The vulnerability bypasses the standard CMCapture security checks. A patch is expected to be released by Apple in an upcoming update.",
+          "why": "Reveals a gap in mobile OS security architecture, highlighting the need for rigorous testing of permission-based automation in custom device fleets.",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+          "original_title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+          "original_lang": "en",
+          "published_at": "2026-12-16T19:19:40.000Z",
+          "tags": [
+            "Security",
+            "iOS",
+            "Privacy"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "GSK 14億美元併購Clement Therapeutics",
+          "summary": "GSK以約14億美元收購Clement Therapeutics，取得一款針對兩種肺部疾病標靶的雙功能抗體藥物。同時，GSK與Onyx Bio簽訂數據授權協議，獲取健康民眾與自體免疫病患的免疫反應數據，用於訓練人工智慧模型。",
+          "why": "AI模型獲取免疫數據與新藥併購同步進行，展現生技與AI融合加速的具體案例。",
+          "importance": 5,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+          "original_title": "GSK gains COPD drug in buyout of stealthy startup",
+          "original_lang": "en",
+          "published_at": "2026-12-16T21:00:00.000Z",
+          "tags": [
+            "GSK",
+            "AI",
+            "併購"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "台積電德州建廠擬導入2奈米 台股V型反轉",
+          "summary": "台積電確定在德州興建新園區，研擬導入2奈米或更先進製程，以回應市場對先進半導體的需求。受此消息影響，台股16日在台積電領軍下上演V型反轉，終場上漲764點，重新站回3萬6000點大關。",
+          "why": "台積電供應鏈擴展對全球半導體產業格局及相關硬體研發有實質影響。",
+          "importance": 5,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/840360",
+          "original_title": "台積電美國布局再添德州廠 擬導入2奈米或更先進製程",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T12:51:44.000Z",
+          "tags": [
+            "台積電",
+            "先進製程",
+            "半導體"
+          ]
+        },
+        {
+          "title": "鴻海子公司亞灣砸273億購得戴爾算力設備",
+          "summary": "鴻海子公司亞灣超算公告向荷蘭戴爾取得算力叢集及相關設備，投資金額達新台幣273.26億元。此舉顯示企業正積極擴充在台算力基礎建設。",
+          "why": "國內算力基礎設施的具體投資規模，對AI應用與數據處理生態系統有直接關聯。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/afe/202612160312.aspx",
+          "original_title": "鴻海擴充在台算力 亞灣超算砸273億取得設備",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T10:47:19.000Z",
+          "tags": [
+            "鴻海",
+            "算力基礎建設",
+            "企業投資"
+          ]
+        },
+        {
+          "title": "美光蘋果簽85億美元協議 在美製造記憶體晶片",
+          "summary": "美光與蘋果宣布擴大合作，承諾投入85億美元（約新台幣2,800億元）資金在美國製造記憶體晶片。此協議旨在鞏固雙方的供應鏈關係並推動本土製造。",
+          "why": "記憶體供應量的變動與採購策略，將影響下游硬體產品的成本結構與研發進度。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612160375.aspx",
+          "original_title": "美光、蘋果擴大合作 簽2800億元美製記憶體晶片協議",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T15:59:43.000Z",
+          "tags": [
+            "美光",
+            "蘋果",
+            "記憶體晶片"
+          ]
+        },
+        {
+          "title": "Fed高官示警AI融資風險 恐引發市場崩跌",
+          "summary": "美國聯準會負責銀行監管業務的最高官員警告，AI熱潮中的不透明融資模式恐引發市場劇烈拋售與信貸緊縮。目前各國監管機關日益擔憂相關風險危及金融穩定。",
+          "why": "AI產業的資本市場波動與融資模式變化，對科技企業的長期研發資金穩定性具潛在影響。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612170007.aspx",
+          "original_title": "Fed高官示警AI融資風險 恐致市場崩跌及信貸緊縮",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T18:12:03.000Z",
+          "tags": [
+            "人工智慧",
+            "金融監管",
+            "市場風險"
+          ]
+        },
+        {
+          "title": "台日簽署經濟架構協議 強化經貿與地緣戰略",
+          "summary": "台日簽署經濟架構協議，分析指出此舉具有台日經貿關係邁入新階段、經貿與地緣戰略聯手及合作平台制度化等三大意義。此協議再次印證台灣在全球經濟及供應鏈的關鍵地位。",
+          "why": "雙邊經貿制度化有助於穩定國際供應鏈，對跨國技術合作與資源配置提供基礎保障。",
+          "importance": 3,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612160318.aspx",
+          "original_title": "台日簽署經濟架構協議 知情人士揭3大戰略意義",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T10:58:32.000Z",
+          "tags": [
+            "台日經貿",
+            "經濟架構協議",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "澳洲超市龍頭三度遭駭 物流大亂損失數十億",
+          "summary": "澳洲最大連鎖超市集團12月接連遭駭客攻擊，導致數百萬筆客戶資料外洩及物流中斷。此次事件造成數十億台幣損失，且對企業商譽造成難以估計的傷害，顯示高科技帶來的資安風險。",
+          "why": "關鍵基礎設施與大型企業的資安事件，凸顯自動化與數位系統在面對網路攻擊時的脆弱性與韌性需求。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/840374",
+          "original_title": "澳洲超市龍頭三度遭駭 物流大亂損失38億台幣",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T13:12:00.000Z",
+          "tags": [
+            "資安事件",
+            "供應鏈中斷",
+            "企業風險"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "美參議員調查輝達AI晶片是否流入中國",
+          "summary": "美國參議員華倫要求調查輝達（Nvidia）先進AI晶片是否透過規避出口管制流入中國軍方。調查範圍涵蓋台灣、韓國等10個國家，旨在追蹤晶片流向與供應鏈漏洞。",
+          "why": "晶片供應鏈的合規與流向追蹤，將影響未來自動化硬體採購與全球AI基礎設施的穩定性。",
+          "importance": 5,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612170005.aspx",
+          "original_title": "美參議員追查輝達晶片是否流入中國 台灣等10國列入調查",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T17:55:58.000Z",
+          "tags": [
+            "AI晶片管制",
+            "出口管制",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "美4州訴訟OpenAI與阿里，要求限制高風險AI",
+          "summary": "美國四個州對OpenAI與阿里巴巴等AI巨頭提起訴訟，要求法院下令阻止開發及發布對兒童與公共安全構成不可接受風險的AI系統。此舉旨在建立更嚴格的AI安全監管框架。",
+          "why": "訴訟結果將直接影響AI企業的研發路徑、合規成本以及自動化系統部署的法律風險。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612170003.aspx",
+          "original_title": "美4州聯手告美中AI巨頭 OpenAI、阿里巴巴列被告",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T17:00:53.000Z",
+          "tags": [
+            "AI監管",
+            "法律訴訟",
+            "科技法規"
+          ]
+        },
+        {
+          "title": "Google就AI學校應用問題支付10億美元和解",
+          "summary": "Google同意支付10億美元和解金，以解決其人工智慧在學校應用程式中的相關爭議。美國監管機構稱此協議是家長控制兒童與新技術互動關係的勝利。",
+          "why": "高額罰款反映出監管機構對AI在敏感場景（如教育）中數據使用與隱私保護的嚴格態度，影響相關產品設計標準。",
+          "importance": 4,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+          "original_title": "Google agrees to $1bn settlement over AI use in schools",
+          "original_lang": "en",
+          "published_at": "2026-12-16T21:48:39.000Z",
+          "tags": [
+            "AI隱私",
+            "兒童保護",
+            "科技合規"
+          ]
+        },
+        {
+          "title": "俄烏完成史上最大規模戰俘交換，逾2千人獲釋",
+          "summary": "白俄羅斯進行了一場涉及超過2,000名戰俘交換的行動，為俄烏戰爭爆發以來規模最大的一次。美國特使庫什納與威特科夫參與了此次交換過程。",
+          "why": "戰俘交換規模擴大顯示戰爭地緣政治態勢變化，可能影響全球供應鏈穩定與相關區域經濟預期。",
+          "importance": 3,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+          "original_title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "original_lang": "en",
+          "published_at": "2026-12-16T14:22:58.000Z",
+          "tags": [
+            "俄烏戰爭",
+            "外交動態",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "特斯拉自動駕駛獲准在歐盟全境上路",
+          "summary": "特斯拉自動駕駛系統獲得在歐盟全境使用的批准。特斯拉表示這是朝向英國推出該技術的積極一步，但安全倡議團體對此提出疑慮。",
+          "why": "自動駕駛技術在歐洲的合法化，將加速相關感測器、AI演算法與安全驗證標準的全球整合。",
+          "importance": 2,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cmlyd0999e01o/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "特斯拉自動駕駛系統獲准在歐盟全境使用",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T04:32:29.000Z",
+          "tags": [
+            "自動駕駛",
+            "汽車法規",
+            "技術認證"
+          ]
+        },
+        {
+          "title": "Anthropic創辦人稱人類已跟不上AI發展速度",
+          "summary": "Anthropic共同創辦人克拉克指出，人類無法跟上AI發展速度的「奇點」時代已經來臨。此言論基於多位AI領軍人物長期預言的觀點。",
+          "why": "頂尖AI實驗室對技術奇點的公開認定，可能加速企業在自動化與AI工具投資策略上的調整與風險評估。",
+          "importance": 2,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T04:48:17.000Z",
+          "tags": [
+            "AI趨勢",
+            "技術發展",
+            "產業觀點"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "汪凌蓀女子86公斤以上級總和第六",
+          "summary": "洛杉磯奧運舉重資格賽最終日，台灣選手汪凌蓁在女子86公斤以上級抓舉113公斤、挺舉150公斤，總和263公斤。她在該級別總和排名第六，完成資格賽表現。",
+          "why": "資格排名直接影響奧運種子席次分配與競爭格局，是檢視台灣體能訓練成效的關鍵指標。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612160352.aspx",
+          "original_title": "洛杉磯奧運舉重資格賽 汪凌蓁女子86公斤以上級總和排第6",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T13:06:48.000Z",
+          "tags": [
+            "舉重",
+            "奧運資格",
+            "汪凌蓁"
+          ]
+        },
+        {
+          "title": "NBA預計擴編拉斯維加斯與西雅圖",
+          "summary": "ESPN報導NBA各隊老闆預計批准在拉斯維加斯與西雅圖設立新軍，目標2029-30賽季登場。這是NBA近年討論多年的擴編計畫首次進入正式拍板階段。",
+          "why": "聯盟規模擴張將重塑球員薪資結構與電視轉播權估值，對體育商業生態系產生長期影響。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612170014.aspx",
+          "original_title": "ESPN：NBA擴編拉斯維加斯、西雅圖2新軍 3年後登場",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T22:08:21.000Z",
+          "tags": [
+            "NBA",
+            "聯盟擴編",
+            "體育產業"
+          ]
+        },
+        {
+          "title": "115年國光獎金發3.6億 王冠閎獲660萬",
+          "summary": "運動部舉辦115年國光體育獎章頒獎典禮，共879人次獲獎，總獎金達3億6360萬元。王冠閎因名古屋亞運游泳金牌獲得660萬元獎金，成為本屆獎金最高獲獎者。",
+          "why": "獎金分配機制反映政府對不同運動項目與成績層級的資源投入優先級，影響選訓策略。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612160216.aspx",
+          "original_title": "國光體育獎章頒獎典禮發出3.6億元 王冠閎成獎金王",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T08:32:53.000Z",
+          "tags": [
+            "國光獎金",
+            "體育獎勵",
+            "運動部"
+          ]
+        },
+        {
+          "title": "紐卡斯爾聯宣布將優先興建新球場",
+          "summary": "紐卡斯爾聯球會宣布興建全新球場是未來的「首選方向」。官方表示將優先推動新球場建設計畫，以滿足長期發展需求。",
+          "why": "大型體育設施建設牽動周邊城市規劃與投資，是評估俱樂部長期財務健康度的重要訊號。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Newcastle United announce plan to build new stadium",
+          "original_lang": "en",
+          "published_at": "2026-12-16T13:03:29.000Z",
+          "tags": [
+            "足球",
+            "紐卡斯爾",
+            "體育設施"
+          ]
+        },
+        {
+          "title": "Baker成IPL最貴英國選手 Stokes回歸",
+          "summary": "IPL標會中，Sonny Baker成為英國在該聯賽史上最昂貴球員。Ben Stokes則被Kolkata Knight Riders隊簽下，重返IPL賽事。",
+          "why": "高價簽約顯示國際頂尖板球選手市場價值持續攀升，影響其他聯賽的球員流動趨勢。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Baker becomes IPL's most expensive England player & Stokes returns",
+          "original_lang": "en",
+          "published_at": "2026-12-16T09:14:47.000Z",
+          "tags": [
+            "板球",
+            "IPL",
+            "英國選手"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3072,
+    "kept": 30,
+    "jev_cost_usd": 0.005582,
+    "llm_cost_usd": 0.00117
+  }
+}
