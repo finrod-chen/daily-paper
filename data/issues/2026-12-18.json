@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T07:00:58.436+08:00",
+  "edition": 39,
+  "headline": {
+    "title": "Anthropic 籌資 170 億美元購 NVIDIA 晶片",
+    "summary": "Anthropic 正洽談約 170 億美元融資用於購買 NVIDIA 晶片，交易夥伴包括高盛、Apollo 與黑石。此舉可望成為 NVIDIA 5,000 億美元融資平台的首筆交易。",
+    "why": "揭示 AI 實驗室對算力需求的規模，將重塑硬體供應鏈資本結構。",
+    "importance": 5,
+    "source_name": "INSIDE",
+    "source_url": "https://www.inside.com.tw/article/43196-anthropic-17-billion-nvidia-chip-debt-financing",
+    "original_title": "Anthropic 傳籌資 170 億美元買 NVIDIA 晶片，高盛、Apollo、黑石洽談安排融資",
+    "original_lang": "zh",
+    "published_at": "2026-12-17T05:22:00.000Z",
+    "tags": [
+      "AI 融資",
+      "半導體需求"
+    ]
+  },
+  "brief": "三星將德州晶片投資擴充至最高一千三百三十億美元，而美擬規範晶片內建故障機制防走私，凸顯全球晶片供應鏈的動態變化。中央銀行決議升息十二點五基點並同步鬆綁房市管制，以因應經濟情勢維持金融穩定。臺灣生成式 AI 使用率首度突破百分之五十二點四五，數位落差焦點轉為付費能力與人機協作技能。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "三星德州晶片投資擴至 1,330 億美元",
+          "summary": "三星宣布將德州半導體投資額由 370 億美元擴充至最高 1,330 億美元，新增 3 座晶圓廠。其中約 750 億美元專用於 2 奈米先進邏輯晶片與先進封裝，Taylor 首座廠已啟用，量產目標維持在 2027 年。",
+          "why": "反映全球先進製能布局動態，直接影響未來晶片供給與地緣政治風險。",
+          "importance": 5,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43201-samsung-texas-chip-investment-133-billion-three-more-fabs-2nm-taylor-2027-2030",
+          "original_title": "三星德州晶片投資擴大到最高 1,330 億美元，再蓋 3 座 2 奈米廠",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T06:09:00.000Z",
+          "tags": [
+            "半導體擴產",
+            "先進製程"
+          ]
+        },
+        {
+          "title": "Google 推出 Gemini Titanium 資安模型",
+          "summary": "Google 推出資安模型 Gemini Titanium，該模型具備攻擊與防禦雙重能力。經測試，模型可在 48 小時內協助研究員找出逾百個零時差漏洞，目前僅向通過資安審查的機構開放。",
+          "why": "展示 AI 在軟體供應鏈安全防禦上的潛力，可量化縮短漏洞偵測週期。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense",
+          "original_title": "Google 推出 Gemini Titanium 資安模型！48 小時助研究員找出逾百個零時差漏洞",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T06:09:00.000Z",
+          "tags": [
+            "AI 資安",
+            "漏洞挖掘"
+          ]
+        },
+        {
+          "title": "臺灣生成式 AI 使用率首度突破 52%",
+          "summary": "TWNIC 發布 2026 年《臺灣網路報告》，指出成年民眾生成式 AI 使用率升至 52.45%，較前一年度增加 9.26 個百分點。其中每日使用者占比達 23.80%，數位落差重點轉向付費能力與人機協作技能。",
+          "why": "量化本地 AI 普及程度，揭示付費壁壘與技能落差對企業數位策略的影響。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181448",
+          "original_title": "臺灣生成式AI使用率首度突破五成，數位落差延伸至付費與人機協作",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T04:12:14.000Z",
+          "tags": [
+            "數位轉型",
+            "使用率統計"
+          ]
+        },
+        {
+          "title": "Redis 開發環境遭入侵，竊取 CI/CD 憑證",
+          "summary": "Redis 團隊開發環境遭入侵，駭客利用遭盜用的 GitHub 帳號，在 9 個儲存庫植入惡意 GitHub Actions 工作流程。事件企圖竊取 AWS 金鑰、GitHub App 私鑰及 AI 服務 Token 等機密憑證。",
+          "why": "警示開源軟體供應鏈攻擊風險，強化對第三方開發環境資安控管的需求。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181450",
+          "original_title": "Redis工程師GitHub帳號遭盜用，9個儲存庫遭植入竊密工作流程，套件簽章私鑰恐暴露",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T04:12:56.000Z",
+          "tags": [
+            "資安事件",
+            "開發工具"
+          ]
+        },
+        {
+          "title": "美國資料中心天然氣發電計畫大增 76%",
+          "summary": "美國非營利組織 EIP 調查指出，全美資料中心專用天然氣發電計畫已達 130 項，較 4 月底增加 76%。規劃發電容量為 191GW，逾八成計畫採用較低效率的發電技術，以縮短電網接入等待時間。",
+          "why": "反映 AI 運算對電力基礎設施的即時需求，凸顯資料中心擴張與能源結構的矛盾。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181455",
+          "original_title": "研究：美國資料中心專用天然氣發電計畫增76%，逾8成有設備資訊的計畫採用較低效率發電技術",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T06:12:54.000Z",
+          "tags": [
+            "AI 基礎設施",
+            "能源結構"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Mistral 發布 5 Nano 與 Flash 模型",
+          "summary": "Mistral 發布了 Mistral 5 Nano 與 Flash 模型，旨在提供更高效能與成本效益的 AI 解決方案。此發布包含具體的功能更新，並針對實際應用場景進行了優化。",
+          "why": "新的 AI 模型可能提升自動化流程的效率，並降低企業部署成本。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://mistral.ai/news/mistral-5/",
+          "original_title": "Mistral 5 Nano and Flash",
+          "original_lang": "en",
+          "published_at": "2026-12-17T18:33:57.000Z",
+          "tags": [
+            "AI",
+            "模型發布"
+          ]
+        },
+        {
+          "title": "Anthropic 展示 Claude 的推理能力",
+          "summary": "Anthropic 發布了關於 Claude 的「Conjectures」（猜想）頁面，展示了其模型在推理與科學探究方面的能力。此舉旨在展示 AI 在解決複雜問題時的潜在應用。",
+          "why": "展示 AI 在複雜問題解決上的進展，對研究人員評估工具潛力有幫助。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.anthropic.com/conjectures",
+          "original_title": "Claude Conjectures",
+          "original_lang": "en",
+          "published_at": "2026-12-17T17:05:34.000Z",
+          "tags": [
+            "AI",
+            "推理"
+          ]
+        },
+        {
+          "title": "Claude 模型在特定硬體問題上觸發防護",
+          "summary": "用戶報告在使用 Claude 模型時，詢問華為 GPU 與本地模型運行細節時觸發了安全防護機制。該問題因涉及「前沿 AI」而導致模型被切換至較低版本。",
+          "why": "揭示了大型語言模型在處理特定領域技術問題時的安全限制，影響開發者的實際應用。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://news.ycombinator.com/item?id=50933107",
+          "original_title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+          "original_lang": "en",
+          "published_at": "2026-12-17T09:18:12.000Z",
+          "tags": [
+            "AI安全",
+            "硬體"
+          ]
+        },
+        {
+          "title": "PHP 發現命令注入漏洞 CVE-2026-128988",
+          "summary": "發現了 PHP 中的一個安全漏洞 CVE-2026-128988，該漏洞允許通過_legacy charsets_ 繞過 shell 逸出機制，導致命令注入風險。此漏洞影響使用了特定字元集的 PHP 應用程式。",
+          "why": "對於使用 PHP 構建自動化或後端服務的團隊，及時修补此漏洞是防止安全事件的重要步驟。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+          "original_title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+          "original_lang": "en",
+          "published_at": "2026-12-17T14:22:02.000Z",
+          "tags": [
+            "安全",
+            "PHP"
+          ]
+        },
+        {
+          "title": "Rune 棄用 Electron，轉向原生技術",
+          "summary": "Rune 平台宣布棄用 Electron，轉而使用原生技術來構建桌面和網頁應用。此變革旨在提升應用程式的性能與效率。",
+          "why": "反映開發工具領域對更高性能和資源效率的追求，可能影響相關技術棧的選用。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://opencode.ai/changelog/v2.6.0",
+          "original_title": "Goodbye Electron: Native desktop and web on Rune",
+          "original_lang": "en",
+          "published_at": "2026-12-17T15:01:06.000Z",
+          "tags": [
+            "開發工具",
+            "原生應用"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "Merck 與 Moderna mRNA 疫苗對膀胱癌顯現療效",
+          "summary": "Merck 與 Moderna 宣布其 mRNA 癌症疫苗在黑色素瘤三期臨床試驗取得顯著結果後，也對特定膀胱癌形式展現初步療效。該疫苗在中期分析中達到預設門檻，顯示其應用範圍可能擴大至非黑色素瘤領域。",
+          "why": "驗證 mRNA 技術在腫瘤免疫療法の廣泛適用性，對後續新藥研發策略與臨床試驗設計具有關鍵影響。",
+          "importance": 5,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+          "original_title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+          "original_lang": "en",
+          "published_at": "2026-12-17T11:45:00.000Z",
+          "tags": [
+            "mRNA疫苗",
+            "癌症治療",
+            "Merck"
+          ]
+        },
+        {
+          "title": "GSK 斥資 14 億美元收購 Clement 強化呼吸道布局",
+          "summary": "葛蘭素史克（GSK）宣布以最高 14 億美元收購 Clement Therapeutics，獲得呼吸道藥物 CMT-133 的全球權利。此舉旨在強化其在呼吸科領域的研發佈局，應對競品壓力。",
+          "why": "大型製藥業者的合併趨勢顯示呼吸道疾病市場競爭加劇，直接影響同領域新創公司的生存空間與估值標準。",
+          "importance": 4,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/17/biotech-news-gsk-ra-capital-china-newco-bet-on-competing-lung-disease-molecules/",
+          "original_title": "STAT+: GSK, RA Capital’s China ‘NewCo’ bet on competing lung disease molecules",
+          "original_lang": "en",
+          "published_at": "2026-12-17T14:40:01.000Z",
+          "tags": [
+            "GSK",
+            "M&A",
+            "呼吸道疾病"
+          ]
+        },
+        {
+          "title": "研究：Tirzepatide 降低嚴重感染死亡風險 60%",
+          "summary": "《英國醫學期刊》發表研究指出，tirzepatide（市場名猛健樂）不僅具減重功效，還能降低嚴重感染的死亡風險約 60%。此結果挑戰了以往對胰島素促效劑類藥物可能增加感染風險的擔憂。",
+          "why": "重新評估 GLP-1 受體拮抗劑的安全側面，對臨床處方指引與藥物長期使用的風險評估具有重要意義。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/17/study-mounjaro-weight-loss-reduces-infection-death-risk/",
+          "original_title": "熱門減重針「猛健樂」不只能瘦身，研究：嚴重感染死亡風險銳減 60%",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T00:30:17.000Z",
+          "tags": [
+            "減重藥",
+            "tirzepatide",
+            "BMJ"
+          ]
+        },
+        {
+          "title": "FDA 核准諾和諾德首款 amylin 減重藥物",
+          "summary": "諾和諾德（Novo Nordisk）的下一代減重藥物獲得美國 FDA 核准，成為首款針對 amylin 荷爾蒙的肥胖症藥物。該藥物結合多種機制以增強減重效果。",
+          "why": "開創多靶點減重藥物新範式，為臨床提供替代單一 GLP-1 藥物的選擇，改變肥胖症治療標準。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
+          "original_title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+          "original_lang": "en",
+          "published_at": "2026-12-17T22:22:42.000Z",
+          "tags": [
+            "Novo Nordisk",
+            "FDA",
+            "減重藥物"
+          ]
+        },
+        {
+          "title": "Sabi 發布 BrainLLM，以腦電波推斷思維",
+          "summary": "神經科技新創 Sabi 發布 AI 模型 BrainLLM 預覽版，宣稱能從頭皮測得的腦電波訊號推斷使用者的真實想法。此技術利用大語言模型架構處理神經訊號。",
+          "why": "顯示 AI 與神經訊號處理結合的進步，對未來人機互動、無障礙介面及腦科學研究工具開發具參考價值。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/17/sabi-launches-brainllm-an-ai-model-that-decodes-eeg/",
+          "original_title": "新創 Sabi 推出 BrainLLM，號稱可用腦電波推斷使用者真實想法",
+          "original_lang": "zh",
+          "published_at": "2026-12-16T23:20:26.000Z",
+          "tags": [
+            "腦機接口",
+            "AI",
+            "腦電波"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "央行升息12.5基點，同步鬆綁房市管制",
+          "summary": "中央銀行決議升息半碼（12.5個基點），同時大幅鬆綁多項房市管制措施。央行表示，此舉旨在因應國內外經濟情勢變化，維持金融穩定。",
+          "why": "貨幣政策轉向影響資金成本與資產定價，對企業融資策略與整體經濟環境有直接衝擊。",
+          "importance": 5,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612170361.aspx",
+          "original_title": "央行升息半碼、大幅鬆綁房市管制 關鍵問答一次看",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T13:42:56.000Z",
+          "tags": [
+            "央行",
+            "利率",
+            "房市"
+          ]
+        },
+        {
+          "title": "路透：SpaceX與博通開發AI晶片，擬委台積電代工",
+          "summary": "據路透社報導，SpaceX正與博通合作開發專用的AI晶片，並計劃委託台積電代工製造。此舉被視為SpaceX試圖降低對輝達（Nvidia）依賴的策略之一。",
+          "why": "大規模AI基礎建設驅動的自研晶片趨勢，凸顯台積電在先進製程代工領域的不可替代性。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612170026.aspx",
+          "original_title": "路透：SpaceX攜博通研發AI晶片 擬委託台積電代工",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T00:31:51.000Z",
+          "tags": [
+            "AI晶片",
+            "台積電",
+            "SpaceX"
+          ]
+        },
+        {
+          "title": "美商務部長赴參院備詢，聚焦輝達晶片出口紀錄",
+          "summary": "美國商務部長盧特尼克將於今（17）日赴參議院銀行委員會備詢，焦點集中在輝達高階晶片出口管制，並要求提供包含台灣在內10個國家進口紀錄。外界擔憂這將引發對台灣AI供應鏈的大規模審查。",
+          "why": "美國對高階晶片出口的嚴格審查可能直接影響依賴進口硬體進行研發與部署的企業運作。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/840522",
+          "original_title": "美商務部長將赴參議院作證 將聚焦輝達晶片管制議題",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T13:31:00.000Z",
+          "tags": [
+            "輝達",
+            "出口管制",
+            "AI供應鏈"
+          ]
+        },
+        {
+          "title": "美眾院通過「豪豬法案」，第三批F-16V明日抵台",
+          "summary": "美眾議院通過「豪豬法案」，未來台灣可望比照日本、南韓等國享有軍售加速待遇。同時，空軍新購的66架F-16V戰機中，第三批6架預計明（18）日抵台，年底前累計交機數可望達11架。",
+          "why": "國防採購進度與美台軍事合作機制強化，反映地緣政治對區域安全環境的影響。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/840525",
+          "original_title": "我向美新購66架F-16V 預計明天第三批6架抵台",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T12:23:11.000Z",
+          "tags": [
+            "軍購",
+            "F-16V",
+            "台美關係"
+          ]
+        },
+        {
+          "title": "台積電投資226億美元擴產德州，採用2奈米製程",
+          "summary": "台積電證實將投資226億美元在德州興建晶圓廠，計劃採用2奈米製程。加上三星電子擴大布局，德州正成為美國半導體製造的核心區域。",
+          "why": "先進製程生產能力向外擴散，對全球晶片供應韌性與區域供應鏈分佈產生長遠影響。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612170139.aspx",
+          "original_title": "台積電、三星電子齊加碼德州 打造美國半導體製造重鎮",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T05:47:54.000Z",
+          "tags": [
+            "台積電",
+            "半導體",
+            "2奈米"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "TikTok 成癮性設計遭歐盟重罰",
+          "summary": "歐盟執委會對 TikTok 開罰 19.1 億歐元（約新台幣 680 億元），指控其違反數位服務法，未評估成癮性設計對身心健康之影響。調查顯示 15% 的未成年使用者每日使用平台時間超過 4 小時。TikTok 表示將提起上訴，並主張該決定基於政治考量。",
+          "why": "此判例將提高全球科技平台在 UI/UX 設計上之合規門檻，可能迫使其他社群軟體調整互動機制。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612170347.aspx",
+          "original_title": "TikTok忽視成癮性設計危害 遭歐盟重罰680億元",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T12:31:21.000Z",
+          "tags": [
+            "數位監管",
+            "TikTok",
+            "使用者保護"
+          ]
+        },
+        {
+          "title": "美擬規晶片內建故障機制 防走私",
+          "summary": "美國商務部長盧特尼克表示，正在制定規定要求晶片公司在軟體中內建類似 GPS 之機制。一旦晶片進入中國，將自動故障並停止運轉，以堵截走私漏洞。",
+          "why": "此策略將改變晶片物理與韌體設計，對全球半導體供應鏈及硬體開發流程產生實質影響。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612180009.aspx",
+          "original_title": "美商務部長：將發布晶片追蹤新規定 防堵走私中國",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T20:52:07.000Z",
+          "tags": [
+            "晶片出口",
+            "供應鏈安全",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "Newsweek 控告 OpenAI 侵權",
+          "summary": "Newsweek 對 OpenAI 提起版權侵權訴訟，指控其在訓練模型時使用未經授權之內容。OpenAI 面臨來自多家出版商之法律訴訟壓力持續升高。",
+          "why": "判決結果將決定大型語言模型訓練數據之法律界線，影響 AI 產業之開發成本與授權模式。",
+          "importance": 3,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+          "original_title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+          "original_lang": "en",
+          "published_at": "2026-12-17T21:46:18.000Z",
+          "tags": [
+            "版權爭議",
+            "生成式 AI",
+            "OpenAI"
+          ]
+        },
+        {
+          "title": "美國四州針對 AI 巨頭提起訴訟",
+          "summary": "新墨西哥州總檢察長解釋，四個美國州正援引既有法律對先進 AI 風險採取法律行動。此訴訟策略旨在透過現行法架構，針對 AI 技術之潛在危害提出監管要求。",
+          "why": "此法律先例將測試現有法條對 AI 風險之涵蓋範圍，可能影響科技公司的合規成本與產品發布節奏。",
+          "importance": 3,
+          "source_name": "NPR World",
+          "source_url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+          "original_title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+          "original_lang": "en",
+          "published_at": "2026-12-17T09:26:44.000Z",
+          "tags": [
+            "AI 監管",
+            "訴訟策略",
+            "法律發展"
+          ]
+        },
+        {
+          "title": "Meta 和解後推青少年保護功能",
+          "summary": "Meta 與美國多數州達成 180 億美元和解後，推出首波青少年保護措施，包括「停止滑動」提醒與家長掌控動態順序功能。Meta 呼籲其他社交平台跟進類似之安全設定。",
+          "why": "這些功能成為業界新標準，迫使其他社交平台重新設計其介面與使用者互動機制，以降低未成年人依賴性。",
+          "importance": 3,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/c5m2ll9xx4rlo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "Meta支付180億美元和解金後 推出首波青少年保護措施",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T06:45:47.000Z",
+          "tags": [
+            "社群媒體",
+            "青少年保護",
+            "Meta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "曼徹斯特城財務案調查 擁有者面臨被迫出售風險",
+          "summary": "曼徹斯特城因財務不當行為面臨國際足聯紀律審裁處調查，擁有者曼蘇爾謝赫未出現在所謂的『信任圈』名單中。外界關注執法機構是否會強制要求出售該球會，其最終裁決將決定球會未來的所有權歸屬。",
+          "why": "若執法機構強制出售球會，將改變頂級職業體育聯盟的所有權結構與治理標準，對行業合規設定新基準。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Will Sheikh Mansour be forced to sell Man City?",
+          "original_lang": "en",
+          "published_at": "2026-12-17T09:55:54.000Z",
+          "tags": [
+            "曼城",
+            "國際足聯",
+            "體育治理"
+          ]
+        },
+        {
+          "title": "台新戰神林庭謙全能數據 帶隊擊敗特攻奪兩連勝",
+          "summary": "台北台新戰神憑藉林庭謙繳出27分、7籃板、6助攻及麥基28分的表現，以94比83擊敗新北中信特攻。此役幫助台新戰神達成近期兩連勝的目標，展現了球隊在關鍵戰役中的得分效率與防守穩定性。",
+          "why": "展現本土職業籃球聯盟的數據表現與競爭動態，反映台灣職籃體系在球員個人才藝與戰術執行上的發展。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612170373.aspx",
+          "original_title": "TPBL林庭謙繳全能數據 戰神退特攻奪2連勝",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T14:23:22.000Z",
+          "tags": [
+            "TPBL",
+            "台北台新戰神",
+            "職業籃球"
+          ]
+        },
+        {
+          "title": "王齊麟搭檔劉廣珩 衝刺洛杉磯奧運最後一戰",
+          "summary": "兩屆奧運金牌得主王齊麟宣布明年賽季將與劉廣珩搭檔，衝刺洛杉磯奧運積分。他表示這是生涯最後一次挑戰奧運的機會，看好新搭檔的能力並期望把握此次參賽資格。",
+          "why": "涉及台灣頂尖羽球組合的策略調整，影響國家隊在下一屆奧運會的奪牌機會與積分策略。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612170270.aspx",
+          "original_title": "王齊麟期待搭檔劉廣珩 鬆口生涯最後1次拚奧運",
+          "original_lang": "zh",
+          "published_at": "2026-12-17T09:54:36.000Z",
+          "tags": [
+            "羽球",
+            "王齊麟",
+            "洛杉磯奧運"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 3051,
+    "kept": 29,
+    "jev_cost_usd": 0.005292,
+    "llm_cost_usd": 0.0012
+  }
+}
