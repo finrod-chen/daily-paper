@@ -1,0 +1,466 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:41:14.803+08:00",
+  "us_market_date": "2026-12-17",
+  "market_date": "2026-12-17",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/17 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 2,
+    "bear": 0,
+    "neutral": 10
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7196.6,
+      "change_pct": 3.1907,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.256,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Nvidia to 'Gamma': The Forces Driving the S&P 500's 3% Rally",
+          "url": "https://finance.yahoo.com/m/0eb15c44-8d49-3ce2-b754-b5f30d1c903a/nvidia-to-%27gamma%27%3A-the-forces.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.82,
+          "side": "long"
+        },
+        {
+          "title": "Joel Greenblatt Wrote ‘The Little Book That Beats the Market.’ His Firm Runs an S&P 500 ETF That Has Averaged About 13% a Year Since 2020",
+          "url": "https://247wallst.com/investing/etf/2026/12/17/joel-greenblatt-wrote-the-little-book-that-beats-the-market-his-firm-runs-an-sp-500-etf-that-has-averaged-about-13-a-year-since-2020/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.64,
+          "side": "skip"
+        },
+        {
+          "title": "Australian Stock Market Today: ASX Futures Climb On Global Risk Rally And Growth Optimism",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-211005433.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.29,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24420.176,
+      "change_pct": 4.1439,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.153,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "The Nasdaq Is Back in the Green for 2026, but Tech Stocks Are Still 22% Off Their High",
+          "url": "https://247wallst.com/investing/2026/12/17/the-nasdaq-is-back-in-the-green-for-2026-but-tech-stocks-are-still-22-off-their-high/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈",
+          "url": "https://news.cnyes.com/news/id/6697257",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "〈美股早盤〉科技股領軍！那指連兩日反彈 美光財報接棒登場",
+          "url": "https://news.cnyes.com/news/id/6697102",
+          "source": "鉅亨",
+          "score": 0.82,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 48973.79,
+      "change_pct": 2.2067,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.23,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Stocks Surge as AI Optimism Lifts Chipmakers",
+          "url": "https://www.barchart.com/story/news/9332915/stocks-surge-as-ai-optimism-lifts-chipmakers?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.72,
+          "side": "long"
+        },
+        {
+          "title": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further",
+          "url": "https://finance.yahoo.com/markets/stocks/article/nike-posts-weaker-than-expected-q2-earnings-reiterates-outlook-as-stock-sinks-further-214309759.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.65,
+          "side": "skip"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Gain Thursday Afternoon",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-thursday-185434451.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.28,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 10180.034,
+      "change_pct": 8.6458,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.261,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Nvidia Soars 8% as Chip Stocks Rally Before Lutnick Hearing: Trump Reportedly Says Huang Is “Ten Years Ahead”",
+          "url": "https://www.tikr.com/blog/nvidia-soars-8-as-chip-stocks-rally-before-lutnick-hearing-trump-reportedly-says-huang-is-ten-years-ahead?ref=yahoofinance&tlnk=yf-261217-5cj6ghm3&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "Nvidia Eyes Best Day Since Huang's Return Ahead of Micron Earnings",
+          "url": "https://finance.yahoo.com/m/0c3a6ea7-e7cb-3fa4-9cdd-fc45008f5716/nvidia-eyes-best-day-since.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.92,
+          "side": "long"
+        },
+        {
+          "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈",
+          "url": "https://news.cnyes.com/news/id/6697257",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38267.23,
+      "change_pct": 3.8,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.003,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "信「台股5萬點」全壓68張正2！他慘賠近89萬崩潰：被外資割了",
+          "url": "https://tw.news.yahoo.com/%E4%BF%A1-%E5%8F%B0%E8%82%A15%E8%90%AC%E9%BB%9E-%E5%85%A8%E5%A3%9368%E5%BC%B5%E6%AD%A32-%E4%BB%96%E6%85%98%E8%B3%A0%E8%BF%9189%E8%90%AC%E5%B4%A9%E6%BD%B0-%E8%A2%AB%E5%A4%96%E8%B3%87%E5%89%B2%E4%BA%86-192800147.html",
+          "source": "Yahoo奇摩",
+          "score": 0.8,
+          "side": "short"
+        },
+        {
+          "title": "【盤前】輝達飆近12%費半暴漲8.6%！台指夜盤噴1538點 台股拚重返4萬點",
+          "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E9%A3%86%E8%BF%9112-%E8%B2%BB%E5%8D%8A%E6%9A%B4%E6%BC%B28-6-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E5%99%B41538%E9%BB%9E-222900438.html",
+          "source": "Yahoo奇摩",
+          "score": 0.58,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 605.08,
+      "change_pct": 7.12,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.748,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "外資休假內資發力、鎖定被錯殺的超級大黑馬、欣興⊕、啟碁⊕、智邦⊕、佳能⊕",
+          "url": "https://news.cnyes.com/news/id/6696904",
+          "source": "鉅亨",
+          "score": 0.8,
+          "side": "long"
+        },
+        {
+          "title": "場外資金回補做多！情緒修復行情啟動，台股挑戰40000點看「這關鍵訊號」",
+          "url": "https://news.cnyes.com/news/id/6696902",
+          "source": "鉅亨",
+          "score": 0.79,
+          "side": "long"
+        },
+        {
+          "title": "2026前10大熱門股出爐 過半數是半導體族群",
+          "url": "https://news.cnyes.com/news/id/6696277",
+          "source": "鉅亨",
+          "score": 0.72,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1305.1,
+      "change_pct": 3.7,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.47,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股盤後〉台積電領軍科技股上攻 大漲1400點站回3萬8關卡及5日線",
+          "url": "https://news.cnyes.com/news/id/6684692",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "2026前10大熱門股出爐 過半數是半導體族群",
+          "url": "https://news.cnyes.com/news/id/6696277",
+          "source": "鉅亨",
+          "score": 0.85,
+          "side": "long"
+        },
+        {
+          "title": "聯發科傳擬混搭台積CoWoS與英特爾EMIB！Google TPU v10有望率先試水溫",
+          "url": "https://news.cnyes.com/news/id/6696014",
+          "source": "鉅亨",
+          "score": 0.77,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 363.98,
+      "change_pct": 4.45,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.163,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股盤前要聞〉央行兩年半來首度升息半碼、房市管制再鬆綁、鴻海旗下鴻佰驚傳進百片輝達晶片遭竊",
+          "url": "https://news.cnyes.com/news/id/6684814",
+          "source": "鉅亨",
+          "score": 0.89,
+          "side": "long"
+        },
+        {
+          "title": "鴻海子公司爆內鬼！高階輝達AI晶片疑遭走私中國 11人遭聲押禁見",
+          "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E5%AD%90%E5%85%AC%E5%8F%B8%E7%88%86%E5%85%A7%E9%AC%BC-%E9%AB%98%E9%9A%8E%E8%BC%9D%E9%81%94ai%E6%99%B6%E7%89%87%E7%96%91%E9%81%AD%E8%B5%B0%E7%A7%81%E4%B8%AD%E5%9C%8B-11%E4%BA%BA%E9%81%AD%E8%81%B2%E6%8A%BC%E7%A6%81%E8%A6%8B-142300314.html",
+          "source": "Yahoo奇摩",
+          "score": 0.88,
+          "side": "skip"
+        },
+        {
+          "title": "鴻海子公司爆內鬼! 輝達晶片疑遭竊 涉案員工解僱",
+          "url": "https://tw.stock.yahoo.com/news/%E9%B4%BB%E6%B5%B7%E5%AD%90%E5%85%AC%E5%8F%B8%E7%88%86%E5%85%A7%E9%AC%BC-%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E7%96%91%E9%81%AD%E7%AB%8A-%E6%B6%89%E6%A1%88%E5%93%A1%E5%B7%A5%E8%A7%A3%E5%83%B1-152006574.html",
+          "source": "Yahoo奇摩",
+          "score": 0.86,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.105,
+      "change_pct": 0.0033,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.117,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台幣〉量縮貶值2.2分收33.12元 等待央行利率決策",
+          "url": "https://news.cnyes.com/news/id/6696743",
+          "source": "鉅亨",
+          "score": 0.81,
+          "side": "long"
+        },
+        {
+          "title": "美元指數衝106.6 狂飆21個月高點！日元貶破162 日銀升息也擋不住！",
+          "url": "https://news.cnyes.com/news/id/6696105",
+          "source": "鉅亨",
+          "score": 0.38,
+          "side": "long"
+        },
+        {
+          "title": "2000年網路泡沫災難將重演？專家：若AI泡沫明年破 Fed恐被迫由升息轉為緊急降息",
+          "url": "https://news.cnyes.com/news/id/6696638",
+          "source": "鉅亨",
+          "score": 0.34,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2028,
+      "change_pct": -0.8686,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.057,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "37年來最快升息節奏 日本央行擬維持「3個月升息一次」步調",
+          "url": "https://news.cnyes.com/news/id/6696560",
+          "source": "鉅亨",
+          "score": 0.48,
+          "side": "long"
+        },
+        {
+          "title": "日銀利率決議前夕 日元仍徘徊162關卡 日本政府面臨干預兩難",
+          "url": "https://news.cnyes.com/news/id/6696593",
+          "source": "鉅亨",
+          "score": 0.34,
+          "side": "long"
+        },
+        {
+          "title": "美元指數衝106.6 狂飆21個月高點！日元貶破162 日銀升息也擋不住！",
+          "url": "https://news.cnyes.com/news/id/6696105",
+          "source": "鉅亨",
+          "score": 0.34,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9396,
+      "change_pct": 0.1582,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.547,
+      "change_pct": -0.1966,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.002,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "【遠東商銀】ECB及BOE會議前，歐元與英鎊重挫",
+          "url": "https://news.cnyes.com/news/id/6696261",
+          "source": "鉅亨",
+          "score": 0.34,
+          "side": "short"
+        },
+        {
+          "title": "歐洲央行今年第三度升息！利率升至2.75% 明年通膨預測大幅上修至3.1%",
+          "url": "https://news.cnyes.com/news/id/6697245",
+          "source": "鉅亨",
+          "score": 0.3,
+          "side": "skip"
+        },
+        {
+          "title": "英國央行意外不升息！5比4驚險過關 ECB升至2.75%",
+          "url": "https://news.cnyes.com/news/id/6697556",
+          "source": "鉅亨",
+          "score": 0.24,
+          "side": "skip"
+        }
+      ]
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 1040,
+    "long": {
+      "n": 519,
+      "hit": 223,
+      "avg": -0.4391
+    },
+    "short": {
+      "n": 222,
+      "hit": 106,
+      "avg": 0.0318
+    },
+    "skip": {
+      "n": 299,
+      "hit": 28
+    },
+    "base": {
+      "n": 1040,
+      "hit": 496,
+      "avg": -0.0768
+    },
+    "kinds": {
+      "us": {
+        "n": 429,
+        "hit": 147
+      },
+      "index": {
+        "n": 127,
+        "hit": 60
+      },
+      "sector": {
+        "n": 328,
+        "hit": 100
+      },
+      "fx": {
+        "n": 156,
+        "hit": 50
+      }
+    },
+    "tokens": 844066,
+    "usd": 0.0253
+  },
+  "warnings": [
+    "有 3 則新聞 Kairos 沒回應，明天再試"
+  ],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
