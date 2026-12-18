@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T07:01:04.437+08:00",
+  "edition": 40,
+  "headline": {
+    "title": "Anthropic 募資一億美元邀科學家實測 AI 生物發現",
+    "summary": "Anthropic 宣稱其 Claude 代理程式產生了數萬項生物學潛在發現，現正尋求人類科學家驗證這些假設。該公司承諾提供最高一億美元的研究補助，以鼓勵科學界實測並確認 AI 生成的科學預測。",
+    "why": "此舉將大幅加速生物學假說的生成與驗證週期，對生技研發流程的自動化與數據整合具有實質影響。",
+    "importance": 5,
+    "source_name": "The Verge AI",
+    "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+    "original_title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "original_lang": "en",
+    "published_at": "2026-12-18T13:00:03.000Z",
+    "tags": [
+      "生物AI",
+      "科研驗證",
+      "研究資助"
+    ]
+  },
+  "brief": "Anthropic 承諾提供最高一億美元補助，邀請科學家實測其 Claude 代理程式產出的數萬項生物學假說。美國政府同步將 Megaspeed 印尼子公司列入晶片貿易黑名單，以強化打擊輝達晶片走私至中國的行動。華為擬於 2027 年將 AI 晶片出貨量翻倍至 200 萬顆以上，但面臨高頻寬記憶體短缺的瓶頸。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "PHP 與 Node.js 同週爆出高風險重大漏洞",
+          "summary": "PHP 發布關鍵安全更新，修補一個存在超過二十年的 Apache 元件重大漏洞。同時間，Node.js 26 被發現存在導致應用程式當機的重大 JSON 解析漏洞，美國 CISA 亦警告有 22 個漏洞正遭到積極利用。",
+          "why": "依賴這些後端元件的系統需立即評估並更新，以避免面臨遠端攻擊或服務中斷的風險。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181477",
+          "original_title": "【資安日報】12月18日，PHP修補存在逾20年的Apache元件重大漏洞",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T03:12:19.000Z",
+          "tags": [
+            "資安漏洞",
+            "後端框架",
+            "關鍵更新"
+          ]
+        },
+        {
+          "title": "Mistral 推出開放權重模型，單卡即可運算",
+          "summary": "Mistral 於 12 月 17 日推出 Mistral 5 Nano 與 Flash 兩款開放權重模型。官方宣稱總參數 422B 的 Flash 模型效能追平 DeepSeek 最新模型，且 Nano 版本可於單張 NVIDIA Hopper GPU 上執行。",
+          "why": "降低大型模型運算門檻，使團隊能於既有硬體上進行更高效的模型微調與部署測試。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43214-mistral-5-nano-flash-open-weight-deepseek",
+          "original_title": "Mistral 5 開放權重模型登場，稱 422B 的 Flash 追平 DeepSeek 最新模型",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T08:02:00.000Z",
+          "tags": [
+            "開放模型",
+            "邊緣運算",
+            "模型發布"
+          ]
+        },
+        {
+          "title": "1Password 自動填入功能遭駭，無須點擊即洩個資",
+          "summary": "資安研究人員揭露 1Password 瀏覽器延伸套件的自動填入功能存在漏洞，惡意網頁在密碼庫解鎖時可無需點擊即可推算個資。1Password 已修正部分問題，但預設設定下仍可能洩漏電子郵件地址。",
+          "why": "提醒企業與開發者在導入瀏覽器自動化工具時，需重新評估客戶端資安防護標準。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181479",
+          "original_title": "密碼管理工具1Password自動填入功能藏漏洞，惡意網頁無須使用者點擊即可推算個資",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T05:12:45.000Z",
+          "tags": [
+            "資安",
+            "瀏覽器擴充",
+            "資料外洩"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Google 推出新模型 Gemini Helium",
+          "summary": "Google 推出名為 Gemini Helium 的新模型。該模型在 Hacker News 上引發大量討論，顯示其技術規格或效能可能具備顯著進步。",
+          "why": "新模型架構或效能的提升可能直接影響生技領域的數據分析與研發自動化效率。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "original_title": "Gemini Helium",
+          "original_lang": "en",
+          "published_at": "2026-12-18T16:33:12.000Z",
+          "tags": [
+            "AI",
+            "Google",
+            "大模型"
+          ]
+        },
+        {
+          "title": "OpenAI 發布支援全雙工視訊的 GPT-Live-1.2",
+          "summary": "OpenAI 發布 GPT-Live-1.2，支援全雙工（full-duplex）視訊功能。此更新允許模型在接收視訊輸入的同時輸出回應，實現即時互動。",
+          "why": "全雙工視訊功能為即時監控與自動化視圖解場景提供了更強大的 AI 基礎設施。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "original_title": "GPT‑Live‑1.2 with full-duplex video",
+          "original_lang": "en",
+          "published_at": "2026-12-18T16:04:39.000Z",
+          "tags": [
+            "OpenAI",
+            "多模態",
+            "即時互動"
+          ]
+        },
+        {
+          "title": "n8n Agents 新增防護機制提升安全性",
+          "summary": "n8n 更新其 Agents 功能，引入「Guardrails」（防護機制）。該功能旨在解決 AI 模型在執行任務時可能違反安全規則或業務邏輯的問題，提升自動化流程的穩定性與合規性。",
+          "why": "在企業級自動化流程中，可驗證的 AI 行為邊界對於確保研發數據處理的準確性與安全性至關重要。",
+          "importance": 4,
+          "source_name": "n8n Blog",
+          "source_url": "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
+          "original_title": "New in n8n Agents: Guardrails",
+          "original_lang": "en",
+          "published_at": "2026-12-18T16:04:34.000Z",
+          "tags": [
+            "自動化",
+            "n8n",
+            "AI Agent"
+          ]
+        },
+        {
+          "title": "Boston Dynamics 目標將 Atlas 機器人速度提升兩倍",
+          "summary": "Boston Dynamics 宣布將改進其 Atlas 機器人在 Hyundai 喬治亞工廠的表現。目前 Atlas 在零件排序測試中完成率達 98%，但運行速度較慢且仍需人類輔助，目標是實現兩倍的速度提升。",
+          "why": "工業機器人實用性與速度的提升是評估自動化生產線可行性的關鍵指標。",
+          "importance": 3,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+          "original_title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+          "original_lang": "en",
+          "published_at": "2026-12-18T20:44:04.000Z",
+          "tags": [
+            "機器人",
+            "Boston Dynamics",
+            "工業自動化"
+          ]
+        },
+        {
+          "title": "GitHub 說明 Copilot Fusion 模型選擇機制",
+          "summary": "GitHub 發布 Copilot Fusion 的運作機制說明，解答了如何自動選擇模型、微調代碼審查以及管理 AI 成本等問題。此功能旨在優化開發自動化流程中的資源配置。",
+          "why": "理解 AI 開發助手的底層決策邏輯有助於更有效地整合自動化編程工具至研發工作流。",
+          "importance": 3,
+          "source_name": "GitHub Blog",
+          "source_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+          "original_title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "original_lang": "en",
+          "published_at": "2026-12-17T23:34:10.000Z",
+          "tags": [
+            "GitHub",
+            "Copilot",
+            "開發工具"
+          ]
+        },
+        {
+          "title": "Pipedream Workflows 提前關閉引發遷移需求",
+          "summary": "Pipedream Workflows 將於 2026 年 12 月 17 日提前關閉，原計畫於 2027 年 3 月停止服務。用戶需在此期限前匯出工作流並遷移至其他平台，如 Zapier。",
+          "why": "自動化工具的突然停用可能影響現有研發流程的穩定性，需及時評估替代方案。",
+          "importance": 2,
+          "source_name": "Zapier Blog",
+          "source_url": "https://zapier.com/blog/pipedream-workflows",
+          "original_title": "Pipedream Workflows is shut down: How to export workflows and move to Zapier",
+          "original_lang": "en",
+          "published_at": "2026-12-18T05:00:00.000Z",
+          "tags": [
+            "自動化平台",
+            "遷移",
+            "Pipedream"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "Novo Nordisk 新減重藥 Glemway 獲 FDA 核准",
+          "summary": "FDA 於週四核准了 Novo Nordisk 的減重藥物 Glemway。該藥物在與 Zepbound 的直接對決試驗中未見優勢，新華诺選擇以較低價格策略爭取市場份額。",
+          "why": "以價格戰切入市場的策略將直接衝擊現有減重藥物定價體系，影響生物藥品商業化模型。",
+          "importance": 4,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+          "original_title": "Novo to undercut Lilly on price with new obesity drug",
+          "original_lang": "en",
+          "published_at": "2026-12-18T16:53:00.000Z",
+          "tags": [
+            "FDA核准",
+            "減重藥物",
+            "市場策略"
+          ]
+        },
+        {
+          "title": "FDA 提案加速臨床試驗，九家企業參與試辦",
+          "summary": "FDA 官員於週五公布加速臨床試驗的建議法規，並指定九家參與相關試辦計畫的公司。此舉旨在縮短臨床試驗流程。",
+          "why": "加速法規可能改變傳統臨床試驗週期與成本結構，對生物製藥研發流程優化具實質意義。",
+          "importance": 4,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/",
+          "original_title": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+          "original_lang": "en",
+          "published_at": "2026-12-18T17:21:39.000Z",
+          "tags": [
+            "FDA法規",
+            "臨床試驗",
+            "試辦計畫"
+          ]
+        },
+        {
+          "title": "Genmab 三項研究結果或助其營收轉型",
+          "summary": "Genmab 營收主要依賴版稅，近期三項研究結果可能帶來重大轉變。公司正從單純版稅模式轉向臨床價值主導的商業模型。",
+          "why": "展示生技公司如何透過臨床數據轉化商業價值，對評估研發投資報酬率具參考價值。",
+          "importance": 3,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+          "original_title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+          "original_lang": "en",
+          "published_at": "2026-12-18T11:00:00.000Z",
+          "tags": [
+            "生技公司",
+            "營收轉型",
+            "臨床研究"
+          ]
+        },
+        {
+          "title": "事後避孕藥試辦雙軌制，線上取碼指定藥局服用",
+          "summary": "事後避孕藥試辦處方、指示雙軌制，僅開放 Levonorgestrel 1.5 mg。藥廠須申請具附款限制的指示藥許可證，民眾需線上取得 QR 碼至指定藥局服用。",
+          "why": "藥品管制方式的創新調整，影響處方流程與藥事服務模式，對自動化處方系統設計有啟發。",
+          "importance": 3,
+          "source_name": "中央社 生活健康",
+          "source_url": "https://www.cna.com.tw/news/ahel/202612180344.aspx",
+          "original_title": "事後避孕藥試辦雙軌制 線上取碼到指定藥局服用",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T14:56:23.000Z",
+          "tags": [
+            "藥品法規",
+            "事後避孕",
+            "指示藥"
+          ]
+        },
+        {
+          "title": "JAMA 對哈瓦那症候群研究調查表達關注",
+          "summary": "繼 NIH 總監質疑兩項腦損傷研究後，JAMA 對哈瓦那症候群調查出版表達關注聲明。此事涉及數千例病例調查的科學可信度爭議。",
+          "why": "反映頂尖期刊對爭議性科學調查的嚴格審查機制，對研究可信度評估標準具指標意義。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/",
+          "original_title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+          "original_lang": "en",
+          "published_at": "2026-12-18T13:00:55.000Z",
+          "tags": [
+            "科研倫理",
+            "JAMA",
+            "腦損傷研究"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "Anthropic 砸 1 億美元邀請學家驗證 AI 生物假說",
+          "summary": "Anthropic 公布數百項由 AI 模型 Claude 協助提出的生物學假說，並提供總額最高 1 億美元的研究補助。該計畫旨在廣邀科學家協助驗證這些由人工智慧生成的科學假設，以確認其可行性。",
+          "why": "將大型語言模型應用於假說生成，可能顯著縮短生物學研究的探索與驗證週期，改變傳統研發流程。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612180153.aspx",
+          "original_title": "Anthropic提出AI生物學假說 砸1億美元邀科學家驗證",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T06:20:25.000Z",
+          "tags": [
+            "AI 生物學",
+            "科學研究",
+            "Anthropic"
+          ]
+        },
+        {
+          "title": "摩根大通擬明年導入後量子加密應付 AI 威脅",
+          "summary": "摩根大通計畫於 2025 年 7 月前導入後量子加密技術，以應對人工智慧發展帶來的安全威脅。執行長 Jamie Dimon 指出，現有的加密標準在 AI 演算法下正面臨日益嚴重的安全風險。",
+          "why": "大型金融機構提前部署抗 AI 攻擊的加密標準，將影響供應鏈安全架構及企業資安防護的標準制定。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612180192.aspx",
+          "original_title": "路透：摩根大通拚明年7月導入後量子加密技術 因應AI威脅",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T07:50:49.000Z",
+          "tags": [
+            "資安",
+            "後量子加密",
+            "金融機構"
+          ]
+        },
+        {
+          "title": "緯創百億擴建新竹廠 布局全球 AI 產能",
+          "summary": "緯創通過資本支出案，投入 107 億元擴建新竹廠區，以因應次世代 AI 伺服器生產需求。公司同步規劃購入台南廠房，並擴增美國德州、墨西哥及越南的產能布局。",
+          "why": "顯示硬體製造商正通過全球分散產能與本土擴產，以穩定 AI 關鍵基礎設施的供應鏈韌性。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612180291.aspx",
+          "original_title": "緯創砸逾百億擴建新竹廠 布局美墨越產能",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T10:55:23.000Z",
+          "tags": [
+            "製造業",
+            "AI 伺服器",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "央行升息後 國銀存款利率 12/21 起調整",
+          "summary": "中央銀行決議升息 0.125 個百分點，公股銀行存款牌告利率隨之上調。台灣銀行宣布自 12 月 21 日起，足額調升新台幣各天期一般存款及定期存款利率。",
+          "why": "利率調整將影響資金成本與投資回報預期，對資金密集的研發與產業投資決策產生間接影響。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612180298.aspx",
+          "original_title": "央行升息 國銀存款利率12/21起調整",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T11:22:38.000Z",
+          "tags": [
+            "貨幣政策",
+            "利率",
+            "銀行業"
+          ]
+        },
+        {
+          "title": "台灣機器人聯盟成立 會員逾 300 家",
+          "summary": "台灣智慧機器人應用聯盟 (TIRAA) 成立，會員數已超過 300 家。聯盟由華碩共同執行長胡書賓領導，目標是打造全球智慧機器人供應鏈樞紐，並強調針對晶片出口管制的合規性。",
+          "why": "產業組織的形成有助於整合分散的製造資源，提升在自動化硬體與系統整合方面的全球競爭力。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612180302.aspx",
+          "original_title": "台灣機器人聯盟啟動 胡書賓：逾300家會員打造供應鏈樞紐",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T11:27:47.000Z",
+          "tags": [
+            "機器人",
+            "產業聯盟",
+            "供應鏈"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "美國將 Megaspeed 印尼子公司列入晶片貿易黑名單",
+          "summary": "美國政府將新加坡雲端服務商 Megaspeed 的印尼子公司列入貿易黑名單，限制其取得先進美國技術。此舉是美國強化打擊輝達晶片走私至中國行動的一部分。",
+          "why": "顯示先進晶片走私管制擴大至供應鏈夥伴國，影響國際晶片流動與合規風險。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612190006.aspx",
+          "original_title": "輝達晶片走私風波擴大 Megaspeed印尼分支遭美列黑名單",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T20:10:52.000Z",
+          "tags": [
+            "晶片管制",
+            "貿易黑名單"
+          ]
+        },
+        {
+          "title": "華為擬 2027 年 AI 晶片出貨翻倍，HBM 短缺成瓶頸",
+          "summary": "華為計劃在 2027 年將其 AI 晶片出貨量翻倍至 200 萬顆以上。路透社指出，由於先進晶片製造產能有限及高頻寬記憶體（HBM）短缺，該目標實現難度極高。",
+          "why": "反映全球 AI 晶片需求與高頻寬記憶體供應之間的結構性失衡，影響長期研發規劃。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/路透：华为拟明年将ai芯片出货量翻番，存储芯片短缺成瓶颈/a-80262275?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "路透：华为拟明年将AI芯片出货量翻番，存储芯片短缺成瓶颈",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T13:27:00.000Z",
+          "tags": [
+            "AI 晶片",
+            "供應鏈"
+          ]
+        },
+        {
+          "title": "日本修訂安全戰略，大幅增加國防預算",
+          "summary": "日本批准修訂國家安全戰略文件，大幅增加國防開支。新戰略將中國列為「最大戰略挑戰」，並研究引進核動力潛艇。",
+          "why": "日本國防政策轉向更具攻擊性，可能引發亞太地區軍備競賽，影響區域穩定。",
+          "importance": 3,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss",
+          "original_title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
+          "original_lang": "en",
+          "published_at": "2026-12-18T20:47:45.000Z",
+          "tags": [
+            "日本防務",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "北海道外海發生 7.2 級地震，日本呼籲一週警戒",
+          "summary": "日本北海道東方外海發生規模 7.2 地震，最大震度達 5 強。日本氣象廳呼籲相關地區未來一週警戒，預防可能發生更大規模地震。",
+          "why": "高規模地震對東亞供應鏈及物流基礎設施構成潛在風險，需關注後續餘震影響。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612180347.aspx",
+          "original_title": "北海道規模7.2地震 日本呼籲未來1週警戒",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T15:44:32.000Z",
+          "tags": [
+            "自然災害",
+            "日本"
+          ]
+        },
+        {
+          "title": "鴻海廠傳竊取近百顆 NVIDIA 晶片，疑流向中國",
+          "summary": "鴻海表示正配合調查旗下工廠發生的晶片疑似失竊案。據報道，近百顆 NVIDIA 高階晶片疑遭內部人員竊取，並可能流向香港及中國大陸。",
+          "why": "顯示先進晶片流出管道從跨國走私延伸至內部洩密，強化晶片管制的偵查重點。",
+          "importance": 2,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/鸿海旗下工厂传-芯片失窃-近百颗英伟达芯片疑流向中国/a-80262741?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "鸿海旗下工厂传“芯片失窃” 近百颗英伟达芯片疑流向中国",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T13:59:00.000Z",
+          "tags": [
+            "晶片走私",
+            "資安"
+          ]
+        },
+        {
+          "title": "美國人口成長率創紀錄新低，遷出首次超遷入",
+          "summary": "美國人口普查局數據顯示，美國人口成長率創下有紀錄以來最低。在打擊移民的期間，出境人數首次超過入境人數。",
+          "why": "人口結構變化將長期影響美國勞動力供給、消費市場規模及科技人才競爭。",
+          "importance": 2,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T13:06:20.000Z",
+          "tags": [
+            "美國人口",
+            "移民"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "Netflix 取得兩屆世足美國轉播權 觀眾收看恐得付費",
+          "summary": "Netflix 取得 2030 與 2034 年男足世界盃在美國的轉播權，協議金額據報導最高達 40 億美元。此舉將使美國成為首個所有世足賽事皆需付費收視的國家。",
+          "why": "大型體育賽事轉播權轉移至流媒體平台，重新定義了體育內容的商業模型與用戶付費習慣。",
+          "importance": 5,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612180289.aspx",
+          "original_title": "Netflix取得未來兩屆世足美國轉播權 觀眾收看恐得付費",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T10:39:19.000Z",
+          "tags": [
+            "Netflix",
+            "世界盃",
+            "流媒體"
+          ]
+        },
+        {
+          "title": "中職火球男單季增 13 人 桃猿擁 9 人居首",
+          "summary": "中華職棒今年呈現「投高打低」趨勢，本土投手單季球速達標的火球男人數大增 13 人。樂天桃猿擁有 9 人居首，中信兄弟增加 5 人成長幅度最大。",
+          "why": "量化數據顯示投手投球速度提升對聯賽攻防節奏產生顯著影響，是職業運動數據驅動決策的典型範例。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612180301.aspx",
+          "original_title": "中職火球男單季增13人 兄弟多5人成長最多、桃猿擁9人居首",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T11:27:45.000Z",
+          "tags": [
+            "中職",
+            "投手",
+            "數據分析"
+          ]
+        },
+        {
+          "title": "新北 U18 林亞倫飆 151 公里 藍隊晉冠軍戰",
+          "summary": "新北富邦 U18 棒球賽中，藍隊投手林亞倫飆出 151 公里速球，先發 6 局僅失 1 分。藍隊以此表現以 11 比 1 勝出，晉級冠軍戰挑戰 9 連霸。",
+          "why": "年輕投手的極限數據表現，為職業球隊青訓選才與投球生物力學研究提供具體參照基準。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612180278.aspx",
+          "original_title": "新北U18林亞倫先發飆151公里 藍隊晉冠軍戰拚9連霸",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T10:05:55.000Z",
+          "tags": [
+            "棒球",
+            "青訓",
+            "投球速度"
+          ]
+        },
+        {
+          "title": "台北馬拉松 12/20 開跑 國際跑者人數創新高",
+          "summary": "2026 台北馬拉松獲世界田徑總會金標籤認證，於 12 月 20 日開跑。本屆共有 5,309 名國際跑者報名參賽，人數創賽史新高。",
+          "why": "國際參賽者人數創紀錄顯示賽事品牌能見度提升，反映體育賽事對城市國際交流與旅遊帶動的具體效益。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612180250.aspx",
+          "original_title": "台北馬拉松12/20清晨開跑 國際跑者人數創新高",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T09:28:55.000Z",
+          "tags": [
+            "馬拉松",
+            "國際賽事",
+            "體育行銷"
+          ]
+        },
+        {
+          "title": "中國 GT 撞車起火調查 承辦方未依規消防演練",
+          "summary": "2026 中國超級跑車錦標賽上海站撞車起火事故調查結果出爐。調查指出事故主因是承辦單位未按規定在賽前進行消防安全演練。",
+          "why": "事件凸顯大型體育賽事中安全標準與法規執行的重要性，對業界制定安全合規流程具有警示作用。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/acn/202612180305.aspx",
+          "original_title": "中國GT賽車碰撞起火調查 承辦單位未依規消防演練",
+          "original_lang": "zh",
+          "published_at": "2026-12-18T11:30:53.000Z",
+          "tags": [
+            "賽車",
+            "安全",
+            "事故調查"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2209,
+    "kept": 31,
+    "jev_cost_usd": 0.005313,
+    "llm_cost_usd": 0.00124
+  }
+}
