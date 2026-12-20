@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:01:03.558+08:00",
+  "edition": 42,
+  "headline": {
+    "title": "台股逼近5萬點後急殺 創史上最大漲跌點紀錄",
+    "summary": "2026年台股受AI投資情緒驅動，指數一度逼近5萬點大關，年漲幅超7成；隨後因市場疑慮急劇回檔逾2成，並連創史上單日最大漲跌點紀錄，18日收在38437點。",
+    "why": "劇烈的市場波動直接影響科技產業供應鏈的資金鏈與估值模型，為資本配置與風險管理帶來極大不確定性。",
+    "importance": 5,
+    "source_name": "中央社 財經",
+    "source_url": "https://www.cna.com.tw/news/afe/202612200070.aspx",
+    "original_title": "台股今年狂飆逼近5萬點大關後急殺 史上最大漲跌點紀錄接連改寫",
+    "original_lang": "zh",
+    "published_at": "2026-12-20T05:45:14.000Z",
+    "tags": [
+      "台股",
+      "AI投資",
+      "金融市場"
+    ]
+  },
+  "brief": "台股受AI投資情緒驅動逼近五萬點後，因市場疑慮與輝達晶片走私黑名單事件而急劇回檔，創下史上單日最大漲跌點紀錄。美國參議院通過強化晶片出口管制的法案，並罕見將多個台灣實體納入新增的管制清單，顯示美中貿易緊張關係升溫。DeepSeek開源專為AI工作負載設計的分散式檔案系統，以高吞吐量與低延遲特性優化向量資料庫與訓練資料存取。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "OpenAI 聲稱解決數學千禧年獎難題",
+          "summary": "OpenAI 聲稱解決了一個困擾頂級數學家數十年的千禧年獎難題。若獲驗證，這將是對 AI 在數學領域能力的又一次重大推進。",
+          "why": "若驗證屬實，將顯著提升 AI 在複雜數學推理方面的可信度，可能影響相關學術驗證標準。",
+          "importance": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "original_title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "original_lang": "en",
+          "published_at": "2026-12-20T11:59:15.000Z",
+          "tags": [
+            "OpenAI",
+            "數學",
+            "研究"
+          ]
+        },
+        {
+          "title": "美參院通過新芯片出口管制法案",
+          "summary": "美國參議院通過新的芯片出口管制法案。眾議院預計將於周一處理該法案。",
+          "why": "進一步強化美國對關鍵半導體技術的控制，將對全球供應鏈與合規成本產生實質影響。",
+          "importance": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "original_title": "US Senate passes new chip export controls",
+          "original_lang": "en",
+          "published_at": "2026-12-20T21:05:06.000Z",
+          "tags": [
+            "芯片",
+            "出口管制",
+            "政策"
+          ]
+        },
+        {
+          "title": "Datasette Lite 發布 Web 元件 npm 套件",
+          "summary": "Simon Willison 發布了 datasette-lite npm 套件，將 Datasette Lite 轉變為可重用的 Web 元件。開發者可透過 npm 或 CDN 直接載入此元件，簡化了自我主機部署流程。",
+          "why": "降低了在網站中嵌入本地數據探索工具的技術門檻，提升開發便利性。",
+          "importance": 2,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+          "original_title": "The Web Component (Datasette Advent Day 20)",
+          "original_lang": "en",
+          "published_at": "2026-12-20T22:50:17.000Z",
+          "tags": [
+            "Datasette",
+            "Web元件",
+            "開源"
+          ]
+        },
+        {
+          "title": "Datasette 網站構建細節與架構模式",
+          "summary": "Simon Willison 展示了 datasette.io 與其聖誕日历的構建方式。該系統利用 MacWhisper 和 Claude Code 處理視頻轉錄，並採用「烘焙數據」架構模式。",
+          "why": "提供了小型數據應用的實際工程實踐範例，對關注自動化與工具鏈整合者有參考價值。",
+          "importance": 1,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "original_title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "original_lang": "en",
+          "published_at": "2026-12-19T23:56:01.000Z",
+          "tags": [
+            "Datasette",
+            "架構",
+            "工具"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "DeepSeek 開源高效能分散式檔案系統 3FS",
+          "summary": "DeepSeek 開源高效能分散式檔案系統 3FS，專為 AI 工作負載設計。該系統針對向量資料庫與訓練資料存取進行優化，強調高吞吐量與低延遲。此項目目前已在 GitHub 上開源，社群討論熱烈。",
+          "why": "提供開源且針對 AI 優化的底層儲存架構，可能降低大規模模型訓練與推理的資料存取成本與複雜度。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://github.com/deepseek-ai/3fs",
+          "original_title": "3FS: High Performance Distributed Filesystem",
+          "original_lang": "en",
+          "published_at": "2026-12-20T18:22:56.000Z",
+          "tags": [
+            "DeepSeek",
+            "分散式檔案系統",
+            "AI基礎設施"
+          ]
+        },
+        {
+          "title": "TypeScript 推出新的 Content Mapper API",
+          "summary": "TypeScript 社群發布新的 Content Mapper API，允許開發者以函數方式轉換 JSON Schema 或特定資料結構為 TypeScript 型別。此 API 旨在簡化前端與後端資料型態定義，並提升型別推導的精準度。",
+          "why": "提供標準化機制將外部資料格式映射為靜態型別，增強前端開發時的型別安全性與維護性。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "original_title": "TypeScript's new Content Mapper API is a big deal",
+          "original_lang": "en",
+          "published_at": "2026-12-20T07:48:49.000Z",
+          "tags": [
+            "TypeScript",
+            "API",
+            "開發工具"
+          ]
+        },
+        {
+          "title": "開源工具協助網站阻擋 Anthropic AI 爬蟲",
+          "summary": "開發者發布開源專案 Robotic，提供簡單方法讓網站管理員阻擋 Anthropic（Claude）的爬蟲流量。該工具透過修改 robots.txt 或 HTTP 標頭，明確指示 AI 訓練爬蟲不得抓取特定網頁內容。",
+          "why": "賦予網站擁有者更多控制權，決定其內容是否被用於大型語言模型的訓練，反映 AI 資料授權趨勢的轉變。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://github.com/LEXUGE/robotic",
+          "original_title": "Block Anthropic traffic from your websites",
+          "original_lang": "en",
+          "published_at": "2026-12-20T12:37:23.000Z",
+          "tags": [
+            "AI爬蟲",
+            "隱私",
+            "開源工具"
+          ]
+        },
+        {
+          "title": "Cloudflare 加強對反指紋識別工具的封鎖",
+          "summary": "Cloudflare 檢測到部分使用者嘗試透過修改瀏覽器指紋來規避其安全措施時，會觸發更嚴格的驗證流程。這代表針對匿名化瀏覽行為的反制策略正在升級。",
+          "why": "顯示邊緣運算供應商在平衡隱私需求與防惡意流量之間的技術策略持續演進，影響隱私瀏覽器使用者體驗。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+          "original_title": "Cloudflare blocks users who try to avoid being fingerprinted",
+          "original_lang": "en",
+          "published_at": "2026-12-20T11:13:15.000Z",
+          "tags": [
+            "Cloudflare",
+            "資安",
+            "隱私"
+          ]
+        },
+        {
+          "title": "開發者公開蒐集 Gemini 即時對話標題",
+          "summary": "一名開發者撰寫工具，從公開介面取得 Google Gemini 使用者的即時對話標題串流。此數據未經同意即被公開蒐集，引發關於 AI 服務隱私邊界的討論。",
+          "why": "揭示 AI 聊天平台在資料隔離與隱私預設值上的潛在漏洞，凸顯用戶對個人對話內容被追蹤的風險。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "original_title": "I got a live feed of everyone's Gemini chat titles",
+          "original_lang": "en",
+          "published_at": "2026-12-20T19:52:05.000Z",
+          "tags": [
+            "Gemini",
+            "隱私",
+            "數據洩漏"
+          ]
+        },
+        {
+          "title": "n8n-xray 工具支援自動化流程語意差異分析",
+          "summary": "開發者發布 n8n-xray 工具，用於 n8n 自動化流程的語意差異比較、靜態程式碼檢查及離線重放測試。該工具旨在提升 n8n 工作流的可維護性與除錯效率。",
+          "why": "為低代碼自動化平台提供更接近傳統軟體工程的版本控制與測試功能，適合需要嚴謹管理複雜流程的團隊。",
+          "importance": 2,
+          "source_name": "Hacker News n8n",
+          "source_url": "https://github.com/zzgtylor/n8n-xray",
+          "original_title": "Show HN: N8n-xray – semantic diffs, linting, and offline replay for n8n",
+          "original_lang": "en",
+          "published_at": "2026-12-20T01:51:48.000Z",
+          "tags": [
+            "n8n",
+            "自動化",
+            "DevOps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "美國參院通過醫療法案並確認官員",
+          "summary": "美國參議院周日通過一攬子重大醫療法案，包含多項健康政策調整，並確認總統川普提名的健康部相關官員及美國醫師總長人選。此舉將重塑美國醫療監管與執行情景，直接影響生技產業的市場准入與合規要求。",
+          "why": "新政策與關鍵官員到位將決定美國生技產業未來的監管節奏與執行標準。",
+          "importance": 4,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
+          "original_title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+          "original_lang": "en",
+          "published_at": "2026-12-20T19:56:40.000Z",
+          "tags": [
+            "美國監管",
+            "醫療政策",
+            "政治"
+          ]
+        },
+        {
+          "title": "Sandoz提交Trastuzumab生物相似藥申覆",
+          "summary": "台康生技宣布其授權夥伴Sandoz向美國FDA提交生物相似藥EG12014 (trastuzumab biosimilar) 150毫克凍晶注射劑的藥證申覆審查。此動作針對先前拒絕通知提出重新審查，顯示該生物相似藥市場進入的關鍵法律程序正在推進中。",
+          "why": "生物相似藥的市場進入與競爭格局將直接影響原研藥及仿製藥企業的營收預期。",
+          "importance": 3,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/%E5%8F%B0%E5%BA%B7%E7%94%9F%E6%8A%80-6589-%E6%9C%AC%E5%85%AC%E5%8F%B8%E6%8E%88%E6%AC%8A%E5%A4%A5%E4%BC%B4sandoz%E5%90%91%E7%BE%8E%E5%9C%8Bfda%E6%8F%90%E4%BA%A4%E7%94%9F%E7%89%A9%E7%9B%B8/",
+          "original_title": "台康生技 (6589) 本公司授權夥伴Sandoz向美國FDA提交生物相似藥EG12014 (trastuzumab biosimilar)150毫克凍晶注射劑藥證申覆審查",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T13:12:15.000Z",
+          "tags": [
+            "生物相似藥",
+            "FDA",
+            "Sandoz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "美列台長頴貿易黑名單 涉輝達晶片走私網絡",
+          "summary": "美國商務部將台灣長頴國際貿易列入貿易黑名單，美媒指其為輝達晶片走私網絡核心；AIT官員曾於數月前透過外交電文向美方發出警訊。",
+          "why": "強化晶片出口管制的執法行動，可能進一步收緊全球半導體供應鏈合規門檻，影響相關跨境技術交流。",
+          "importance": 5,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612200141.aspx",
+          "original_title": "美政府將台企長頴列黑名單 美媒：AIT數月前曾示警",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T11:31:52.000Z",
+          "tags": [
+            "晶片管制",
+            "美台關係",
+            "供應鏈安全"
+          ]
+        },
+        {
+          "title": "OpenAI信用度受議 放款機構提更嚴苛融資條件",
+          "summary": "英國金融時報報導，放款機構因擔憂OpenAI信用度，開始縮短貸款融資合約期限並提出更嚴苛條件；市場正重新評估該AI巨頭的財務結構。",
+          "why": "核心AI研發廠商的融資條件惡化，顯示資本市場對高燒AI投資的審慎態度，可能影響產業界的長期研發資金穩定性。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612200154.aspx",
+          "original_title": "金融時報：OpenAI信用度面臨考驗 放款機構提更嚴苛條件",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T13:38:26.000Z",
+          "tags": [
+            "OpenAI",
+            "企業融資",
+            "AI產業"
+          ]
+        },
+        {
+          "title": "國泰世華遭外部異常登入 暫關部分身分驗證功能",
+          "summary": "國泰世華銀行證實其網路銀行與智能助理服務遭外部異常登入，目前暫關部分身分驗證功能；專家研判駭客可能正透過應用程式介面（API）掃描測試系統漏洞。",
+          "why": "智能助理等AI服務介面成為資安漏洞掃描目標，突顯AI整合業務中資安防護與漏洞管理的重要性。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/840792",
+          "original_title": "國泰世華證實遭外部攻擊 暫時關閉部分身分驗證功能",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T11:58:30.000Z",
+          "tags": [
+            "資安攻擊",
+            "金融科技",
+            "銀行安全"
+          ]
+        },
+        {
+          "title": "立院通過普發1萬先動支案 央行升息半碼",
+          "summary": "立法院通過普發1萬元的先動支案，並同步通過央行升息半碼的決議；此外，緊急事後避孕藥擬採雙軌制導入，中信金併購安泰銀行等議題也在一週內密集討論。",
+          "why": "貨幣政策的轉向與現金紅利發放，將直接影響市場流動性預期與消費指數，是經濟預測的關鍵參數。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/840790",
+          "original_title": "一週大事／通過普發1萬先動支 央行升息半碼（2026.12.14-12.20）",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T08:29:04.000Z",
+          "tags": [
+            "货币政策",
+            "公共政策",
+            "金融併購"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "美參院通過晶片出口管制法案",
+          "summary": "美國參议院通過三項旨在加強晶片出口管制的法案，眾议院預計於21日表決。在輝達醜聞發生後，此舉可能導致中國報復，使美中貿易緊張關係升溫。",
+          "why": "加強晶片管制將影響全球半導體供應鏈，並可能引發中國的反制措施。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612210002.aspx",
+          "original_title": "美參院通過晶片出口管制法案 眾院料於21日表決",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T17:30:03.000Z",
+          "tags": [
+            "晶片管制",
+            "貿易",
+            "美國"
+          ]
+        },
+        {
+          "title": "美擴大出口管制清單，台灣實體罕見入列",
+          "summary": "美國商務部於12月18日在出口管制清單上新增47個企業及個人，其中多個台灣實體罕見地被列入。",
+          "why": "台灣的科技企業納入美國管制清單，可能影響其業務運營及與美國的貿易關係。",
+          "importance": 4,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "美國擴大出口管制清單 台灣實體罕見入列",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T08:14:52.000Z",
+          "tags": [
+            "出口管制",
+            "美國",
+            "台灣"
+          ]
+        },
+        {
+          "title": "中國高校推「官方翻牆」通道，限白名單網站",
+          "summary": "中國正在全國高校推廣「國際學術資源訪問通道」，允許師生在實名認證後訪問谷歌學術等白名單網站。同時，多地高校仍在嚴查私自翻牆行為。",
+          "why": "學術研究人員可通過官方通道獲取國際資源，但仍受限於白名單及監控，影響研究自由度。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/防火墙开了扇窗？中国近千所高校推-官方翻墙-通道/a-80267537?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "防火墙开了扇窗？中国近千所高校推“官方翻墙”通道",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T10:20:00.000Z",
+          "tags": [
+            "中國",
+            "學術",
+            "網路管控"
+          ]
+        },
+        {
+          "title": "中國AI泡沫是否將破裂？低成本策略受審視",
+          "summary": "中國上半年人工智慧領域投入巨資但回報不足，同時面臨美國衝擊。北京推行「低成本」AI戰略，但其成效與風險成為關注焦點。",
+          "why": "中國AI產業的發展方向與成本策略將影響全球人工智慧市場的競爭格局。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/上半年飙涨-下半年暴跌：中国ai泡沫已濒临破裂？/a-80256758?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "上半年飙涨 下半年暴跌：中国AI泡沫已濒临破裂？",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T08:17:00.000Z",
+          "tags": [
+            "中國",
+            "AI",
+            "產業"
+          ]
+        },
+        {
+          "title": "印度欲借稀土優勢擺脫對中國依賴",
+          "summary": "印度擁有豐富的稀土礦產資源，但缺乏像中國那樣的加工能力。新德里正積極開發本國資源，並尋求與外國建立合作夥伴關係。",
+          "why": "印度在稀土加工與供應鏈上的進展，將影響全球關鍵礦產的地緣政治與市場分布。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/印度希望借稀土矿藏优势-摆脱依赖中国/a-80256772?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "印度希望借稀土矿藏优势 摆脱依赖中国",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T08:17:00.000Z",
+          "tags": [
+            "印度",
+            "稀土",
+            "資源"
+          ]
+        },
+        {
+          "title": "澳洲內政部門再遭網路攻擊",
+          "summary": "澳洲內政部遭受最新一輪網路攻擊，近幾周多所機構受到影響。",
+          "why": "政府機構的資安事件提醒企業與政府需強化防護，避免數據洩露與服務中斷。",
+          "importance": 2,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+          "original_lang": "en",
+          "published_at": "2026-12-20T05:26:43.000Z",
+          "tags": [
+            "澳洲",
+            "資安",
+            "網路攻擊"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "Ipswich主帥O'Neil遭解僱",
+          "summary": "Brighton以4比0大勝Ipswich，Diego Gomez攻入兩球。此役後Ipswich創下十場未勝紀錄，主帥Gary O'Neil被解僱，而Brighton在聖誕節前坐穩英超第三。",
+          "why": "英超球隊賽季中途換帥反映競爭壓力，對戰績與球隊稳定性產生即時影響。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
+          "original_title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
+          "original_lang": "en",
+          "published_at": "2026-12-20T20:02:26.000Z",
+          "tags": [
+            "英超",
+            "Ipswich",
+            "Brighton"
+          ]
+        },
+        {
+          "title": "Arsenal奪勝領先6分，Man Utd墊底",
+          "summary": "Arsenal以3比2擊敗Manchester United，擴大積分差距至6分。Man Utd在聖誕節期間墊底英超聯賽，Mauricio Pochettino未能帶領球隊取得勝利。",
+          "why": "積分榜變化影響球隊後續戰略調整與季前賽程壓力，對賽季結局有關鍵影響。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+          "original_title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+          "original_lang": "en",
+          "published_at": "2026-12-20T20:03:21.000Z",
+          "tags": [
+            "英超",
+            "Arsenal",
+            "Man Utd"
+          ]
+        },
+        {
+          "title": "PLG勇士開季7連勝破隊史紀錄",
+          "summary": "PLG車侑城締造新秀最速百分紀錄，台北富邦勇士開季豪取7連勝打破隊史紀錄。洋將克羅馬攻下26分，終場以101比92擊敗台鋼獵鷹。",
+          "why": "新秀紀錄與連勝突破對聯賽關注度與球員個人發展產生正向推動。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612200148.aspx",
+          "original_title": "PLG車侑城創新秀最速百分 勇士開季7連勝破隊史",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T12:40:08.000Z",
+          "tags": [
+            "PLG",
+            "車侑城",
+            "富邦勇士"
+          ]
+        },
+        {
+          "title": "TPBL雲豹逆轉戰神止5連敗",
+          "summary": "TPB高錦瑋第4節獨攬17分、全場轟30分，率桃園台啤永豐雲豹以117比113逆轉台北台新戰神。雲豹藉此中斷近期5連敗低潮。",
+          "why": "連敗止住對球隊士氣與季後賽積分競爭產生實質影響。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612200143.aspx",
+          "original_title": "TPBL高錦瑋決勝節獨攬17分 雲豹逆轉戰神止5連敗",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T12:11:57.000Z",
+          "tags": [
+            "TPBL",
+            "高錦瑋",
+            "永豐雲豹"
+          ]
+        },
+        {
+          "title": "HBL能仁家商闖8強",
+          "summary": "HBL傳統勁旅能仁家商靠主力謝瑋恩轟33分、20籃板，在外卡賽以80比77擊敗高苑工商，攜手三重商工搭上8強末班車。",
+          "why": "外卡賽晉級對高中球隊後續賽事機會與曝光度產生直接影響。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612200083.aspx",
+          "original_title": "HBL謝瑋恩雙20率能仁闖8強 重商搭晉級末班車",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T07:01:45.000Z",
+          "tags": [
+            "HBL",
+            "能仁家商",
+            "謝瑋恩"
+          ]
+        },
+        {
+          "title": "陳芳翊奪亞青射箭賽複合弓金牌",
+          "summary": "阿聯酋舉行的亞洲青年射箭錦標賽，陳芳翊以125比118擊敗印度女將，摘下複合弓U21女子組金牌。這是她個人賽事中的首面金牌。",
+          "why": "金牌紀錄對運動員國際排名與後續賽事資歷產生長期影響。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612200166.aspx",
+          "original_title": "亞青暨亞青少射箭賽 陳芳翊奪複合弓U21女子組金牌",
+          "original_lang": "zh",
+          "published_at": "2026-12-20T15:22:55.000Z",
+          "tags": [
+            "射箭",
+            "陳芳翊",
+            "亞錦賽"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2300,
+    "kept": 29,
+    "jev_cost_usd": 0.003608,
+    "llm_cost_usd": 0.00102
+  }
+}
