@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T06:41:06.898+08:00",
+  "us_market_date": "2026-12-18",
+  "market_date": "2026-12-18",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/18 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 2,
+    "bear": 1,
+    "neutral": 9
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change_pct": 1.4553,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.424,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now.",
+          "url": "https://www.fool.com/investing/2026/12/20/these-are-the-top-10-largest-stocks-in-the-s-and-p-500-index-here-are-the-2-to-buy-right-now/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.92,
+          "side": "skip"
+        },
+        {
+          "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+          "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.85,
+          "side": "long"
+        },
+        {
+          "title": "華爾街舊交易法則集體挫敗？逢低買進、追科技股、黃金、美債避險皆失靈",
+          "url": "https://news.cnyes.com/news/id/6699546",
+          "source": "鉅亨",
+          "score": 0.77,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24888.18,
+      "change_pct": 1.9164,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.074,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
+          "url": "https://www.tikr.com/blog/tesla-just-gained-13-in-a-week-on-self-driving-wins-in-europe-and-south-america-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261220-8f555763&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.64,
+          "side": "short"
+        },
+        {
+          "title": "Is LIS Technologies (LIS) Fully Priced On Its IPO And Nasdaq Composite Addition?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/lis-technologies-lis-fully-priced-051504594.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.58,
+          "side": "skip"
+        },
+        {
+          "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210801093.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.3,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 49574.63,
+      "change_pct": 1.2269,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.218,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-due-after.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.71,
+          "side": "long"
+        },
+        {
+          "title": "Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.",
+          "url": "https://www.fool.com/investing/2026/12/20/prediction-nike-will-get-removed-from-the-dow-in-2027-here-are-3-stocks-that-could-replace-it/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.65,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 10194.412,
+      "change_pct": 0.1413,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.196,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
+          "url": "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.97,
+          "side": "long"
+        },
+        {
+          "title": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
+          "url": "https://www.tikr.com/blog/chip-stocks-squeeze-smacks-of-a-bear-market-rally-per-goldmans-trading-desk-so-where-does-that-leave-nvidia?ref=yahoofinance&tlnk=yf-261220-6qh9qw52&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.92,
+          "side": "short"
+        },
+        {
+          "title": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts.",
+          "url": "https://www.fool.com/investing/2026/12/19/semiconductor-stocks-are-historically-cheap-here-are-the-top-5-to-buy-for-2027-according-to-select-wall-street-analysts/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.91,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38437.38,
+      "change_pct": 0.44,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.407,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底",
+          "url": "https://news.cnyes.com/news/id/6699868",
+          "source": "鉅亨",
+          "score": 0.96,
+          "side": "skip"
+        },
+        {
+          "title": "台股多空對決台指期先飆8百點！但法人態度審慎、中性看短期強彈",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%9A%E7%A9%BA%E5%B0%8D%E6%B1%BA%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%85%88%E9%A3%868%E7%99%BE%E9%BB%9E-%E4%BD%86%E6%B3%95%E4%BA%BA%E6%85%8B%E5%BA%A6%E5%AF%A9%E6%85%8E-%E4%B8%AD%E6%80%A7%E7%9C%8B%E7%9F%AD%E6%9C%9F%E5%BC%B7%E5%BD%88-163045105.html",
+          "source": "Yahoo奇摩",
+          "score": 0.9,
+          "side": "skip"
+        },
+        {
+          "title": "科技股領軍反攻 台股拚4萬點",
+          "url": "https://tw.news.yahoo.com/%E7%A7%91%E6%8A%80%E8%82%A1%E9%A0%98%E8%BB%8D%E5%8F%8D%E6%94%BB-%E5%8F%B0%E8%82%A1%E6%8B%9A4%E8%90%AC%E9%BB%9E-201000305.html",
+          "source": "Yahoo奇摩",
+          "score": 0.87,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 592.79,
+      "change_pct": -2.03,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1317.88,
+      "change_pct": 0.98,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.355,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "盧特尼克喊「台灣出事美國就麻煩大了」！郭正亮揭背後盤算：目標就是台積電",
+          "url": "https://tw.news.yahoo.com/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E5%96%8A-%E5%8F%B0%E7%81%A3%E5%87%BA%E4%BA%8B%E7%BE%8E%E5%9C%8B%E5%B0%B1%E9%BA%BB%E7%85%A9%E5%A4%A7%E4%BA%86-%E9%83%AD%E6%AD%A3%E4%BA%AE%E6%8F%AD%E8%83%8C%E5%BE%8C%E7%9B%A4%E7%AE%97-%E7%9B%AE%E6%A8%99%E5%B0%B1%E6%98%AF%E5%8F%B0%E7%A9%8D%E9%9B%BB-143000608.html",
+          "source": "Yahoo奇摩",
+          "score": 0.87,
+          "side": "long"
+        },
+        {
+          "title": "台積電還好嗎？小摩2年首砍CoWoS需求預測 輝達2028年降幅最大",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%82%84%E5%A5%BD%E5%97%8E-%E5%B0%8F%E6%91%A92%E5%B9%B4%E9%A6%96%E7%A0%8Dcowos%E9%9C%80%E6%B1%82%E9%A0%90%E6%B8%AC-%E8%BC%9D%E9%81%942028%E5%B9%B4%E9%99%8D%E5%B9%85%E6%9C%80%E5%A4%A7-135100890.html",
+          "source": "Yahoo奇摩",
+          "score": 0.85,
+          "side": "short"
+        },
+        {
+          "title": "Rubin晶片放量延後、Google TPU受限！小摩首度下修CoWoS封裝需求預測：1原因2028台積電擴產速度慢",
+          "url": "https://tw.stock.yahoo.com/news/rubin%E6%99%B6%E7%89%87%E6%94%BE%E9%87%8F%E5%BB%B6%E5%BE%8C-google-tpu%E5%8F%97%E9%99%90-%E5%B0%8F%E6%91%A9%E9%A6%96%E5%BA%A6%E4%B8%8B%E4%BF%AEcowos%E5%B0%81%E8%A3%9D%E9%9C%80%E6%B1%82%E9%A0%90%E6%B8%AC-1%E5%8E%9F%E5%9B%A02028%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%93%B4%E7%94%A2%E9%80%9F%E5%BA%A6%E6%85%A2-032400178.html",
+          "source": "Yahoo奇摩",
+          "score": 0.85,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:塑膠",
+      "kind": "sector",
+      "market": "TW",
+      "name": "塑膠",
+      "price": 328.43,
+      "change_pct": -5.71,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.083,
+      "change_pct": -0.048,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.216,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "本週操盤筆記：聖誕行情還會來嗎？全球股市12月跌逾2% 美日通膨數據牽動央行決策",
+          "url": "https://news.cnyes.com/news/id/6698069",
+          "source": "鉅亨",
+          "score": 0.37,
+          "side": "skip"
+        },
+        {
+          "title": "高盛示警美股年末反彈恐是假突破！「4大利多」1月消退、Fed升息壓力升高",
+          "url": "https://news.cnyes.com/news/id/6699547",
+          "source": "鉅亨",
+          "score": 0.36,
+          "side": "skip"
+        },
+        {
+          "title": "華爾街舊交易法則集體挫敗？逢低買進、追科技股、黃金、美債避險皆失靈",
+          "url": "https://news.cnyes.com/news/id/6699546",
+          "source": "鉅亨",
+          "score": 0.36,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2024,
+      "change_pct": -1.2379,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9407,
+      "change_pct": 0.0223,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.347,
+      "change_pct": -0.4805,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 948,
+    "long": {
+      "n": 487,
+      "hit": 226,
+      "avg": -0.0003
+    },
+    "short": {
+      "n": 196,
+      "hit": 77,
+      "avg": -0.7234
+    },
+    "skip": {
+      "n": 265,
+      "hit": 32
+    },
+    "base": {
+      "n": 948,
+      "hit": 501,
+      "avg": 0.5129
+    },
+    "kinds": {
+      "us": {
+        "n": 400,
+        "hit": 137
+      },
+      "index": {
+        "n": 109,
+        "hit": 56
+      },
+      "sector": {
+        "n": 282,
+        "hit": 93
+      },
+      "fx": {
+        "n": 157,
+        "hit": 49
+      }
+    },
+    "tokens": 793887,
+    "usd": 0.0238
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
