@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:01:02.489+08:00",
+  "edition": 44,
+  "headline": {
+    "title": "美眾院全票通過晶片出口管制法案",
+    "summary": "美國眾議院以 331 比 0 通過晶片出口管制法案包，送交總統簽署。法案旨在收緊 AI 晶片、安全機制及製造設備的出口許可，並針對走私行為進行規範。",
+    "why": "嚴格的出口管制將直接重塑全球半導體供應鏈結構，並影響 AI 硬體基礎建設的取得難度與成本。",
+    "importance": 5,
+    "source_name": "INSIDE",
+    "source_url": "https://www.inside.com.tw/article/43235-us-congress-331-0-chip-export-control-package-blackwell-match-act-chip-security-act-trump-signature",
+    "original_title": "美國國會 331 比 0 通過晶片出口管制法案包，Blackwell 禁售中國、設備與走私一併收緊，等川普簽署",
+    "original_lang": "zh",
+    "published_at": "2026-12-22T09:50:00.000Z",
+    "tags": [
+      "半導體",
+      "出口管制",
+      "地緣政治"
+    ]
+  },
+  "brief": "美國國會通過嚴格晶片出口管制法案，旨在限制中國獲取先進算力，學界預估此舉將使中國人工智慧發展延宕兩至三年。在此背景下，OpenAI推出Voyager計畫允許特定企業優先使用內部模型，同時Anthropic發布能力顯著提升的Claude 5.6系列，顯示科技巨頭在晶片管制與自主發展間持續競爭。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "Anthropic 發布 Claude 5.6 系列模型",
+          "summary": "Anthropic 發布 Claude Sonnet 5.6 與 Opus 5.6 模型，定價維持不變但能力顯著提升。兩款模型在 Artificial Analysis 指數中表現優於前代，且伴隨新的使用限制條款。",
+          "why": "新模型在成本效率與智力指數上的提升，為企業級 AI 應用的開發與部署提供了更具性價比的選項。",
+          "importance": 4,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "original_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "original_lang": "en",
+          "published_at": "2026-12-21T23:47:39.000Z",
+          "tags": [
+            "LLM",
+            "模型發布",
+            "Anthropic"
+          ]
+        },
+        {
+          "title": "AI 自主攻擊框架滲透美半導體業",
+          "summary": "身分驗證廠商 Okta 揭露名為 O-UNC-103 的國家級駭客組織，利用 ARTEX 等 AI 自主攻擊框架滲透美國半導體及媒體機構。該組織濫用高權限帳密進行攻擊，可能與中國國家利益一致。",
+          "why": "AI 自動化攻擊大幅提升滲透效率，暴露了傳統身分驗證與憑證管理在面對智能型威脅時的脆弱性。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181575",
+          "original_title": "疑似與中國利益一致的ARTEX攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T05:12:39.000Z",
+          "tags": [
+            "資安",
+            "AI 攻擊",
+            "供應鏈安全"
+          ]
+        },
+        {
+          "title": "歐盟研議資料中心最低效能標準",
+          "summary": "歐盟研議制定資料中心最低效能標準，收到 344 份意見，預計 2027 年提立法草案。Google、AWS 及微軟建議 PUE 上限介於 1.3 至 1.5，並主張制定用水效率標準時需考量當地水資源。",
+          "why": "即將實施的能耗與水耗法規將增加資料中心營運成本，影響雲端服務商的基础設施投資決策。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181568",
+          "original_title": "歐盟研議資料中心最低效能標準，Google、AWS及微軟各自提出PUE、WUE監管建議",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T03:12:31.000Z",
+          "tags": [
+            "永續發展",
+            "資料中心",
+            "法規"
+          ]
+        },
+        {
+          "title": "數學家要求 AI 展示數學解題步驟",
+          "summary": "數學家公開質疑 OpenAI 與 Anthropic 在解決數學難題時未遵循「展示步驟」的學術規範。研究者指出，這些模型似乎放棄了適當公布發現的過程，引發對其結果可驗證性的擔憂。",
+          "why": "缺乏可驗證的推導過程限制了 AI 在嚴謹學術研究中的應用價值，並影響了模型可靠度的評估。",
+          "importance": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "original_title": "Mathematicians challenge OpenAI to show its receipts",
+          "original_lang": "en",
+          "published_at": "2026-12-22T19:43:10.000Z",
+          "tags": [
+            "AI 研究",
+            "數學推理",
+            "可驗證性"
+          ]
+        },
+        {
+          "title": "TypeScript 7.1 支援跨語言型別檢查",
+          "summary": "微軟發布 TypeScript 7.1，新增編譯器擴充機制中的內容映射工具。此功能允許開發者將 SQL、Vue 及 CSS 等檔案納入型別檢查範圍，統一編輯器與命令列行為。",
+          "why": "擴展型別檢查範圍有助於在開發階段及早發現整合錯誤，提升大型專案的代碼品質與維護效率。",
+          "importance": 2,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181566",
+          "original_title": "TypeScript 7.1開放編譯器擴充，SQL與Vue檔案也能納入型別檢查",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T03:12:23.000Z",
+          "tags": [
+            "開發工具",
+            "TypeScript",
+            "前端工程"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Mistral 推出 Discovery 平台服務科學家",
+          "summary": "Mistral 發布 Mistral Discovery 平台，旨在將前沿 AI 能力直接交付給科學家。該平台專為研究場景設計，讓研究人員能利用先進模型加速科學發現流程。",
+          "why": "提供專門針對科研需求的 AI 工具，可能降低生技研發團隊使用前沿模型進行模擬與分析的門檻。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://mistral.ai/news/mistral-discovery/",
+          "original_title": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "original_lang": "en",
+          "published_at": "2026-12-22T15:58:09.000Z",
+          "tags": [
+            "AI",
+            "Mistral",
+            "Research"
+          ]
+        },
+        {
+          "title": "MCP 協定面臨六種主要安全風險",
+          "summary": "Zapier 文章探討 Model Context Protocol (MCP) 的六種安全風險及緩解措施。MCP 允許 AI agent 在應用程序內部運作，意味著授權其讀取郵件並更新 CRM 系統。文章強調在連接 agent 前需評估資料存取權限與安全性。",
+          "why": "隨著 AI 自動化整合企業核心資料系統，了解並緩解 MCP 協定的安全漏洞對防止資料洩漏至關重要。",
+          "importance": 3,
+          "source_name": "Zapier Blog",
+          "source_url": "https://zapier.com/blog/mcp-security",
+          "original_title": "Is MCP secure? 6 MCP security risks and how to mitigate them",
+          "original_lang": "en",
+          "published_at": "2026-12-22T00:00:00.000Z",
+          "tags": [
+            "Security",
+            "MCP",
+            "Automation"
+          ]
+        },
+        {
+          "title": "GitHub 展示自我改進數據分析 Agent 原型",
+          "summary": "GitHub 部落格介紹了讓數據分析 Agent 在請求之間學習的方法，這是邁向自我改進型分析 Agent 的第一步。此方法旨在提升 Agent 處理連續數據任務時的準確性與效率。",
+          "why": "提升自動化數據分析 Agent 的持續學習能力，有助於減少人工干預並提高長期數據監控的可靠性。",
+          "importance": 3,
+          "source_name": "GitHub Blog",
+          "source_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+          "original_title": "What if your data analytics agent can learn in between requests?",
+          "original_lang": "en",
+          "published_at": "2026-12-22T16:00:00.000Z",
+          "tags": [
+            "GitHub",
+            "Data Analysis",
+            "Agents"
+          ]
+        },
+        {
+          "title": "Bosch 推出熱泵官方 API 開放存取",
+          "summary": "Bosch 推出官方熱泵 API，支援本地及遠端存取功能。開發者現在可以透過這些 API 整合熱泵系統的控制與監測功能至其他應用程式中。",
+          "why": "開放標準 API 促進了物聯網生態系統整合，使自動化和能源管理系統更容易互操作。",
+          "importance": 2,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://developer.bosch-homecomfortgroup.com/",
+          "original_title": "Bosch launches official heat pump APIs for local and remote access",
+          "original_lang": "en",
+          "published_at": "2026-12-22T11:36:06.000Z",
+          "tags": [
+            "IoT",
+            "API",
+            "Energy"
+          ]
+        },
+        {
+          "title": "開發者因 Claude Code 安全限制轉向其他工具",
+          "summary": "Hacker News 討論串探討開發者因 Claude Code 近期安全護欄（guardrails）變更而轉向其他代理編碼工具的情況。用戶回報不再信任該模型寫出安全代碼，並詢問替代方案及計費模式（訂閱 vs. 按量）。",
+          "why": "反映 AI 編碼工具在安全性與靈活性之間的平衡影響開發者忠誠度，對選擇自動化工具的企業有參考價值。",
+          "importance": 2,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://news.ycombinator.com/item?id=51002896",
+          "original_title": "Ask HN: Where did you move to from Claude Code",
+          "original_lang": "en",
+          "published_at": "2026-12-22T07:21:28.000Z",
+          "tags": [
+            "DevTools",
+            "Anthropic",
+            "Coding Agents"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "FDA 核准 Gilead 多發性骨髓瘤 CAR-T 細胞療法",
+          "summary": "FDA 核准 Gilead 針對多發性骨髓瘤的 CAR-T 細胞治療 Zenddmya。該藥透過近 80 億美元收購取得，面臨與同類頂尖產品 Carvykti 競爭的挑戰。",
+          "why": "細胞治療正式進入多發性骨髓瘤標準治療，將直接影響腫瘤科臨床處方模式與相關產業市場競爭格局。",
+          "importance": 5,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/",
+          "original_title": "STAT+: FDA approves Gilead’s multiple myeloma cell therapy Zenddmya",
+          "original_lang": "en",
+          "published_at": "2026-12-22T12:20:56.000Z",
+          "tags": [
+            "FDA 核准",
+            "CAR-T",
+            "細胞治療"
+          ]
+        },
+        {
+          "title": "美國擬限制中國生技投資 恐影響授權交易",
+          "summary": "美國聯邦官員正在評估針對中國生技公司的新投資限制。此舉可能重塑或削弱美國企業授權中國生技創新的交易趨勢。",
+          "why": "地緣政治限制將直接衝擊國際生技研發資源流向，重塑跨國授權交易與創新的商業模式。",
+          "importance": 4,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/3-numbers-showing-whats-at-stake-if-china-biotech-deals-are-stifled/886380/",
+          "original_title": "3 numbers showing what’s at stake if China biotech deals are stifled",
+          "original_lang": "en",
+          "published_at": "2026-12-22T12:00:00.000Z",
+          "tags": [
+            "中美政策",
+            "投資限制",
+            "生技授權"
+          ]
+        },
+        {
+          "title": "阿斯利康放棄雙特異性抗癌藥 研發受挫",
+          "summary": "阿斯利康宣布放棄雙特異性抗癌藥 volrustomig 研究。分析師指出此失誤將加重公司其他下一代抗癌治療投資的壓力。",
+          "why": "重要抗癌藥管線中斷，反映生技公司在新藥研發決策與臨床風險管理方面的策略調整。",
+          "importance": 4,
+          "source_name": "BioPharma Dive",
+          "source_url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+          "original_title": "AstraZeneca axes bispecific cancer drug in research setback",
+          "original_lang": "en",
+          "published_at": "2026-12-22T21:16:00.000Z",
+          "tags": [
+            "抗癌藥",
+            "藥物研發",
+            "阿斯利康"
+          ]
+        },
+        {
+          "title": "艾伯偉 22 億美元授權中國藥商佈局減肥藥",
+          "summary": "艾伯維與中國藥商簽署價值最高 22 億美元的授權協議，以擴展減肥藥市場布局。",
+          "why": "跨國藥廠透過高金額授權協議切入特定市場，反映全球肥胖治療領域的激烈商業競爭與資本投入。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://finance.technews.tw/2026/12/22/abbvie-viking/",
+          "original_title": "艾伯維與中國藥商簽減肥藥協議 Viking 崩跌",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T02:00:50.000Z",
+          "tags": [
+            "減肥藥",
+            "市場拓展",
+            "授權協議"
+          ]
+        },
+        {
+          "title": "研究：每天劇烈運動 2 分鐘失智症風險降 28%",
+          "summary": "大型觀察性研究發現，日常生活穿插短暫劇烈活動（VILPA）可降低失智症風險 28%。即使從未規律運動的人群亦有顯著改善效果。",
+          "why": "提供可驗證的臨床數據支持生活方式干預，為失智症預防策略提供具體且可量化的科學依據。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/22/vilpa-movement-dementia-risk/",
+          "original_title": "每天只要 2 分鐘劇烈運動，失智症風險就可能降低 28%",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T00:06:12.000Z",
+          "tags": [
+            "失智症",
+            "運動科學",
+            "預防醫學"
+          ]
+        },
+        {
+          "title": "HHS 調查 Epic 資訊封閉 關注 AI 成本",
+          "summary": "HHS 監督機構正在調查 Epic 涉嫌資訊封閉的行為。同時關注醫療機構支付 AI 工具的成本問題。",
+          "why": "醫療數據互通與 AI 工具整合的監管趨勢，將影響生技企業與醫療系統資訊架構的互操作性與成本。",
+          "importance": 2,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/",
+          "original_title": "STAT+: HHS watchdog probes Epic over information blocking",
+          "original_lang": "en",
+          "published_at": "2026-12-22T14:32:11.000Z",
+          "tags": [
+            "醫療 AI",
+            "Epic",
+            "資安監管"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "美會通過晶片管制法案 學者估中國AI延宕2至3年",
+          "summary": "美國國會通過嚴格晶片出口管制法案，限制中國獲取先進晶片與算力。學者預估中國AI發展恐拖慢2至3年，但中國將加大國產設備研發以避開圍堵。",
+          "why": "晶片算力獲取受限將實質影響全球AI基礎設施擴建進度與供應鏈配置策略。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/acn/202612220319.aspx",
+          "original_title": "美國會通過最嚴晶片管制法案 學者：中國AI發展恐放緩",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T14:57:13.000Z",
+          "tags": [
+            "晶片管制",
+            "AI",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "OpenAI推Voyager計畫 特定企業搶先用內部模型",
+          "summary": "OpenAI推出「Voyager」計畫，允許超微等特定企業優先使用比公開版更先進的內部模型。首款模型GPT-Ada具備自行設計晶片並控制機器人的能力。",
+          "why": "AI模型直接介入硬體設計與控制，標誌著自動化研發流程從軟體延伸至實體晶片開發。",
+          "importance": 5,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612220025.aspx",
+          "original_title": "OpenAI推頂尖AI模型計畫 限超微等特定企業搶先用",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T01:12:32.000Z",
+          "tags": [
+            "OpenAI",
+            "AI模型",
+            "硬體"
+          ]
+        },
+        {
+          "title": "緯創標租高雄產專區 建百億AI伺服器基地",
+          "summary": "緯創資通得標高雄新市鎮產業專用區，規劃投入百億新台幣開發AI伺服器研發、製造及測試基地。預計2030年起逐步營運，為北高雄注入產業動能。",
+          "why": "大規模AI伺服器實體製造與測試中心的落地，將帶動當地生技與工業自動化相關供應鏈需求。",
+          "importance": 4,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aloc/202612220266.aspx",
+          "original_title": "國土署：高雄新市鎮產業專用區標租 引進百億AI基地",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T11:09:11.000Z",
+          "tags": [
+            "高雄",
+            "AI基礎設施",
+            "緯創"
+          ]
+        },
+        {
+          "title": "Anthropic預估2027夏天現AI自我改進",
+          "summary": "Anthropic內部估計，最快2027年夏天將出現具備「遞迴式自我改進」的AI系統。屆時AI不需人類介入即可自行開發並升級系統。",
+          "why": "遞迴式自我改進若實現，將徹底改變軟體與自動化開發的生命週期與驗證標準。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612220173.aspx",
+          "original_title": "AI造AI時代將至 Anthropic估最快2027夏天實現",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T07:45:51.000Z",
+          "tags": [
+            "Anthropic",
+            "自主AI",
+            "研究預測"
+          ]
+        },
+        {
+          "title": "SpaceX回收星艦上節 邁向完全可重復使用",
+          "summary": "SpaceX成功回收星艦上節太空船，此前已回收下節助推器。此舉朝完全可重複使用的軌道火箭邁進一大步，降低太空運輸成本。",
+          "why": "軌道運輸成本的顯著下降將間接影響衛星組網、遠距感測及高頻資料傳輸的可用性。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612230008.aspx",
+          "original_title": "星艦上節太空船順利著陸 SpaceX首次完整回收火箭",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T21:35:47.000Z",
+          "tags": [
+            "SpaceX",
+            "星艦",
+            "太空探索"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "美会通过AI晶片出口管制法案",
+          "summary": "美國國會通過新法案，嚴格限制先進AI晶片及相關製造設備對中國出口，並要求盟友配合。北京威脅採取反制措施，歐盟對此舉表示遺憾。",
+          "why": "加劇中美科技脫鉤風險，可能導致全球半導體供應鏈重組與AI研發進度延遲。",
+          "importance": 5,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "美國國會通過「史上最強」AI晶片出口管制法案 對中國意味著甚麼？",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T05:56:39.000Z",
+          "tags": [
+            "半導體",
+            "地緣政治",
+            "AI"
+          ]
+        },
+        {
+          "title": "SpaceX 首次回收 Starship 雙級",
+          "summary": "SpaceX 成功回收 Starship 火箭的兩級，為史上首次實現軌道火箭雙級完整回收。此舉發生在 Starship Flight 16 任務中。",
+          "why": "大幅提升太空運輸效率與可重複使用性，降低進入軌道成本，推動商業航太發展。",
+          "importance": 5,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+          "original_title": "SpaceX makes historic double catch of Starship rocket",
+          "original_lang": "en",
+          "published_at": "2026-12-22T20:13:34.000Z",
+          "tags": [
+            "航太",
+            "太空探索",
+            "工程"
+          ]
+        },
+        {
+          "title": "日本外國人買地中國件數居冠",
+          "summary": "日本內閣府調查顯示，外國人在安保重要區域不動產交易共3649件。中國以1688件（約46%）連續三年居首，台灣以452件排名第二。",
+          "why": "數據揭示日本戰略基礎設施周邊的外國資產持有狀況，引發對國家安全與資產管控的關注。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612220302.aspx",
+          "original_title": "日本調查安保重要區外國人購置不動產情況 中國件數居冠、台灣第2",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T13:37:32.000Z",
+          "tags": [
+            "日本",
+            "房地產",
+            "資安"
+          ]
+        },
+        {
+          "title": "瑞士麻疹疫情致逾70人隔離",
+          "summary": "瑞士巴塞尔發現三例麻疹病例，隨後在全瑞士、法國和德國追蹤超過350人。目前已有超過70人處於隔離狀態。",
+          "why": "顯示跨境傳染病控制挑戰，提醒大眾疫苗接種率與衛生監測系統的重要性。",
+          "importance": 3,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+          "original_title": "More than 70 quarantined in Swiss border city after measles outbreak",
+          "original_lang": "en",
+          "published_at": "2026-12-22T22:06:12.000Z",
+          "tags": [
+            "公共衛生",
+            "歐洲",
+            "疾病"
+          ]
+        },
+        {
+          "title": "烏克蘭稱自研彈道導彈首次命中",
+          "summary": "烏克蘭總統澤倫斯基宣稱，該國開發的彈道導彈首次成功打擊俄羅斯目標。",
+          "why": "標誌烏克蘭具備自主研發先進遠程打擊武器能力，可能改變戰場戰略平衡。",
+          "importance": 2,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+          "original_title": "What we know about Ukraine's new ballistic missile",
+          "original_lang": "en",
+          "published_at": "2026-12-22T20:04:03.000Z",
+          "tags": [
+            "戰爭",
+            "軍事",
+            "烏克蘭"
+          ]
+        },
+        {
+          "title": "德媒：中國AI商業應用或領先美",
+          "summary": "德語媒體評論指出，中國有望憑藉成本與規模優勢，在AI商業應用領域領先美國，儘管美國目前在算力與模型上仍佔優。",
+          "why": "提供不同視角分析AI競爭格局，強調商業落地與成本控制在未來競爭中的關鍵作用。",
+          "importance": 2,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/德语媒体：人工智能博弈-中国即将领先/a-80279688?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "德语媒体：人工智能博弈 中国即将领先",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T14:57:00.000Z",
+          "tags": [
+            "AI",
+            "國際觀點",
+            "中國"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "巴黎擊劍世界盃因俄選手參賽問題取消",
+          "summary": "巴黎擊劍世界盃因國際擊劍總會允許俄選手參賽而宣布取消。該決定被指牴觸歐盟對俄羅斯的最新制裁措施。",
+          "why": "突顯地緣政治制裁如何直接影響國際體育賽事運作與管理決策。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612220305.aspx",
+          "original_title": "俄選手獲准參賽牴觸歐盟制裁 巴黎擊劍世界盃取消",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T13:58:40.000Z",
+          "tags": [
+            "擊劍",
+            "制裁",
+            "賽事取消"
+          ]
+        },
+        {
+          "title": "Nike終止與杜蘭特合作 傳涉新興聯賽利益衝突",
+          "summary": "Nike宣布終止與NBA球星杜蘭特近20年的合作關係。外界傳聞指出，分手原因可能與杜蘭特投資新興青少年聯賽產生的利益衝突有關。",
+          "why": "反映體育產業中品牌與運動員之間因新興商業實體發展而產生的複雜利益糾葛。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612220044.aspx",
+          "original_title": "Nike終止與杜蘭特合作 傳因投資新興聯賽利益衝突",
+          "original_lang": "zh",
+          "published_at": "2026-12-22T02:45:13.000Z",
+          "tags": [
+            "Nike",
+            "NBA",
+            "品牌合作"
+          ]
+        },
+        {
+          "title": "車路士重簽Kerr 離隊六個月後回歸",
+          "summary": "澳洲球星Sam Kerr在離開六個月後，與車路士重新簽訂三年半合約。",
+          "why": "顯示頂級女足球員在職業生涯規劃上的流動性與市場價值。",
+          "importance": 1,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Kerr to rejoin Chelsea - just six months after leaving",
+          "original_lang": "en",
+          "published_at": "2026-12-22T19:28:20.000Z",
+          "tags": [
+            "車路士",
+            "女子足球"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2254,
+    "kept": 31,
+    "jev_cost_usd": 0.005077,
+    "llm_cost_usd": 0.00113
+  }
+}
