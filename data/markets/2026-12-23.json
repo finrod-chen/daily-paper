@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:41:11.076+08:00",
+  "us_market_date": "2026-12-22",
+  "market_date": "2026-12-22",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/22 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 0,
+    "bear": 3,
+    "neutral": 9
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7318.07,
+      "change_pct": -0.423,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.219,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "S&P 500 Faces Worst Losing Streak in 85 Years",
+          "url": "https://beincrypto.com/sp-500-four-month-losing-streak/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "華爾街看好明年買美債比炒美股更划算 報酬率上看8.5%",
+          "url": "https://news.cnyes.com/news/id/6701290",
+          "source": "鉅亨",
+          "score": 0.31,
+          "side": "skip"
+        },
+        {
+          "title": "Has IWD Kept Pace With The S&P 500?",
+          "url": "https://www.trefis.com/stock/iwd/articles/637617/has-the-iwd-value-etf-kept-pace-with-the-market/2026-12-22?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.25,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24745.98,
+      "change_pct": -1.0844,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.178,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈美股盤後〉輝達遭標普降評重挫4.6% 費半摔逾4% 那指終結連四紅",
+          "url": "https://news.cnyes.com/news/id/6701642",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
+          "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.92,
+          "side": "short"
+        },
+        {
+          "title": "US tech stocks slide after AI chip export crackdown",
+          "url": "https://uk.finance.yahoo.com/news/us-tech-stocks-slide-ai-192059755.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.82,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 49781.23,
+      "change_pct": -0.0373,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.066,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year",
+          "url": "https://www.fool.com/investing/2026/12/22/the-best-blue-chip-stock-for-first-time-investors-to-buy-before-the-new-year/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.46,
+          "side": "skip"
+        },
+        {
+          "title": "Stocks Pressured as Chipmakers Retreat on US Export Restrictions",
+          "url": "https://www.barchart.com/story/news/9396412/stocks-pressured-as-chipmakers-retreat-on-us-export-restrictions?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.27,
+          "side": "short"
+        },
+        {
+          "title": "Stocks Decline as US Export Restrictions Weigh on Chipmakers",
+          "url": "https://www.barchart.com/story/news/9397568/stocks-decline-as-us-export-restrictions-weigh-on-chipmakers?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.25,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9662.635,
+      "change_pct": -4.5724,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.659,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈美股盤後〉輝達遭標普降評重挫4.6% 費半摔逾4% 那指終結連四紅",
+          "url": "https://news.cnyes.com/news/id/6701642",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "short"
+        },
+        {
+          "title": "川普還沒簽字 晶片股先倒一片！輝達盤前跌逾4%、ASML警告恐適得其反",
+          "url": "https://news.cnyes.com/news/id/6701798",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "OpenAI突破輝達「軟體護城河」 讓AMD晶片性價比超車2倍",
+          "url": "https://news.cnyes.com/news/id/6701526",
+          "source": "鉅亨",
+          "score": 0.88,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38667.49,
+      "change_pct": -2.16,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.495,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "賣壓沉重台股月線繳械 外資提款158億、三大法人賣超191.27億元",
+          "url": "https://news.cnyes.com/news/id/6701523",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "三大法人計賣超台股191億元 外資反手摜殺台積電提款逾百億元",
+          "url": "https://news.cnyes.com/news/id/6701605",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "short"
+        },
+        {
+          "title": "〈台股盤前要聞〉台灣11月失業率3.31%連三降、外資轉賣158億元並砍台積電",
+          "url": "https://news.cnyes.com/news/id/6701855",
+          "source": "鉅亨",
+          "score": 0.81,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 571.64,
+      "change_pct": -5.08,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.238,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "欣興以3000張庫藏股護盤10個交易日結案 執行以來股價下跌13%",
+          "url": "https://news.cnyes.com/news/id/6701626",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "short"
+        },
+        {
+          "title": "國巨部分雲端資料庫疑遭入侵 未發現個資外洩估營運無重大影響",
+          "url": "https://news.cnyes.com/news/id/6701348",
+          "source": "鉅亨",
+          "score": 0.89,
+          "side": "skip"
+        },
+        {
+          "title": "〈台股盤後〉市場信心太脆弱 大盤收低下跌853點跌破月線 連39K也不保",
+          "url": "https://news.cnyes.com/news/id/6701495",
+          "source": "鉅亨",
+          "score": 0.83,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1333.76,
+      "change_pct": -2.23,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.304,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股盤前要聞〉台灣11月失業率3.31%連三降、外資轉賣158億元並砍台積電",
+          "url": "https://news.cnyes.com/news/id/6701855",
+          "source": "鉅亨",
+          "score": 0.87,
+          "side": "short"
+        },
+        {
+          "title": "美晶片3法強制裝GPS追蹤？經部急拋4點定錨台積電等大廠：守法規不踩紅線",
+          "url": "https://news.cnyes.com/news/id/6701499",
+          "source": "鉅亨",
+          "score": 0.77,
+          "side": "skip"
+        },
+        {
+          "title": "輝達盤前重挫5%！美國會通過對中晶片管制法案 全球半導體股掀賣壓",
+          "url": "https://news.cnyes.com/news/id/6701814",
+          "source": "鉅亨",
+          "score": 0.69,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:通信網路",
+      "kind": "sector",
+      "market": "TW",
+      "name": "通信網路",
+      "price": 235.41,
+      "change_pct": -2.61,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.186,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "中華電信簡志誠：AI降低駭客攻擊門檻但也可用來防禦 零信任與PQC成未來趨勢",
+          "url": "https://news.cnyes.com/news/id/6701522",
+          "source": "鉅亨",
+          "score": 0.79,
+          "side": "skip"
+        },
+        {
+          "title": "資安、低軌網通及機器人概念股、哪些潛力主流飆股值得留意？",
+          "url": "https://news.cnyes.com/news/id/6701690",
+          "source": "鉅亨",
+          "score": 0.78,
+          "side": "long"
+        },
+        {
+          "title": "台股崩853點網通卻噴紅！周代運揭黃仁勳「這布局」：新賽道來了",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B4%A9853%E9%BB%9E%E7%B6%B2%E9%80%9A%E5%8D%BB%E5%99%B4%E7%B4%85-%E5%91%A8%E4%BB%A3%E9%81%8B%E6%8F%AD%E9%BB%83%E4%BB%81%E5%8B%B3-%E9%80%99%E5%B8%83%E5%B1%80-%E6%96%B0%E8%B3%BD%E9%81%93%E4%BE%86%E4%BA%86-190500517.html",
+          "source": "Yahoo奇摩",
+          "score": 0.51,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.086,
+      "change_pct": -0.0538,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.024,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台幣〉美晶片法案重擊半導體！外資翻臉賣超158億 台幣貶8.8分收33.12元",
+          "url": "https://news.cnyes.com/news/id/6701707",
+          "source": "鉅亨",
+          "score": 0.67,
+          "side": "long"
+        },
+        {
+          "title": "【遠東商銀】英國GDP數據前，英鎊保持堅挺",
+          "url": "https://news.cnyes.com/news/id/6682466",
+          "source": "鉅亨",
+          "score": 0.33,
+          "side": "skip"
+        },
+        {
+          "title": "等不到降息行情、反而等來升息預期？2027 債券配置該怎麼做？",
+          "url": "https://news.cnyes.com/news/id/6701683",
+          "source": "鉅亨",
+          "score": 0.33,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2025,
+      "change_pct": -1.0375,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.941,
+      "change_pct": 0.2882,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.442,
+      "change_pct": 3.068,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 958,
+    "long": {
+      "n": 498,
+      "hit": 229,
+      "avg": -0.2241
+    },
+    "short": {
+      "n": 188,
+      "hit": 92,
+      "avg": 0.2911
+    },
+    "skip": {
+      "n": 272,
+      "hit": 24
+    },
+    "base": {
+      "n": 958,
+      "hit": 482,
+      "avg": 0.0898
+    },
+    "kinds": {
+      "us": {
+        "n": 410,
+        "hit": 156
+      },
+      "index": {
+        "n": 113,
+        "hit": 57
+      },
+      "sector": {
+        "n": 287,
+        "hit": 93
+      },
+      "fx": {
+        "n": 148,
+        "hit": 39
+      }
+    },
+    "tokens": 773136,
+    "usd": 0.0232
+  },
+  "warnings": [
+    "有 1 則新聞 Kairos 沒回應，明天再試"
+  ],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
