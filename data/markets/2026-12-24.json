@@ -1,0 +1,437 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T06:41:10.611+08:00",
+  "us_market_date": "2026-12-23",
+  "market_date": "2026-12-23",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/23 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 1,
+    "bear": 2,
+    "neutral": 9
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7378.44,
+      "change_pct": 0.3984,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.309,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Nvidia Now Trades at 15 Times Earnings, Below the S&P 500. Is It a No-Brainer Buy?",
+          "url": "https://www.fool.com/investing/2026/12/23/nvidia-now-trades-at-15-times-earnings-below-the-s-and-p-500-is-it-a-no-brainer-buy/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.8,
+          "side": "skip"
+        },
+        {
+          "title": "Fed對美股影響有多大？高盛驚人試算 標普500竟只剩3290點",
+          "url": "https://news.cnyes.com/news/id/6703092",
+          "source": "鉅亨",
+          "score": 0.71,
+          "side": "skip"
+        },
+        {
+          "title": "Is The GARP ETF Riskier Than The S&P 500?",
+          "url": "https://www.trefis.com/stock/garp/articles/638110/is-the-ishares-garp-etf-riskier-than-the-s-p-500/2026-12-23?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.24,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 25028.963,
+      "change_pct": 0.0467,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.011,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈焦點股〉美股科技股重挫、稀土股逆勢狂飆 中信009830漲逾1%",
+          "url": "https://news.cnyes.com/news/id/6702377",
+          "source": "鉅亨",
+          "score": 0.82,
+          "side": "short"
+        },
+        {
+          "title": "搭Robotaxi後改觀！前避險基金經理將特斯拉移出「爛股」名單",
+          "url": "https://news.cnyes.com/news/id/6702286",
+          "source": "鉅亨",
+          "score": 0.27,
+          "side": "skip"
+        },
+        {
+          "title": "台股又跌！ 謝金河：台股命運與輝達同步",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%8F%88%E8%B7%8C-%E8%AC%9D%E9%87%91%E6%B2%B3-%E5%8F%B0%E8%82%A1%E5%91%BD%E9%81%8B%E8%88%87%E8%BC%9D%E9%81%94%E5%90%8C%E6%AD%A5-100119537.html",
+          "source": "Yahoo奇摩",
+          "score": 0.24,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50106.46,
+      "change_pct": 0.6157,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.262,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Correction: Update: US Equity Indexes Rise Despite AI Trade Volatility as November Inflation Cools",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/correction-us-equity-indexes-rise-185826035.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.74,
+          "side": "long"
+        },
+        {
+          "title": "Stocks Supported by Signs of US Economic Strength",
+          "url": "https://www.barchart.com/story/news/9414754/stocks-supported-by-signs-of-us-economic-strength?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.7,
+          "side": "skip"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Edge Higher in Afternoon Trading",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-190319015.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.28,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9831.265,
+      "change_pct": -2.907,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.451,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+          "url": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.96,
+          "side": "short"
+        },
+        {
+          "title": "Analyst Says OpenAI Hit Chip Stocks Harder Than Congress Did. Here’s Why AMD Could Benefit",
+          "url": "https://247wallst.com/investing/2026/12/23/analyst-says-openai-hit-chip-stocks-harder-than-congress-did-heres-why-amd-could-benefit/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.91,
+          "side": "short"
+        },
+        {
+          "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
+          "url": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.86,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 37271.13,
+      "change_pct": -3.61,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.243,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股慘瀉逾千點 外資反手做多103億、三大法人賣超32.04億元",
+          "url": "https://news.cnyes.com/news/id/6702636",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "台股跳水 三大法人賣超32億、外資敲百億",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E8%B7%B3%E6%B0%B4-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B3%A3%E8%B6%8532%E5%84%84-%E5%A4%96%E8%B3%87%E6%95%B2%E7%99%BE%E5%84%84-100718856.html",
+          "source": "Yahoo奇摩",
+          "score": 0.86,
+          "side": "short"
+        },
+        {
+          "title": "〈台股盤前要聞〉工業生產統計連33紅、台股狂瀉逾1300點外資反手加碼103億元",
+          "url": "https://news.cnyes.com/news/id/6703231",
+          "source": "鉅亨",
+          "score": 0.85,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1278.45,
+      "change_pct": -4.15,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.113,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股盤後〉台股重殺逾1400點失守38K大關 晶片法案利空恐慌持續發酵",
+          "url": "https://news.cnyes.com/news/id/6702566",
+          "source": "鉅亨",
+          "score": 0.87,
+          "side": "long"
+        },
+        {
+          "title": "〈台股開盤〉美國晶片管制電子股走弱 早盤跌逾400點死守38000點大關",
+          "url": "https://news.cnyes.com/news/id/6702243",
+          "source": "鉅亨",
+          "score": 0.85,
+          "side": "short"
+        },
+        {
+          "title": "【別再只盯輝達！】ASIC超車GPU！聯發科、世芯、創意三大天王，誰是2027最大贏家？",
+          "url": "https://news.cnyes.com/news/id/6702193",
+          "source": "鉅亨",
+          "score": 0.84,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 531.88,
+      "change_pct": -6.96,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.149,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股開盤〉美國晶片管制電子股走弱 早盤跌逾400點死守38000點大關",
+          "url": "https://news.cnyes.com/news/id/6702243",
+          "source": "鉅亨",
+          "score": 0.78,
+          "side": "short"
+        },
+        {
+          "title": "〈台股盤後〉台股重殺逾1400點失守38K大關 晶片法案利空恐慌持續發酵",
+          "url": "https://news.cnyes.com/news/id/6702566",
+          "source": "鉅亨",
+          "score": 0.75,
+          "side": "long"
+        },
+        {
+          "title": "High-Frequency Transformer Market Forecast to Grow from $2.89 Billion (2026) to $3.99 Billion by 2032, Profiling TDK, Murata, Delta Electronics & 22 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/articles/high-frequency-transformer-market-forecast-142900648.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.23,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:通信網路",
+      "kind": "sector",
+      "market": "TW",
+      "name": "通信網路",
+      "price": 227.01,
+      "change_pct": -3.57,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.097,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "美AI晶片出口管制升級、資金只會往有效率的地方…資安、網通及機器人",
+          "url": "https://news.cnyes.com/news/id/6702797",
+          "source": "鉅亨",
+          "score": 0.71,
+          "side": "long"
+        },
+        {
+          "title": "〈台股開盤〉美國晶片管制電子股走弱 早盤跌逾400點死守38000點大關",
+          "url": "https://news.cnyes.com/news/id/6702243",
+          "source": "鉅亨",
+          "score": 0.53,
+          "side": "short"
+        },
+        {
+          "title": "大盤崩盤警報響起？PQC漲翻天！QKD下一波機會?!",
+          "url": "https://news.cnyes.com/news/id/6702880",
+          "source": "鉅亨",
+          "score": 0.49,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.048,
+      "change_pct": 0.0978,
+      "decimals": 4,
+      "call": "bear",
+      "net": -0.407,
+      "news_count": 4,
+      "fx_hint": "外幣偏弱／台幣偏升",
+      "news": [
+        {
+          "title": "股匯不同調！台股面臨3萬7保衛戰 新台幣午後翻紅、站回33字頭",
+          "url": "https://tw.news.yahoo.com/%E8%82%A1%E5%8C%AF%E4%B8%8D%E5%90%8C%E8%AA%BF-%E5%8F%B0%E8%82%A1%E9%9D%A2%E8%87%A83%E8%90%AC7%E4%BF%9D%E8%A1%9B%E6%88%B0-%E6%96%B0%E5%8F%B0%E5%B9%A3%E5%8D%88%E5%BE%8C%E7%BF%BB%E7%B4%85-%E7%AB%99%E5%9B%9E33%E5%AD%97%E9%A0%AD-104858952.html",
+          "source": "Yahoo奇摩",
+          "score": 0.87,
+          "side": "short"
+        },
+        {
+          "title": "AI利空頻傳台股重挫 新台幣逆勢收升2.4分",
+          "url": "https://tw.stock.yahoo.com/news/ai%E5%88%A9%E7%A9%BA%E9%A0%BB%E5%82%B3%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB-%E6%96%B0%E5%8F%B0%E5%B9%A3%E9%80%86%E5%8B%A2%E6%94%B6%E5%8D%872-4%E5%88%86-104133281.html",
+          "source": "Yahoo奇摩",
+          "score": 0.79,
+          "side": "short"
+        },
+        {
+          "title": "Fed最愛通膨指標拉警報！美11月核心PCE創3年新高 下月升息機率逾八成",
+          "url": "https://news.cnyes.com/news/id/6702991",
+          "source": "鉅亨",
+          "score": 0.37,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2021,
+      "change_pct": -1.0173,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.936,
+      "change_pct": -0.0243,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.004,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "快訊／市場期待耶誕老人行情！費半、台積電ADR走低 台指期漲397點",
+          "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E5%B8%82%E5%A0%B4%E6%9C%9F%E5%BE%85%E8%80%B6%E8%AA%95%E8%80%81%E4%BA%BA%E8%A1%8C%E6%83%85-%E8%B2%BB%E5%8D%8A-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B5%B0%E4%BD%8E-%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%BC%B2397%E9%BB%9E-165100874.html",
+          "source": "Yahoo奇摩",
+          "score": 0.3,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.32,
+      "change_pct": -0.0577,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 989,
+    "long": {
+      "n": 503,
+      "hit": 231,
+      "avg": -0.2324
+    },
+    "short": {
+      "n": 204,
+      "hit": 100,
+      "avg": 0.3961
+    },
+    "skip": {
+      "n": 282,
+      "hit": 24
+    },
+    "base": {
+      "n": 989,
+      "hit": 495,
+      "avg": 0.0319
+    },
+    "kinds": {
+      "us": {
+        "n": 423,
+        "hit": 158
+      },
+      "index": {
+        "n": 117,
+        "hit": 61
+      },
+      "sector": {
+        "n": 298,
+        "hit": 97
+      },
+      "fx": {
+        "n": 151,
+        "hit": 39
+      }
+    },
+    "tokens": 798526,
+    "usd": 0.024
+  },
+  "warnings": [
+    "有 2 則新聞 Kairos 沒回應，明天再試"
+  ],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
