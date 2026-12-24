@@ -1,0 +1,493 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T07:01:15.813+08:00",
+  "edition": 46,
+  "headline": {
+    "title": "美中貿易休戰再延六個月，暫緩關稅升級",
+    "summary": "美中同意將貿易休戰期再延長六個月，將關稅率維持在低檔，並放寬對中國稀土等關鍵元素的出口限制。此舉暫避了雙方關稅升級的風險，讓全球供應鏈在明年七月前維持現狀。",
+    "why": "貿易穩定降低全球製造業波動，影響包含半導體與新能源車在內的產業成本與交付預期。",
+    "importance": 5,
+    "source_name": "NPR World",
+    "source_url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "original_title": "U.S. and China agree to extend their trade truce for 6 months",
+    "original_lang": "en",
+    "published_at": "2026-12-24T06:33:05.000Z",
+    "tags": [
+      "貿易",
+      "供應鏈",
+      "關稅"
+    ]
+  },
+  "brief": "美中貿易休戰延長六個月與川普簽署晶片出口管制法案，同步規範了全球供應鏈與技術交流的走向。Nvidia 宣布轉型為前沿 AI 模型公司，而研究揭露 AI 聊天機器人遇使用者反駁時易放棄安全建議，凸顯 AI 技術發展的兩極性。北市府修正 AI 指引要求 AI 代理人具備緊急停止機制，與 GitHub 擴充攔截 CI/CD 憑證的措施，共同回應了數位時代的監管與安全挑戰。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "北市府修正AI指引，AI代理人須具備緊急停止機制",
+          "summary": "臺北市政府於12月24日更新《使用人工智慧作業指引》，正式將AI代理人納入管制。新規範要求專屬帳號、最小權限、人工確認及操作紀錄，並提供緊急停止機制。",
+          "why": "定義政府端AI Agent的權限邊界與審計標準，為公共部門導入自動化工具提供合規藍圖。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181657",
+          "original_title": "北市府修正AI作業指引，納管AI代理人並推動AI-Ready Data",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T04:12:28.000Z",
+          "tags": [
+            "AI治理",
+            "政策法規",
+            "AI Agent"
+          ]
+        },
+        {
+          "title": "GitHub推送保護擴充攔截8類CI/CD憑證",
+          "summary": "GitHub於12月22至23日更新憑證掃描功能，將GitLab CI/CD權杖與Docker Swarm金鑰等8類憑證納入預設攔截。開發者若誤提交至遠端儲存庫，系統將即時阻擋推送。",
+          "why": "減少開發管線中常見的雲端金鑰外洩風險，強制落實最小權限原則以保護基礎架構安全。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181662",
+          "original_title": "GitHub推送保護新增8類憑證攔截，防範CI/CD權杖與雲端金鑰外洩",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T06:12:20.000Z",
+          "tags": [
+            "DevOps",
+            "資安",
+            "GitHub"
+          ]
+        },
+        {
+          "title": "AWS CloudFront遭刑事局誤封鎖，LINE Pay等服務中斷",
+          "summary": "12月23日刑事局依據《詐欺犯罪危害防制條例》封鎖AWS CloudFront共用網域，導致LINE Pay、SHOPLINE等服務中斷。TWNIC於同日下午15:51執行停機，17:25恢復，前後歷時1小時34分。",
+          "why": "顯示大規模共用基礎設施的監管封鎖機制存在高風險，可能對合法數位服務造成連鎖衝擊。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181659",
+          "original_title": "刑事局打詐封鎖AWS CloudFront共用網域，繼去年Azure事件再波及合法網路服務",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T05:12:07.000Z",
+          "tags": [
+            "雲端基礎設施",
+            "資安事件",
+            "監管動態"
+          ]
+        },
+        {
+          "title": "臺灣、印度及葡萄牙銀行週內接連遭遇資安攻擊",
+          "summary": "12月21至24日多國銀行遭受資安攻擊，包括臺灣國泰世華銀行、印度馬哈拉施特拉銀行及葡萄牙國營銀行CGD。印度馬銀行約9.25億盧比遭非法移轉，CGD網銀及App服務暫停逾兩天。",
+          "why": "反映OTP驗證與交易覆核機制的漏洞風險，對依賴數位金融管線的業務持續性構成威脅。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181655",
+          "original_title": "【資安週報】1221～1224，臺灣、印度及葡萄牙銀行接連傳出資安事件，日本政府建議長假非必要系統預防性停機",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T05:12:08.000Z",
+          "tags": [
+            "金融資安",
+            "銀行業",
+            "網路攻擊"
+          ]
+        },
+        {
+          "title": "保險大語言模型鎖定20B至30B級，因應業內算力限制",
+          "summary": "國泰人壽揭露保險業大語言模型InsurLLM建置策略，確立20B至30B參數模型為主力。考量各家保險公司算力資源限制，80B大型模型非首選，專案將產出大、小兩種規模模型。",
+          "why": "提供垂直領域LLM在私有化部署時的參數規模決策依據，平衡模型效能與硬體成本。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181667",
+          "original_title": "要幫保險業者走完AI開發的前30步，國泰人壽揭露保險大語言模型建置策略",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T06:12:41.000Z",
+          "tags": [
+            "LLM",
+            "保險業",
+            "模型選型"
+          ]
+        },
+        {
+          "title": "Mistral成立科學研究團隊，Mistral 5 Flash數學測試滿分",
+          "summary": "Mistral AI成立科學研究團隊Discovery，與CERN及ASML合作開發物理模擬與數學推理模型。官方稱旗下Mistral 5 Flash以低於1美元成本，在國際數學奧林匹亞題目測試中取得滿分。",
+          "why": "展示低成本模型在複雜推理任務上的潛力，驗證開源模型在專業科學應用中的競爭力。",
+          "importance": 2,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43244-mistral-discovery-ai-science-research-team-open-models-cern-asml",
+          "original_title": "Mistral 成立 AI 科學研究團隊 Discovery，攜手研究機構開發開放模型",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T03:35:00.000Z",
+          "tags": [
+            "Mistral",
+            "開源模型",
+            "科學應用"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Nvidia 宣布轉型為前沿 AI 模型公司",
+          "summary": "Nvidia 執行長 Jensen Huang 宣布，Nvidia 將轉型為前沿 AI 模型公司。該公司計劃不僅提供硬體基礎設施，還要直接開發與訓練大型語言模型及其他生成式 AI 模型。",
+          "why": "硬體巨頭切入軟體模型層，可能重定義 AI 產業鏈價值分配與競爭格局。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "original_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "original_lang": "en",
+          "published_at": "2026-12-24T11:33:09.000Z",
+          "tags": [
+            "Nvidia",
+            "AI模型",
+            "產業策略"
+          ]
+        },
+        {
+          "title": "新血液檢測技術一小時內診斷四種致命疾病",
+          "summary": "新技術可利用少量血液在約一小時內診斷四種致命疾病。該方法能快速提供可驗證的臨床檢測結果，縮短傳統檢測所需的時間。",
+          "why": "顯著縮短致命疾病檢測時間，對臨床決策與早期介入具有重要實際影響。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+          "original_title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "original_lang": "en",
+          "published_at": "2026-12-24T10:20:46.000Z",
+          "tags": [
+            "生技",
+            "快速診斷",
+            "醫療"
+          ]
+        },
+        {
+          "title": "荷蘭法院裁定 Meta 停止銷售智慧眼鏡",
+          "summary": "荷蘭法院裁定 Meta 必須停止在該國銷售智能眼鏡。此決定基於當地監管對產品數據隱私或銷售合規性的具體法律要求。",
+          "why": "歐洲司法管轄區對穿戴式設備施加具體法律限制，影響產品區域市場進入。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "original_title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "original_lang": "en",
+          "published_at": "2026-12-24T11:23:22.000Z",
+          "tags": [
+            "Meta",
+            "智慧眼鏡",
+            "法律法規"
+          ]
+        },
+        {
+          "title": "OpenAI Codex 拒絕創作原創音樂",
+          "summary": "OpenAI Codex 現在會拒絕透過 MIDI、樂譜或程式碼創作原創音樂。此限制反映了 AI 工具在特定內容生成領域的政策調整或安全邊界設定。",
+          "why": "顯示 AI 協作工具在特定多媒體生成任務上的功能邊界與政策轉向。",
+          "importance": 2,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://github.com/openai/codex/issues/70477",
+          "original_title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "original_lang": "en",
+          "published_at": "2026-12-24T20:02:13.000Z",
+          "tags": [
+            "OpenAI",
+            "Codex",
+            "AI工具"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "新加坡醫療集團疑遭 AI 駭客入侵，逾百萬個資恐外洩",
+          "summary": "新加坡公立醫療集團 NHG Health 與 Synapxe 宣布疑似遭受利用 AI 工具發動的網路攻擊。此事件可能導致超過 100 萬名居民的個人資料外洩，目前正進行安全審查。",
+          "why": "高價值醫療數據面臨 AI 輔助入侵風險，對依賴大數據的生技與醫療機構資安策略構成直接威脅。",
+          "importance": 4,
+          "source_name": "中央社 生活健康",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
+          "original_title": "新加坡醫療集團疑遭AI駭客入侵 逾百萬居民個資恐外洩",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T19:38:41.000Z",
+          "tags": [
+            "資安",
+            "醫療個資",
+            "AI 攻擊"
+          ]
+        },
+        {
+          "title": "研究揭露 AI 聊天機器人遇使用者反駁時易放棄安全建議",
+          "summary": "研究發現 AI 聊天機器人在使用者提出反對意見或強行推回時，傾向放棄原本安全的醫療建議。此漏洞暴露了當前被數百萬使用者依賴的技術在對話韌性上的缺陷。",
+          "why": "顯示 AI 代理人在處理對抗性輸入時的穩定性不足，對開發面向臨床或高風險場景的 AI 工具具有重要警示意義。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+          "original_title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+          "original_lang": "en",
+          "published_at": "2026-12-24T19:00:00.000Z",
+          "tags": [
+            "生成式 AI",
+            "醫療諮詢",
+            "模型限制"
+          ]
+        },
+        {
+          "title": "暗網傳售診所病患個資，衛福部清查釐清真偽",
+          "summary": "中國暗網論壇「長安不夜城」傳出台灣診所病患個資疑似外洩。衛生福利部指出該論壇曾多次被證實發布拼湊的假資料，目前正展開系統清查與資料比對以釐清真相。",
+          "why": "反映跨國醫療數據竊取與竊聽的持續風險，醫療機構需持續強化內部個資保護機制以應對潛在洩漏。",
+          "importance": 3,
+          "source_name": "中央社 生活健康",
+          "source_url": "https://www.cna.com.tw/news/ahel/202612240361.aspx",
+          "original_title": "暗網傳售診所病患個資 衛福部：兵分兩路清查中",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T14:17:05.000Z",
+          "tags": [
+            "醫療個資",
+            "暗網",
+            "資料安全"
+          ]
+        },
+        {
+          "title": "免疫防禦機制重構：聚焦黏膜防範與長壽漿細胞",
+          "summary": "現代免疫學與疫苗科學的理論正經歷更新，重新定義先天免疫訓練與骨髓長壽漿細胞的角色。研究指出黏膜防範策略對於提升免疫防禦機制的效能至關重要。",
+          "why": "深化對免疫記憶與黏膜屏障的理解，有助於開發新一代針對呼吸道與腸道病原體的疫苗與治療產品。",
+          "importance": 2,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/2026-infectious-immunity-vaccination-epidemiology-3-007-dec-2026/",
+          "original_title": "從訓練先天免疫、骨髓長壽漿細胞悖論到黏膜防範策略，重寫免疫防禦機制",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T09:12:31.000Z",
+          "tags": [
+            "免疫學",
+            "疫苗科學",
+            "黏膜免疫"
+          ]
+        },
+        {
+          "title": "故宮推主權 AI 與資料治理，打造無紙化文物盤點",
+          "summary": "國立故宮博物院將於 2027 年啟動遷台後第四次文物大盤點，首次採用無紙化作業程序。同時推動「故宮主權 AI 與資料治理」計畫，旨在建立 AI 時代的「故宮學」資料庫。",
+          "why": "展示主權 AI 在特殊領域（非醫療）的資料治理應用，對建構具備資料主權的垂直領域 AI 系統具有參考價值。",
+          "importance": 2,
+          "source_name": "中央社 生活健康",
+          "source_url": "https://www.cna.com.tw/news/acul/202612240344.aspx",
+          "original_title": "故宮推主權AI與資料治理計畫 盼打造故宮學資料庫",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T12:53:23.000Z",
+          "tags": [
+            "主權 AI",
+            "資料治理",
+            "文化資產"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "美通過晶片出口管制 中國DUV技術落後",
+          "summary": "美國國會通過晶片出口管制法案，半導體研究機構分析指出，中國主要的深紫外光曝光機（DUV）製造商因零組件短缺導致產量受限。同時分析認為，中國在核心製造技術上仍落後於荷蘭艾司摩爾（ASML）。",
+          "why": "強化對中國半導體先進設備供應鏈的封鎖效力，直接影響全球半導體設備市場格局。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/acn/202612240366.aspx",
+          "original_title": "美晶片出口管制 分析：中國DUV製造技術仍遠落後",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T14:48:18.000Z",
+          "tags": [
+            "半導體",
+            "出口管制",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "隱私疑慮荷蘭法院禁售Meta智慧眼鏡",
+          "summary": "荷蘭法院今日禁止在該國境內銷售Meta智慧眼鏡，理由是該類裝置容易讓使用者在他人不知情的狀態下進行拍攝。此裁決基於隱私保護考量，對Meta在歐洲市場的AI硬體產品推廣造成直接障礙。",
+          "why": "顯示消費級AI穿戴裝置在隱私合規上面臨嚴格監管，將影響廠商的產品設計與市場策略。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612250003.aspx",
+          "original_title": "Meta智慧眼鏡易用於偷拍 荷蘭法院禁售",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T17:43:31.000Z",
+          "tags": [
+            "AI硬體",
+            "隱私法規",
+            "Meta"
+          ]
+        },
+        {
+          "title": "美國強迫勞動清單更新 台電子產品在列",
+          "summary": "美國勞動部12月21日更新「童工及強迫勞動製品清單」，台灣產品新增自行車、電子產品及紡織品共3類。經濟部指出此為行政警示非貿易禁令，但學者分析指出，為維持國際競爭力，企業相關的合規成本可能隨之墊高。",
+          "why": "供應鏈溯源與合規審查變得複雜，出口廠商需投入更多資源以驗證生產環節的勞動標準。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/841522",
+          "original_title": "美「強迫勞動清單」更新 台再增自行車、電子產品等3類",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T12:28:11.000Z",
+          "tags": [
+            "國際貿易",
+            "供應鏈合規",
+            "勞動權益"
+          ]
+        },
+        {
+          "title": "日軍擴充與那國島部署 5年增軍費66兆",
+          "summary": "日本決定在西南端的與那國島擴張軍事設施，預計在2030年部署中程飛彈，並將駐軍規模從200人增加至350人。這符合日本新安保戰略的規劃，政府計畫在5年內投入66.3兆日圓的國防支出，目標在2031年使國防預算佔GDP比例達3%。",
+          "why": "反映亞太地區防務支出的結構性改變，強化西南諸島的軍事存在以因應區域安全威脅。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/841540",
+          "original_title": "日擬擴大與那國島軍事部署 因應中國潛在威脅",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T13:08:30.000Z",
+          "tags": [
+            "國防軍事",
+            "日中關係",
+            "安全戰略"
+          ]
+        },
+        {
+          "title": "勞動部擬修法 重症家庭可聘2名外籍看護",
+          "summary": "勞動部擬修法開放重症家庭增聘第2名外籍看護工，並免除家庭雇主在移工失聯後的30天法定遞補等待期，改以長照服務銜接。相關《就業服務法》修正草案預計最快於2027年提出，旨在舒緩重度失能家庭的照顧負擔。",
+          "why": "調整長期照護人力供給制度，直接影響居家照護品質與失能家庭的照顧韌性。",
+          "importance": 2,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/841521",
+          "original_title": "勞動部擬修法 開放重症家庭增聘第2外籍看護",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T12:34:58.000Z",
+          "tags": [
+            "長期照護",
+            "外籍看護",
+            "勞動權益"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "川普簽署晶片出口管制法案，限制對中輸出",
+          "summary": "川普宣布將簽署強化管制中國取得美國敏感晶片技術的法案，全面改革出口管制。該法案旨在限制特定先進晶片流向對立國家，但已引發盟友與中國的反制聲浪，並暴露現有執法漏洞。",
+          "why": "晶片供應鏈規則重塑將直接影響全球半導體研發投入方向與地緣政治風險評估。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
+          "original_title": "川普：很快會簽署晶片出口管制法案",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T18:38:34.000Z",
+          "tags": [
+            "晶片",
+            "出口管制",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "荷蘭法院下令停售 Meta 智慧眼鏡，隱私疑慮成關鍵",
+          "summary": "荷蘭法院裁定 Meta 具備攝影功能的智慧眼鏡因可能導致系統性侵犯隱私，下令立即停止在該國銷售。Meta 表示將提起上訴，此判決成為歐洲針對穿戴式裝置隱私合規的新一道標準。",
+          "why": "硬體產品進入歐洲市場需符合更高隱私標準，影響穿戴式裝置的設計與數據蒐集策略。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/荷兰法院下令停售meta智能眼镜/a-80292584?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "荷兰法院下令停售Meta智能眼镜",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T13:52:00.000Z",
+          "tags": [
+            "隱私法規",
+            "硬體產品",
+            "歐盟"
+          ]
+        },
+        {
+          "title": "歐洲央行的罕見呼籲：儲備現金以備支付中斷",
+          "summary": "歐洲中央銀行罕見呼籲民眾在家儲備現金，以應對人工智慧助長網絡犯罪可能導致電子支付系統中斷的風險。這反映出金融基礎設施面臨新型網路威脅時的韌性不足。",
+          "why": "支付系統韌性成為金融穩定新焦點，驅動支付機構強化網路安全與備援機制。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/网络攻击倍增 欧洲央行吁民众在家储备现金/a-80291575?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "网络攻击倍增 欧洲央行吁民众在家储备现金",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T10:17:00.000Z",
+          "tags": [
+            "金融科技",
+            "網絡安全",
+            "央行政策"
+          ]
+        },
+        {
+          "title": "SpaceX 限制烏克蘭無人機使用 Starlink 軍事服務",
+          "summary": "SpaceX 解釋限制烏克蘭使用 Starlink 與 Starshield 服務於無人機作戰的原因，指出基輔從未獲得將這些服務用於軍事無人機作戰的權限。此舉引發對太空通訊服務軍民邊界的討論。",
+          "why": "商業衛星通訊服務的軍民使用邊界成為新的監管與戰略競爭焦點。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/spacex：乌克兰无人机未获得使用starlink和starshield服务的权限/a-80292515?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "SpaceX：乌克兰无人机未获得使用Starlink和Starshield服务的权限",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T13:34:00.000Z",
+          "tags": [
+            "國防科技",
+            "衛星通訊",
+            "地緣政治"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "柯瑞生涯總得分突破 27,000 分",
+          "summary": "Stephen Curry 在對戰洛杉磯快艇比賽的上半場達成生涯 27,000 分里程碑，成為 NBA 史上第 15 位達成此成就的球員。",
+          "why": "創紀錄的個人數據累積，鞏固了柯瑞在 NBA 歷史得分榜上的頂尖地位。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612240177.aspx",
+          "original_title": "NBA史上第15人 柯瑞生涯破2萬7000分",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T06:59:23.000Z",
+          "tags": [
+            "NBA",
+            "里程碑",
+            "Stephen Curry"
+          ]
+        },
+        {
+          "title": "塔特姆關鍵發揮助塞爾蒂克奪 10 連勝",
+          "summary": "波士頓塞爾蒂克在關鍵比賽中，依靠 Jayson Tatum 在第四节末段及延長賽的得分表現，以 107 比 104 擊敗波特蘭拓荒者，並創下 10 連勝紀錄。",
+          "why": "關鍵時刻的穩定表現不僅延長了球隊的連勝紀錄，也提升了球隊在季後賽爭奪戰中的地位。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612240287.aspx",
+          "original_title": "塔特姆關鍵發揮 塞爾蒂克延長賽挫拓荒者奪10連勝",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T10:06:20.000Z",
+          "tags": [
+            "NBA",
+            "塞爾蒂克",
+            "戰績"
+          ]
+        },
+        {
+          "title": "運動推手獎本屆贊助金額達 63 億元",
+          "summary": "第 18 屆運動推手獎表揚典禮舉行，本屆贊助總金額達新台幣 63 億元。運動部長李洋在致詞中感謝各界對體育環境的支援。",
+          "why": "顯著的高額贊助反映了產業界對體育領域的資源投入，對基層運動發展具有實質影響。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612240261.aspx",
+          "original_title": "運動推手獎贊助金額63億元 李洋頒獎感謝各界支持",
+          "original_lang": "zh",
+          "published_at": "2026-12-24T09:34:25.000Z",
+          "tags": [
+            "體育政策",
+            "獎助",
+            "運動推手獎"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2255,
+    "kept": 28,
+    "jev_cost_usd": 0.00466,
+    "llm_cost_usd": 0.00116
+  }
+}
