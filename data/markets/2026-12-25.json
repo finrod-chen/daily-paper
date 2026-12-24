@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T06:41:12.872+08:00",
+  "us_market_date": "2026-12-24",
+  "market_date": "2026-12-24",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/24 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 3,
+    "bear": 0,
+    "neutral": 9
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change_pct": 0.7114,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.284,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "S&P 500 Posts Weekly Gain Amid Broad Climb Led by Energy",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-weekly-gain-184506478.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.67,
+          "side": "skip"
+        },
+        {
+          "title": "Gabelli Funds’ Justin Bergner Thinks Santa Rally Came Earlier This Year, Forecasts Range-Bound S&P 500 In Early 2027",
+          "url": "https://stocktwits.com/news-articles/markets/equity/gabelli-funds-justin-bergner-thinks-santa-rally-came-earlier-this-year-forecasts-range-bound-s-and-p-500-in-early-2027/cNdlPb6RaJq?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.63,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 25187.15,
+      "change_pct": 0.632,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.214,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "快訊／美股開盤4大指數齊漲！道瓊上漲156點 台積電ADR漲0.15%",
+          "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E7%BE%8E%E8%82%A1%E9%96%8B%E7%9B%A44%E5%A4%A7%E6%8C%87%E6%95%B8%E9%BD%8A%E6%BC%B2-%E9%81%93%E7%93%8A%E4%B8%8A%E6%BC%B2156%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%BC%B20-15-144100881.html",
+          "source": "Yahoo奇摩",
+          "score": 0.82,
+          "side": "long"
+        },
+        {
+          "title": "Two Stocks Make Nasdaq's 142% Rally Look Small",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/two-stocks-nasdaqs-142-rally-171125256.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.62,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50539.15,
+      "change_pct": 0.8635,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.484,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Wow, it's the Dow back above 50K — what investors should glean from this rally",
+          "url": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "skip"
+        },
+        {
+          "title": "The Dow Has Regained Nearly 2,800 Points After a Sell-Off That Echoed 2018. Here's What Happened the Year After",
+          "url": "https://www.fool.com/investing/2026/12/24/the-dow-has-regained-nearly-2-800-points-after-a-sell-off-that-echoed-2018-here-s-what-happened-the-year-after/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.88,
+          "side": "long"
+        },
+        {
+          "title": "Stocks Climb on Tech Strength and Easing US-China Trade Tensions",
+          "url": "https://www.barchart.com/story/news/9429478/stocks-climb-on-tech-strength-and-easing-us-china-trade-tensions?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.74,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change_pct": -0.8953,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.086,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "“Just Two Stocks,” Micron and Nvidia, Drive About Half of Expected S&P Earnings Growth, Sonders Says. Index Funds Ride Them",
+          "url": "https://www.tikr.com/blog/just-two-stocks-micron-and-nvidia-drive-about-half-of-expected-sp-earnings-growth-sonders-says-index-funds-ride-them?ref=yahoofinance&tlnk=yf-261224-79vmrg7c&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.89,
+          "side": "skip"
+        },
+        {
+          "title": "‘Broadcom Is a Natural Winner as NVIDIA’s Reign Fades,’ Says Michael Burry. The Stock Is Up 28% in a Month. Here’s What It Means for a 65-Year-Old With $150,000 in AVGO",
+          "url": "https://247wallst.com/investing/2026/12/24/broadcom-is-a-natural-winner-as-nvidias-reign-fades-says-michael-burry-the-stock-is-up-28-in-a-month-heres-what-it-means-for-a-65-year-old-with-150000-in-avgo/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.85,
+          "side": "short"
+        },
+        {
+          "title": "〈美股早盤〉耶誕行情登場！美中貿易休戰激勵四大指數齊揚 道瓊漲逾200點、輝達勁揚",
+          "url": "https://news.cnyes.com/news/id/6704431",
+          "source": "鉅亨",
+          "score": 0.79,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38040.02,
+      "change_pct": 2.06,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.245,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "沒有永遠的敵人！外資5天狂掃878億變好朋友 專家點破台股沒W底關鍵",
+          "url": "https://tw.news.yahoo.com/%E6%B2%92%E6%9C%89%E6%B0%B8%E9%81%A0%E7%9A%84%E6%95%B5%E4%BA%BA-%E5%A4%96%E8%B3%875%E5%A4%A9%E7%8B%82%E6%8E%83878%E5%84%84%E8%AE%8A%E5%A5%BD%E6%9C%8B%E5%8F%8B-%E5%B0%88%E5%AE%B6%E9%BB%9E%E7%A0%B4%E5%8F%B0%E8%82%A1%E6%B2%92w%E5%BA%95%E9%97%9C%E9%8D%B5-095000369.html",
+          "source": "Yahoo奇摩",
+          "score": 0.92,
+          "side": "skip"
+        },
+        {
+          "title": "台股連假前站回3萬8 外資加碼253億、三大法人買超246.59億元",
+          "url": "https://news.cnyes.com/news/id/6703878",
+          "source": "鉅亨",
+          "score": 0.9,
+          "side": "skip"
+        },
+        {
+          "title": "三大法人口袋名單曝光！連13天狂買這「電子廠」 台積電單日買超近4千張僅排第十",
+          "url": "https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E5%8F%A3%E8%A2%8B%E5%90%8D%E5%96%AE%E6%9B%9D%E5%85%89-%E9%80%A313%E5%A4%A9%E7%8B%82%E8%B2%B7%E9%80%99-%E9%9B%BB%E5%AD%90%E5%BB%A0-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%96%AE%E6%97%A5%E8%B2%B7%E8%B6%85%E8%BF%914%E5%8D%83%E5%BC%B5%E5%83%85%E6%8E%92%E7%AC%AC%E5%8D%81-133000002.html",
+          "source": "Yahoo奇摩",
+          "score": 0.87,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 553.95,
+      "change_pct": 4.15,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.545,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "AI需求挺 Q3台商PCB廠產值年增飆增逾4成全年看1.23兆登頂",
+          "url": "https://news.cnyes.com/news/id/6703550",
+          "source": "鉅亨",
+          "score": 0.85,
+          "side": "long"
+        },
+        {
+          "title": "〈台股開盤〉漲逾700點重返38000點 信驊逆勢重挫跌破萬元",
+          "url": "https://news.cnyes.com/news/id/6703560",
+          "source": "鉅亨",
+          "score": 0.83,
+          "side": "long"
+        },
+        {
+          "title": "〈台股盤後〉反彈768點站回3萬8 連假前量能急凍創今年次低",
+          "url": "https://news.cnyes.com/news/id/6703844",
+          "source": "鉅亨",
+          "score": 0.72,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1306.13,
+      "change_pct": 2.17,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.327,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "聯發科蔡力行獲《經濟學人》肯定，市值突破2,000億美元！轉型績效顯現，2027年AI ASIC營收目標160億美元",
+          "url": "https://tw.news.yahoo.com/%E8%81%AF%E7%99%BC%E7%A7%91%E8%94%A1%E5%8A%9B%E8%A1%8C%E7%8D%B2-%E7%B6%93%E6%BF%9F%E5%AD%B8%E4%BA%BA-%E8%82%AF%E5%AE%9A-%E5%B8%82%E5%80%BC%E7%AA%81%E7%A0%B42-000%E5%84%84%E7%BE%8E%E5%85%83-144310678.html",
+          "source": "Yahoo奇摩",
+          "score": 0.89,
+          "side": "long"
+        },
+        {
+          "title": "川普猶豫晶片管制？「女股神」伍德逆勢加碼台積電 單日豪砸近3億元",
+          "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E7%8C%B6%E8%B1%AB%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6-%E5%A5%B3%E8%82%A1%E7%A5%9E-%E4%BC%8D%E5%BE%B7%E9%80%86%E5%8B%A2%E5%8A%A0%E7%A2%BC%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E5%96%AE%E6%97%A5%E8%B1%AA%E7%A0%B8%E8%BF%913%E5%84%84%E5%85%83-093400010.html",
+          "source": "Yahoo奇摩",
+          "score": 0.88,
+          "side": "long"
+        },
+        {
+          "title": "不怕晶片法案！女股神伍德單日砸3億加碼台積電 狂掃2.6萬股",
+          "url": "https://tw.news.yahoo.com/%E4%B8%8D%E6%80%95%E6%99%B6%E7%89%87%E6%B3%95%E6%A1%88-%E5%A5%B3%E8%82%A1%E7%A5%9E%E4%BC%8D%E5%BE%B7%E5%96%AE%E6%97%A5%E7%A0%B83%E5%84%84%E5%8A%A0%E7%A2%BC%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E7%8B%82%E6%8E%832-6%E8%90%AC%E8%82%A1-101500235.html",
+          "source": "Yahoo奇摩",
+          "score": 0.86,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 377.27,
+      "change_pct": 3.5,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.089,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "《價值型投資 最新產業研究報告》緯穎 (6669-TW) 美國晶片管制案過關，AI機櫃出貨會受影響嗎",
+          "url": "https://news.cnyes.com/news/id/6703847",
+          "source": "鉅亨",
+          "score": 0.89,
+          "side": "skip"
+        },
+        {
+          "title": "洗衣機商竟賣起輝達Blackwell！美媒翻查台灣、中國900萬頁文件揭密",
+          "url": "https://news.cnyes.com/news/id/6703718",
+          "source": "鉅亨",
+          "score": 0.45,
+          "side": "long"
+        },
+        {
+          "title": "技嘉伺服器助攻臺大奪SC26國際超級電腦競賽亞軍 持續培育AI與HPC人才",
+          "url": "https://news.cnyes.com/news/id/6703743",
+          "source": "鉅亨",
+          "score": 0.44,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.986,
+      "change_pct": -0.2778,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.23,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台幣〉美中貿易休兵點火！台股狂飆768點重返3萬8 新台幣強升5.3分",
+          "url": "https://news.cnyes.com/news/id/6704253",
+          "source": "鉅亨",
+          "score": 0.85,
+          "side": "short"
+        },
+        {
+          "title": "Fed近21年來首度在1月升息？市場押注機率達85%",
+          "url": "https://news.cnyes.com/news/id/6703799",
+          "source": "鉅亨",
+          "score": 0.37,
+          "side": "skip"
+        },
+        {
+          "title": "美國通膨居高不下 聯準會2027年升息計畫料繼續推進",
+          "url": "https://news.cnyes.com/news/id/6703405",
+          "source": "鉅亨",
+          "score": 0.35,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2015,
+      "change_pct": -1.5508,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.012,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "日銀總裁：AI動向為升息關鍵指標 審慎評估經濟雙重效應",
+          "url": "https://news.cnyes.com/news/id/6703811",
+          "source": "鉅亨",
+          "score": 0.29,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9437,
+      "change_pct": 0.2291,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.024,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈陸股盤後〉 中國宣布美中貿易休兵再延半年 三大指數走高",
+          "url": "https://news.cnyes.com/news/id/6703428",
+          "source": "鉅亨",
+          "score": 0.33,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.354,
+      "change_pct": -0.1368,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 952,
+    "long": {
+      "n": 469,
+      "hit": 217,
+      "avg": -0.3083
+    },
+    "short": {
+      "n": 212,
+      "hit": 100,
+      "avg": 0.2707
+    },
+    "skip": {
+      "n": 271,
+      "hit": 24
+    },
+    "base": {
+      "n": 952,
+      "hit": 490,
+      "avg": 0.0526
+    },
+    "kinds": {
+      "us": {
+        "n": 408,
+        "hit": 152
+      },
+      "index": {
+        "n": 113,
+        "hit": 59
+      },
+      "sector": {
+        "n": 286,
+        "hit": 93
+      },
+      "fx": {
+        "n": 145,
+        "hit": 37
+      }
+    },
+    "tokens": 767457,
+    "usd": 0.023
+  },
+  "warnings": [
+    "有 2 則新聞 Kairos 沒回應，明天再試"
+  ],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
