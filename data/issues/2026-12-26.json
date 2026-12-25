@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T07:01:01.152+08:00",
+  "edition": 47,
+  "headline": {
+    "title": "特朗普簽署美國芯片出口管制法案，中國威脅反制",
+    "summary": "美國總統特朗普確認將簽署旨在限制中國獲取先進人工智慧計算芯片的法案。中國外交部回應，若法案落地，北京將採取堅決的反制措施。",
+    "why": "先進運算與AI芯片的供應鏈進一步受到政治壁壘影響，將直接衝擊全球人工智慧硬體研發成本與取得難度。",
+    "importance": 5,
+    "source_name": "DW 中文",
+    "source_url": "https://www.dw.com/zh/特朗普改口称将签芯片法案-中国回应-必将坚决反制/a-80295500?maca=chi-rss-chi-all-1127-rdf",
+    "original_title": "特朗普改口称将签芯片法案 中国回应“必将坚决反制”",
+    "original_lang": "zh",
+    "published_at": "2026-12-25T11:29:00.000Z",
+    "tags": [
+      "半導体",
+      "地緣政治",
+      "貿易戰"
+    ]
+  },
+  "brief": "特朗普簽署美國晶片出口管制法案，中國威脅反制，同時美軍網路戰略鎖定北京並擴大人工智慧運用。美國國防部新戰略要求民間企業參與網路任務，與Anthropic公開掃描修補逾四千三百個開源軟體漏洞的資安動態形成呼應。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "荷蘭法院下令Meta停售智慧眼鏡",
+          "summary": "荷蘭阿姆斯特丹地方法院發布臨時禁令，要求 Meta 立即停止在荷蘭銷售涉案智慧眼鏡，理由是設計預見將導致大規模隱私侵害。Meta 已決定對該裁決提出上訴，並認為法院對產品及隱私保護機制的評估有誤。",
+          "why": "此裁決顯示歐盟地區對穿戴式裝置隱私監管趨嚴，可能影響相關硬體產品的市場策略與合規設計。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181672",
+          "original_title": "荷蘭法院下令Meta立即停售智慧眼鏡",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T12:12:01.000Z",
+          "tags": [
+            "隱私監管",
+            "硬體產品",
+            "Meta"
+          ]
+        },
+        {
+          "title": "Anthropic AI掃描開源軟體修補逾4,300漏洞",
+          "summary": "Anthropic 公開 OSS Scanner 成果，兩个月内通報 12,253 個高風險漏洞，其中 4,378 個已由維護者修補，修補率達 36%。整體處理 85,077 個問題中約 25% 已解決，包含資安漏洞與程式錯誤。",
+          "why": "量化數據顯示 AI 驅動的大規模漏洞掃描與協作修復流程有效提升了開源專案的安全基線。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181668",
+          "original_title": "Anthropic以AI掃描開源軟體兩個月，協助修補逾4,300個高風險與重大漏洞",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T12:12:43.000Z",
+          "tags": [
+            "開源軟體",
+            "資安修復",
+            "自動化工具"
+          ]
+        },
+        {
+          "title": "微軟揭露AI代理人網攻低成本特性",
+          "summary": "微軟揭露駭客伺服器配置不當暴露於網際網路，分析其與 AI 代理人的互動模式。研究指出 AI 網攻具高度自主性，且五天的推論成本僅 30 美元，大幅降低攻擊門檻。",
+          "why": "揭示 AI 降低資安攻擊成本與技術門檻的風險，對防禦策略與成本效益評估構成直接影響。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181673",
+          "original_title": "微軟揭露AI代理人網攻手法，5天網攻推論成本僅30美元",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T12:12:44.000Z",
+          "tags": [
+            "網路攻擊",
+            "AI代理人",
+            "微軟"
+          ]
+        },
+        {
+          "title": "Google公布AI代理人多層次監督架構",
+          "summary": "Google DeepMind 研究提出結合預設政策、環境檢查及 AI 推理的 Security Oversight Agent 架構。該多層監督機制取代單一監控器，使開源攻擊框架的成功率降至原本的四分之一。",
+          "why": "提供可驗證的量化結果，證明多層監督機制能顯著降低惡意 AI 代理人的攻擊成功率，有助提升系統安全性。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181678",
+          "original_title": "Google公布AI代理人行為的多層次監督架構，攻擊成功率降至原本的四分之一",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T05:12:55.000Z",
+          "tags": [
+            "AI安全",
+            "監督架構",
+            "Google DeepMind"
+          ]
+        },
+        {
+          "title": "Google開源GNM Prediction本機3D頭部模型工具",
+          "summary": "Google 開源 GNM Prediction 工具，可從單張 RGB 照片或影片生成本機 3D 頭部網格模型。該工具輸出 68 個 OpenXR 臉部表情權重，並採用 Apache 2.0 授權，全程於本機執行。",
+          "why": "提供免雲端依賴的開源解決方案，適用於需要隱私保護的臉部追蹤與虛擬化身應用開發。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43248-google-gnm-prediction-open-source-photo-video-3d-head-openxr-68-blendshapes-local",
+          "original_title": "Google 開源 GNM Prediction，單張照片或影片就能在本機估出 3D 頭部模型與 68 種臉部表情",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T04:04:00.000Z",
+          "tags": [
+            "3D重建",
+            "開源工具",
+            "表情追蹤"
+          ]
+        },
+        {
+          "title": "駭客利用AI攻擊PaperCut列印管理系統",
+          "summary": "PaperCut 發布資安警告，駭客利用 AI 串連多個漏洞攻擊對外開放的 PaperCut NG 及 MF 伺服器。因官方安全更新預計 12 月 29 日釋出，原廠建議管理人員立即封鎖外部連線並檢查入侵跡象。",
+          "why": "顯示 AI 加速漏洞利用鏈接的速度，企業需針對特定暴露於網際網路的內部系統即時採取封鎖措施。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181677",
+          "original_title": "駭客利用AI串連多個漏洞攻擊PaperCut列印管理系統，原廠籲立即封鎖外部存取",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T05:12:51.000Z",
+          "tags": [
+            "資安警訊",
+            "AI攻擊",
+            "列印系統"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "NixOS 發現偽裝更新服務之惡意後門",
+          "summary": "使用者在 NixOS 系統中发现一个伪装成 Nix 更新服务的后门。该恶意组件已嵌入系统，利用合法更新机制隐藏其存在。此事件突显了依赖自动化更新管道可能带来的严重供应链安全风险。",
+          "why": "對採用自動化部署與更新策略的團隊而言，此案例提供了驗證供應鏈完整性與監控系統狀態的重要實例。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+          "original_title": "Found a backdoor on my NixOS laptop",
+          "original_lang": "en",
+          "published_at": "2026-12-25T14:59:10.000Z",
+          "tags": [
+            "資安",
+            "Linux"
+          ]
+        },
+        {
+          "title": "Freenet 發布 1.0 穩定版",
+          "summary": "去中心化網路專案 Freenet 發布了 1.0 穩定版本。此版本標誌著其在分散式內容儲存與隱私保護技術上的重大進展，並開始向穩定生產環境邁進。",
+          "why": "評估新興分散式基礎設施在資料隱私與韌性方面的潛力，對規劃下一代儲存與通訊架構具參考價值。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://freenet.org/about/news/freenet-1-0/",
+          "original_title": "Freenet 1.0",
+          "original_lang": "en",
+          "published_at": "2026-12-25T18:01:56.000Z",
+          "tags": [
+            "分散式系統",
+            "隱私技術"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "AI 協助識別致命腦癌弱點，有望使腫瘤轉為溫和狀態",
+          "summary": "歐洲分子生物學實驗室與德國癌症研究機構利用 AI 技術分析數據，識別出多形性膠質母細胞瘤（Glioblastoma）的關鍵弱點。研究顯示該弱點有助於將高度惡性的腫瘤細胞導向較為溫和的狀態，為治療成人最常見的致命腦瘤提供新途徑。",
+          "why": "為目前難以根治的致死率高腦瘤提供新的干預方向，可能改變標準化治療方案。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
+          "original_title": "AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T07:30:25.000Z",
+          "tags": [
+            "AI醫療",
+            "腦腫瘤",
+            "癌症研究"
+          ]
+        },
+        {
+          "title": "腸道菌毒素致 DNA 損傷，揭示童年種下大腸癌病因",
+          "summary": "研究指出腸道菌產生的毒素會導致 DNA 損傷，這被認為是童年時期種下大腸癌病因的關鍵機制。此發現解釋了近年大腸癌病例年輕化的趨勢，將研究焦點從單純的生活習慣轉向微生物群對細胞的長期影響。",
+          "why": "提供針對年輕患者預防大腸癌的生物標記與早期干預機制，有助於篩檢策略調整。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/25/gut-bacterial-toxins-damage-dna-and-increase-colorectal-cancer-risk/",
+          "original_title": "腸道菌毒素導致 DNA 損傷，可能童年就種下大腸癌的病因",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T05:00:27.000Z",
+          "tags": [
+            "大腸癌",
+            "腸道菌",
+            "DNA損傷"
+          ]
+        },
+        {
+          "title": "BioAge 臨床試驗未達預期，調整心血管藥物研發策略",
+          "summary": "BioAge 因臨床試驗數據未達預期，被迫調整其心血管藥物研發策略。此事件反映了生技產業在臨床階段面臨的高風險環境，以及公司對數據結果的即時反應與決策機制。",
+          "why": "顯示臨床數據對生技公司資產組合與研發路線的決定性影響，是產業風險管理的重要案例。",
+          "importance": 3,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/bioage%E8%87%A8%E5%BA%8A%E8%A9%A6%E9%A9%97%E6%95%B8%E6%93%9A%E6%9C%AA%E9%81%94%E9%A0%90%E6%9C%9F%E8%A2%AB%E8%BF%AB%E8%AA%BF%E6%95%B4%E5%BF%83%E8%A1%80%E7%AE%A1%E8%97%A5%E7%89%A9%E7%A0%94%E7%99%BC/",
+          "original_title": "BioAge臨床試驗數據未達預期被迫調整心血管藥物研發策略",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T07:59:55.000Z",
+          "tags": [
+            "臨床試驗",
+            "心血管",
+            "生技產業"
+          ]
+        },
+        {
+          "title": "研究：補充維生素 D 僅對缺乏者有效，有望降 13% 癌症死亡率",
+          "summary": "研究發現補充維生素 D 有望降低 13% 的癌症死亡率，但此效益僅限於原本維生素 D 缺乏的族群。研究強調針對缺乏者補充的臨床價值，而非對所有癌症患者普遍適用。",
+          "why": "為癌症支持治療提供分層介入依據，避免無針對性的補充策略。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/25/vitamin-d-cancer-mortality-reduction-deficient-13-percent/",
+          "original_title": "研究：補充維生素 D 有望降 13% 癌症死亡率，但僅對「缺乏者」有效",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T00:30:59.000Z",
+          "tags": [
+            "維生素D",
+            "癌症死亡率",
+            "預防醫學"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "美晶片管制趨嚴 台廠合規壓力增",
+          "summary": "美國新晶片管制規範主要針對多層轉手與流向不明的客戶，對主打大型雲端服務供應商的台廠影響有限。經濟部長龔明鑫表態將配合遵守，但業界指出合規成本將影響營業利益率。",
+          "why": "改變國際半導體貿易合規標準，直接影響台灣供應鏈管理策略與營業成本結構。",
+          "importance": 5,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612250074.aspx",
+          "original_title": "美國晶片出口管制趨嚴 台廠帳上庫存與資金壓力漸增",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T04:14:12.000Z",
+          "tags": [
+            "晶片管制",
+            "台灣供應鏈",
+            "美國出口管制"
+          ]
+        },
+        {
+          "title": "日砸754億開發深海稀土 目標2031商業化",
+          "summary": "日本計劃五年投入約3700億日圓（約754.3億台幣），於南鳥島近海開採深海稀土，力拚2031年商業化。明年2月將進行50天海上試採，挑戰從5600公尺深處抽取稀土泥漿並測試精煉。",
+          "why": "嘗試建立替代中國供應的稀土供應鏈，可能長期影響關鍵原材料價格與供應安全。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612250203.aspx",
+          "original_title": "日本5年砸754億開發深海稀土 力拚2031年度商業化",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T10:13:53.000Z",
+          "tags": [
+            "稀土資源",
+            "日本科技",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "經濟部長預測2026成長率13.54%",
+          "summary": "經濟部長龔明鑫預測台灣2026年經濟成長率可能達13.54%，強調部分高科技訂單能見度已至2029年，且有廠商預定2030年後土地。他認為AI實質發展不可逆，不擔心短期波動。",
+          "why": "提供宏观產業預測數據，協助評估長期資本支出與市場擴張策略。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612250222.aspx",
+          "original_title": "龔明鑫：不擔心AI短期風雨 有廠商預定2030年後土地",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T11:35:34.000Z",
+          "tags": [
+            "台灣經濟",
+            "AI產業",
+            "產業趨勢"
+          ]
+        },
+        {
+          "title": "美議員推晶片聯盟 台指期夜盤翻黑",
+          "summary": "美國民主黨眾議員福斯特提出晶片聯盟構想，點名台灣與日本參與，並預告2027年推出更嚴管制措施。受此影響，費半指數收跌88點，台指期夜盤下跌299點。",
+          "why": "預示未來可能出現排他性的技術同盟結構，影響全球半導體資源分配與市場進入門檻。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/841707",
+          "original_title": "美眾議員福斯特提晶片聯盟構想 點名台、日齊參與",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T12:24:38.000Z",
+          "tags": [
+            "晶片聯盟",
+            "美國政治",
+            "股市波動"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "美國國防部發布新網路戰略，鎖定中國並擴大AI運用",
+          "summary": "美國國防部發布新版網路戰略，將中國列為首要疑慮來源，並擴大運用人工智慧應對威脅。該戰略同時主張讓民間企業直接參與網路軍事任務，以對外國敵手採取更主動的應對。",
+          "why": "軍事與民間基礎設施的網路防衛標準將隨之改變，企業端需留意與軍方結合的AI資安應用發展。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612250248.aspx",
+          "original_title": "美國防部發布新網路戰略 納入民間參與、考量AI及鎖定中國",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T15:42:39.000Z",
+          "tags": [
+            "國家安全",
+            "人工智慧",
+            "網路戰"
+          ]
+        },
+        {
+          "title": "伊朗無人機發現NVIDIA先進晶片，反映管制漏洞",
+          "summary": "美國情報機構在檢查一批伊朗無人機時，發現內部裝載有NVIDIA的Jetson Thor等晶片。此發現顯示受限的先進AI晶片正透過其他管道流入伊朗。",
+          "why": "顯示先進AI運算核心的出口管制與追蹤存在實質漏洞，對晶片供應鏈的合規管控與地緣政治風險評估具有參考價值。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/伊朗无人机里惊现nvidia芯片/a-80296213?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "伊朗无人机里惊现NVIDIA芯片",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T15:07:00.000Z",
+          "tags": [
+            "半導体",
+            "出口管制",
+            "無人機"
+          ]
+        },
+        {
+          "title": "剛果金夏沙暴雨成災，至少115人喪生",
+          "summary": "剛果民主共和國首都金夏沙連日遭受豪雨，洪水沖毀道路、房屋遭泥流掩埋並引發山崩。官方指出，災難已至少造成115人死亡、12人失蹤，搜救工作仍在進行。",
+          "why": "極端天氣導致重大人道危機與基礎設施中斷，凸顯氣候變遷對發展中國家安全穩定的直接衝擊。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612260005.aspx",
+          "original_title": "民主剛果首都金夏沙暴雨成災 至少115人死亡、12人失蹤",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T20:46:59.000Z",
+          "tags": [
+            "天災",
+            "洪水",
+            "非洲"
+          ]
+        },
+        {
+          "title": "荷蘭法院禁售Meta智慧眼鏡，公司擬上訴",
+          "summary": "荷蘭法院宣布禁售Meta智慧眼鏡，認為其產品與隱私保護措施存在問題。Meta公司已表示將提起上訴，並批評該決定是基於對其產品和隱私保護措施的錯誤評估。",
+          "why": "消費級AI穿戴裝置在歐洲市場的隱私與監管風險上升，可能影響相關科技產品在該地區的商品化與合規策略。",
+          "importance": 2,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/c64ggpg427nro/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "荷蘭法院宣布禁售Meta智慧眼鏡",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T09:56:28.000Z",
+          "tags": [
+            "消費電子",
+            "隱私",
+            "Meta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "尼克與湯斯簽下4年2.2億美元延長約",
+          "summary": "NBA紐約尼克與中鋒湯斯達成協議，簽下為期4年、價值2.2億美元的延長合約，契約將持續至2031年。湯斯的經紀人向法新社證實了這項交易細節。",
+          "why": "鎖定球隊核心主力，降低長期薪資結構不確定性。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612250105.aspx",
+          "original_title": "NBA尼克與湯斯達協議 4年2.2億美元續約至2031年",
+          "original_lang": "zh",
+          "published_at": "2026-12-25T05:38:21.000Z",
+          "tags": [
+            "NBA",
+            "球員合約"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2315,
+    "kept": 22,
+    "jev_cost_usd": 0.004173,
+    "llm_cost_usd": 0.00096
+  }
+}
