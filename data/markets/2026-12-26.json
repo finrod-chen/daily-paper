@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T06:41:22.573+08:00",
+  "us_market_date": "2026-12-24",
+  "market_date": "2026-12-24",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/24 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 0,
+    "bear": 0,
+    "neutral": 12
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change_pct": 0.7114,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.104,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+          "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.94,
+          "side": "skip"
+        },
+        {
+          "title": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
+          "url": "https://news.cnyes.com/news/id/6704756",
+          "source": "鉅亨",
+          "score": 0.6,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 25187.15,
+      "change_pct": 0.632,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.083,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-watch-200945838.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.83,
+          "side": "skip"
+        },
+        {
+          "title": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
+          "url": "https://www.fool.com/investing/2026/12/25/4-stocks-with-50-upside-buy-before-2027-wall-street/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.63,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50539.15,
+      "change_pct": 0.8635,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.182,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "美股耶誕夜收紅 道瓊漲逾400點、台積電ADR小跌0.5%",
+          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E8%80%B6%E8%AA%95%E5%A4%9C%E6%94%B6%E7%B4%85-%E9%81%93%E7%93%8A%E6%BC%B2%E9%80%BE400%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%B0%8F%E8%B7%8C0-5-231902286.html",
+          "source": "Yahoo奇摩",
+          "score": 0.78,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change_pct": -0.8953,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.083,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+          "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders",
+          "url": "https://www.tikr.com/blog/opinion-ais-capex-boom-will-probably-crest-by-end-of-2027-per-gary-gensler-thats-a-warning-for-nvidia-holders?ref=yahoofinance&tlnk=yf-261225-m3rw5mf8&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.83,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38040.02,
+      "change_pct": 2.06,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.034,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "雞排之約時間定了！哲哲再喊台股「V轉挑戰4.2萬點」 另曝明年6萬K加碼計畫",
+          "url": "https://tw.stock.yahoo.com/news/%E9%9B%9E%E6%8E%92%E4%B9%8B%E7%B4%84%E6%99%82%E9%96%93%E5%AE%9A%E4%BA%86-%E5%93%B2%E5%93%B2%E5%86%8D%E5%96%8A%E5%8F%B0%E8%82%A1-v%E8%BD%89%E6%8C%91%E6%88%B04-2%E8%90%AC%E9%BB%9E-%E5%8F%A6%E6%9B%9D%E6%98%8E%E5%B9%B46%E8%90%ACk%E5%8A%A0%E7%A2%BC%E8%A8%88%E7%95%AB-104500051.html",
+          "source": "Yahoo奇摩",
+          "score": 0.8,
+          "side": "skip"
+        },
+        {
+          "title": "川普晶片管制再出招！台指期夜盤紅翻黑 台股下週不妙？",
+          "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E5%86%8D%E5%87%BA%E6%8B%9B-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E7%B4%85%E7%BF%BB%E9%BB%91-%E5%8F%B0%E8%82%A1%E4%B8%8B%E9%80%B1%E4%B8%8D%E5%A6%99-112300580.html",
+          "source": "Yahoo奇摩",
+          "score": 0.56,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 553.95,
+      "change_pct": 4.15,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1306.13,
+      "change_pct": 2.17,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.035,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "分析：美晶片管制對台積電影響有限 留意台廠客戶結構",
+          "url": "https://tw.stock.yahoo.com/news/%E5%88%86%E6%9E%90-%E7%BE%8E%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E5%B0%8D%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BD%B1%E9%9F%BF%E6%9C%89%E9%99%90-%E7%95%99%E6%84%8F%E5%8F%B0%E5%BB%A0%E5%AE%A2%E6%88%B6%E7%B5%90%E6%A7%8B-023425950.html",
+          "source": "Yahoo奇摩",
+          "score": 0.92,
+          "side": "skip"
+        },
+        {
+          "title": "川普將簽晶片出口管制法案 分析師：對台積電影響有限 留意台廠客戶結構",
+          "url": "https://tw.news.yahoo.com/%E5%B7%9D%E6%99%AE%E5%B0%87%E7%B0%BD%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E5%88%86%E6%9E%90%E5%B8%AB%EF%BC%9A%E5%B0%8D%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%BD%B1%E9%9F%BF%E6%9C%89%E9%99%90-%E7%95%99%E6%84%8F%E5%8F%B0%E5%BB%A0%E5%AE%A2%E6%88%B6%E7%B5%90%E6%A7%8B-024607268.html",
+          "source": "Yahoo奇摩",
+          "score": 0.83,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 377.27,
+      "change_pct": 3.5,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.148,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "OpenAI建轉型學院 鴻海受惠",
+          "url": "https://tw.news.yahoo.com/openai%E5%BB%BA%E8%BD%89%E5%9E%8B%E5%AD%B8%E9%99%A2-%E9%B4%BB%E6%B5%B7%E5%8F%97%E6%83%A0-221716774.html",
+          "source": "Yahoo奇摩",
+          "score": 0.74,
+          "side": "skip"
+        },
+        {
+          "title": "瞄準日本餐飲缺工 致伸攜手鴻海打造45公分走道送餐機器人",
+          "url": "https://tw.stock.yahoo.com/news/%E7%9E%84%E6%BA%96%E6%97%A5%E6%9C%AC%E9%A4%90%E9%A3%B2%E7%BC%BA%E5%B7%A5-%E8%87%B4%E4%BC%B8%E6%94%9C%E6%89%8B%E9%B4%BB%E6%B5%B7%E6%89%93%E9%80%A045%E5%85%AC%E5%88%86%E8%B5%B0%E9%81%93%E9%80%81%E9%A4%90%E6%A9%9F%E5%99%A8%E4%BA%BA-092911826.html",
+          "source": "Yahoo奇摩",
+          "score": 0.58,
+          "side": "skip"
+        },
+        {
+          "title": "「女股神」AI持股大洗牌！砸近2,000萬美元加碼台積電 輝達持股近腰斬",
+          "url": "https://tw.news.yahoo.com/%E5%A5%B3%E8%82%A1%E7%A5%9E-ai%E6%8C%81%E8%82%A1%E5%A4%A7%E6%B4%97%E7%89%8C-%E8%BC%9D%E9%81%94%E9%81%AD%E7%A0%8D%E9%80%BE4%E6%88%90-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%8D%B2%E8%BF%912-000%E8%90%AC%E7%BE%8E%E5%85%83%E5%8A%A0%E7%A2%BC-064449741.html",
+          "source": "Yahoo奇摩",
+          "score": 0.29,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.983,
+      "change_pct": -0.2139,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.173,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "華爾街對2027年美股展望分歧大！標普500最高看9000點、AI泡沫與Fed利率成最大變數",
+          "url": "https://news.cnyes.com/news/id/6704756",
+          "source": "鉅亨",
+          "score": 0.39,
+          "side": "skip"
+        },
+        {
+          "title": "華爾街押注聯準會2027年利率走向分歧擴大！最鷹派與最鴿派預測差125個基點",
+          "url": "https://news.cnyes.com/news/id/6704637",
+          "source": "鉅亨",
+          "score": 0.38,
+          "side": "skip"
+        },
+        {
+          "title": "美股投資人歡慶聖誕行情！華爾街看好2027年續漲 但好光景能持續多久？",
+          "url": "https://news.cnyes.com/news/id/6704641",
+          "source": "鉅亨",
+          "score": 0.33,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2015,
+      "change_pct": -1.3522,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9406,
+      "change_pct": -0.0324,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.328,
+      "change_pct": 0.1258,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 933,
+    "long": {
+      "n": 465,
+      "hit": 213,
+      "avg": -0.323
+    },
+    "short": {
+      "n": 203,
+      "hit": 100,
+      "avg": 0.4782
+    },
+    "skip": {
+      "n": 265,
+      "hit": 26
+    },
+    "base": {
+      "n": 933,
+      "hit": 469,
+      "avg": -0.0104
+    },
+    "kinds": {
+      "us": {
+        "n": 399,
+        "hit": 149
+      },
+      "index": {
+        "n": 110,
+        "hit": 59
+      },
+      "sector": {
+        "n": 277,
+        "hit": 92
+      },
+      "fx": {
+        "n": 147,
+        "hit": 39
+      }
+    },
+    "tokens": 759245,
+    "usd": 0.0228
+  },
+  "warnings": [
+    "有 15 則新聞 Kairos 沒回應，明天再試"
+  ],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
