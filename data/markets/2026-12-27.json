@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:41:06.766+08:00",
+  "us_market_date": "2026-12-24",
+  "market_date": "2026-12-24",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/24 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 2,
+    "bear": 1,
+    "neutral": 9
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change_pct": 0.7114,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.323,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "41% of S&P 500 Stocks Couldn’t Beat Treasury Bills This Year",
+          "url": "https://247wallst.com/investing/2026/12/26/41-of-sp-500-stocks-couldnt-beat-treasury-bills-this-year/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.83,
+          "side": "skip"
+        },
+        {
+          "title": "Is Wall Street too bullish for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-too-bullish-2027-162121059.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.74,
+          "side": "skip"
+        },
+        {
+          "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
+          "url": "https://news.cnyes.com/news/id/6705370",
+          "source": "鉅亨",
+          "score": 0.5,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 25187.15,
+      "change_pct": 0.632,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.17,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Apple “Will Get Consumer AI Right,” per Josh Brown. Mark Gurman Says It Can’t Catch Up. Who’s Right?",
+          "url": "https://www.tikr.com/blog/apple-will-get-consumer-ai-right-per-josh-brown-mark-gurman-says-it-cant-catch-up-whos-right?ref=yahoofinance&tlnk=yf-261226-3wrxp6x8&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.83,
+          "side": "skip"
+        },
+        {
+          "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
+          "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.71,
+          "side": "skip"
+        },
+        {
+          "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+          "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.57,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50539.15,
+      "change_pct": 0.8635,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.108,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Playing the \"Dogs of the Dow\" Strategy in 2027? You'll Need a Turnaround in this 5%-Yielding Iconic Brand.",
+          "url": "https://www.fool.com/investing/2026/12/26/playing-the-dogs-of-the-dow-strategy-in-2027-you-ll-need-a-turnaround-in-this-5-yielding-iconic-brand/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.88,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change_pct": -0.8953,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.154,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "硬體狂歡正步入尾聲？高盛：AI投資2027需「拿出成績」、聚焦應用端、輝達遭列「待證明」名單",
+          "url": "https://news.cnyes.com/news/id/6704757",
+          "source": "鉅亨",
+          "score": 0.8,
+          "side": "short"
+        },
+        {
+          "title": "輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢",
+          "url": "https://news.cnyes.com/news/id/6704992",
+          "source": "鉅亨",
+          "score": 0.79,
+          "side": "short"
+        },
+        {
+          "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+          "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.76,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38040.02,
+      "change_pct": 2.06,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.227,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股10萬點不夠看？吳嘉隆喊13萬點起跳：台積電EPS要站上300元",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A110%E8%90%AC%E9%BB%9E%E4%B8%8D%E5%A4%A0%E7%9C%8B-%E5%90%B3%E5%98%89%E9%9A%86%E5%96%8A13%E8%90%AC%E9%BB%9E%E8%B5%B7%E8%B7%B3-%E5%8F%B0%E7%A9%8D%E9%9B%BBeps%E8%A6%81%E7%AB%99%E4%B8%8A300%E5%85%83-040000297.html",
+          "source": "Yahoo奇摩",
+          "score": 0.84,
+          "side": "skip"
+        },
+        {
+          "title": "AI伺服器淪提款機！外資出清「這2檔」6.5萬張 連賣鴻海2週帶走167億元",
+          "url": "https://tw.stock.yahoo.com/news/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%B7%AA%E6%8F%90%E6%AC%BE%E6%A9%9F-%E5%A4%96%E8%B3%87%E5%87%BA%E6%B8%85-%E9%80%992%E6%AA%94-6-5%E8%90%AC%E5%BC%B5-115000030.html",
+          "source": "Yahoo奇摩",
+          "score": 0.8,
+          "side": "skip"
+        },
+        {
+          "title": "台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A11%E6%9C%88%E5%BA%95%E6%8B%9A4%E8%90%AC4%E9%BB%9E-%E5%A4%96%E8%B3%87%E6%A9%AB%E6%8E%83-%E9%80%9915%E6%AA%94-%E5%8F%B0%E5%85%89%E9%9B%BBeps%E6%9A%B4%E5%A2%9E165-%E5%8F%97%E9%9D%92%E7%9D%9E-080700844.html",
+          "source": "Yahoo奇摩",
+          "score": 0.74,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 553.95,
+      "change_pct": 4.15,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.088,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A11%E6%9C%88%E5%BA%95%E6%8B%9A4%E8%90%AC4%E9%BB%9E-%E5%A4%96%E8%B3%87%E6%A9%AB%E6%8E%83-%E9%80%9915%E6%AA%94-%E5%8F%B0%E5%85%89%E9%9B%BBeps%E6%9A%B4%E5%A2%9E165-%E5%8F%97%E9%9D%92%E7%9D%9E-080700844.html",
+          "source": "Yahoo奇摩",
+          "score": 0.79,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1306.13,
+      "change_pct": 2.17,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.377,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台積電產能利用率逼近97%！外媒爆明年Q1先進製程漲價5至10%",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%94%A2%E8%83%BD%E5%88%A9%E7%94%A8%E7%8E%87%E9%80%BC%E8%BF%9197-%E5%A4%96%E5%AA%92%E7%88%86%E6%98%8E%E5%B9%B4q1%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E6%BC%B2%E5%83%B95%E8%87%B310-124100183.html",
+          "source": "Yahoo奇摩",
+          "score": 0.9,
+          "side": "long"
+        },
+        {
+          "title": "台積電傳要漲價了！明年97%產能已被搶光 第一季起先進製程「漲幅上看10%」",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%82%B3%E8%A6%81%E6%BC%B2%E5%83%B9%E4%BA%86-%E6%98%8E%E5%B9%B497-%E7%94%A2%E8%83%BD%E5%B7%B2%E8%A2%AB%E6%90%B6%E5%85%89-%E7%AC%AC-%E5%AD%A3%E8%B5%B7%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B-083154881.html",
+          "source": "Yahoo奇摩",
+          "score": 0.86,
+          "side": "long"
+        },
+        {
+          "title": "外媒分析台積電致勝秘密！全球晶圓代工市占達72.3%、狠甩三星65.7個百分點",
+          "url": "https://news.cnyes.com/news/id/6705440",
+          "source": "鉅亨",
+          "score": 0.81,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 377.27,
+      "change_pct": 3.5,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.385,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "出口管制掀逆風 技嘉喊明年仍高度成長 華碩AI伺服器訂單續增",
+          "url": "https://news.cnyes.com/news/id/6704491",
+          "source": "鉅亨",
+          "score": 0.96,
+          "side": "short"
+        },
+        {
+          "title": "AI伺服器淪提款機！外資出清「這2檔」6.5萬張 連賣鴻海2週帶走167億元",
+          "url": "https://tw.stock.yahoo.com/news/ai%E4%BC%BA%E6%9C%8D%E5%99%A8%E6%B7%AA%E6%8F%90%E6%AC%BE%E6%A9%9F-%E5%A4%96%E8%B3%87%E5%87%BA%E6%B8%85-%E9%80%992%E6%AA%94-6-5%E8%90%AC%E5%BC%B5-115000030.html",
+          "source": "Yahoo奇摩",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "美超微業務、鴻海內鬼全入列！《紐時》揭陸企走私輝達晶片手法",
+          "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%B6%85%E5%BE%AE%E6%A5%AD%E5%8B%99-%E9%B4%BB%E6%B5%B7%E5%85%A7%E9%AC%BC%E5%85%A8%E5%85%A5%E5%88%97-%E7%B4%90%E6%99%82-%E6%8F%AD%E9%99%B8%E4%BC%81%E8%B5%B0%E7%A7%81%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E6%89%8B%E6%B3%95-023314108.html",
+          "source": "Yahoo奇摩",
+          "score": 0.84,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 32.983,
+      "change_pct": -0.2139,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.154,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
+          "url": "https://news.cnyes.com/news/id/6705370",
+          "source": "鉅亨",
+          "score": 0.38,
+          "side": "skip"
+        },
+        {
+          "title": "外資2027年展望！通膨壓力未退、美股多空分歧 AI資本支出飆至9250億美元",
+          "url": "https://news.cnyes.com/news/id/6705371",
+          "source": "鉅亨",
+          "score": 0.38,
+          "side": "skip"
+        },
+        {
+          "title": "「晶片美元」接棒石油美元！皮塞克：亞洲資金流向美股 AI熱潮無論續漲或破滅都吃虧",
+          "url": "https://news.cnyes.com/news/id/6701052",
+          "source": "鉅亨",
+          "score": 0.36,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2015,
+      "change_pct": -1.3522,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.944,
+      "change_pct": 0.0364,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.328,
+      "change_pct": 0.1258,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 936,
+    "long": {
+      "n": 465,
+      "hit": 213,
+      "avg": -0.323
+    },
+    "short": {
+      "n": 203,
+      "hit": 100,
+      "avg": 0.4782
+    },
+    "skip": {
+      "n": 268,
+      "hit": 29
+    },
+    "base": {
+      "n": 936,
+      "hit": 469,
+      "avg": -0.0103
+    },
+    "kinds": {
+      "us": {
+        "n": 399,
+        "hit": 149
+      },
+      "index": {
+        "n": 110,
+        "hit": 59
+      },
+      "sector": {
+        "n": 277,
+        "hit": 92
+      },
+      "fx": {
+        "n": 150,
+        "hit": 42
+      }
+    },
+    "tokens": 779713,
+    "usd": 0.0234
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
