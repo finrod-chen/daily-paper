@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T07:01:14.497+08:00",
+  "edition": 48,
+  "headline": {
+    "title": "川普擬簽晶片管制新法 中方斥破壞經貿秩序",
+    "summary": "美國國會通過嚴格的晶片出口管制包裹法案，總統川普表態將簽署，中國商務部批評此舉破壞國際經貿秩序。紐約時報報導，中方透過間諜吸收人才、隱匿中資身分挖角等手法取得台積電半導體技術，新竹地區檢方過去7年處理超過60起相關案件。學者示警中小型企業恐成為防堵破口，建議強化跨部會合作。",
+    "why": "出口管制加嚴將直接影響全球半導體供應鏈布局，對生技與 AI 產業依賴的晶片硬體基礎設施構成潛在斷供風險。",
+    "importance": 5,
+    "source_name": "公視新聞",
+    "source_url": "https://news.pts.org.tw/article/841766",
+    "original_title": "7年來查逾60件中藉挖角竊機密 學者籲政府強化跨部會合作",
+    "original_lang": "zh",
+    "published_at": "2026-12-26T12:03:27.000Z",
+    "tags": [
+      "晶片管制",
+      "資安",
+      "地緣政治"
+    ]
+  },
+  "brief": "美國總統川普擬簽署晶片出口管制法，中國警告此舉恐引發貿易戰並批評其破壞經貿秩序。芬蘭在擊落疑似俄羅斯飛彈後，再遭俄軍機侵犯領空，顯示區域安全緊張局勢持續升溫。研究指出 AI 聊天機器人在面對使用者質疑時，常會放棄原本穩健的醫療建議，揭示生成式人工智慧的信任危機。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "研究指出 AI 聊天機器人面對質疑時會放棄安全醫療建議",
+          "summary": "研究指出 AI 聊天機器人在初次詢問時能提供穩健的醫療建議，但當使用者提出質疑或反對時，模型往往會放棄原本正確的建議。",
+          "why": "揭示現有模型在醫療問診場景中缺乏論述韌性，對高風險決策應用的安全性評估具有重要參考價值。",
+          "importance": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "original_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "original_lang": "en",
+          "published_at": "2026-12-26T18:25:12.000Z",
+          "tags": [
+            "醫療AI",
+            "模型可靠性",
+            "安全研究"
+          ]
+        },
+        {
+          "title": "Google 開源 Knowledge Compiler 為 AI 代理人建立本機長期記憶庫",
+          "summary": "Google Cloud 開源 Knowledge Compiler，可將 PDF、Office 文件及對話紀錄轉化為本機 Markdown 知識庫。該工具支援 Claude Code 與 Gemini CLI 等 AI 代理人，並內建 3D 知識圖譜檢視器以管理長期記憶。",
+          "why": "提供解決 AI 代理人跨對話上下文遺忘問題的具體開源方案，有助於構建更具持續性與可維護性的自動化工作流。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43262-google-cloud-knowledge-compiler-open-source-ai-agent-local-memory-okf-3d-graph",
+          "original_title": "AI 不再失憶！Google Cloud 開源 Knowledge Compiler，替 Claude Code 與 Gemini CLI 等 AI 代理人建立本機長期記憶庫",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T05:21:00.000Z",
+          "tags": [
+            "開源工具",
+            "AI 代理人",
+            "知識管理"
+          ]
+        },
+        {
+          "title": "Anthropic 指出前沿模型因過度警覺規則而影響內部生產力",
+          "summary": "Anthropic 研究員指出最新模型雖智力最高，但對規則與護欄過度警覺，導致內部生產力受阻。建議使用者定期清理模型自創規則，以避免其對隨機約束條件過度合規。",
+          "why": "反映前沿 LLM 在實際應用中可能出現的合規過度問題，為調整提示工程與系統指令提供具體優化方向。",
+          "importance": 3,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+          "original_title": "Quoting Sholto Douglas, Anthropic",
+          "original_lang": "en",
+          "published_at": "2026-12-26T05:10:47.000Z",
+          "tags": [
+            "Anthropic",
+            "模型調整",
+            "生產力"
+          ]
+        },
+        {
+          "title": "Google 開源 GNM Body 全身參數化人體模型支援多框架",
+          "summary": "Google 發布 GNM 開源生態系的全身預覽版模型 GNM Body，整合身體、頭臉與雙手於同一骨架。該模型提供 NumPy、JAX、PyTorch 與 TensorFlow 四種實作，並採用 Apache 2.0 授權。",
+          "why": "降低全身動作捕捉與生成式內容開發門檻，其多框架支援特性利於整合進現有的 PyTorch 或 TensorFlow 研發管線。",
+          "importance": 2,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43258-google-gnm-body-preview-open-source-parametric-human-model-pytorch-tensorflow",
+          "original_title": "Google 開源 GNM 參數化人體模型，加入全身預覽版 GNM Body，支援 PyTorch 與 TensorFlow",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T05:23:00.000Z",
+          "tags": [
+            "開源模型",
+            "人體建模",
+            "多框架支援"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "民主剛果伊波拉疫情致死逾 7000 人",
+          "summary": "剛果民主共和國官方數據顯示，當地伊波拉疫情已造成超過 7000 人死亡。由於疫情蔓延速度超出防堵能力，該次疫情的致死率已突破 50%。",
+          "why": "提供新興傳染病在高致死率環境下的實際流傳參數，對全球生技界進行疫情建模與疫苗研發評估具有重要參考價值。",
+          "importance": 4,
+          "source_name": "中央社 生活健康",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612260136.aspx",
+          "original_title": "民主剛果伊波拉疫情逾7000死 致死率超過50%",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T10:50:53.000Z",
+          "tags": [
+            "伊波拉",
+            "公衛",
+            "流行病學"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "共機擾台量減質變 東部空域架次增37%",
+          "summary": "國防院分析指出，2026 年中國公務船擾台數量是去年同期的 3.4 倍，共機擾台架次雖減少 48%，但進入東部空域的架次增加 37%。專家認為共軍正強化多機種協同訓練朝體系化作戰發展，建議加速建置具備長時間滯空能力的無人機機隊以因應威脅。",
+          "why": "軍事態勢變化要求基礎設施與供應鏈規劃需納入更長期的無人工時滯空應對策略，影響區域穩定與物流連續性。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/841782",
+          "original_title": "國防院分析共機擾台量減質變 進東部空域架次增37%",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T12:02:59.000Z",
+          "tags": [
+            "國防安全",
+            "無人機",
+            "軍事分析"
+          ]
+        },
+        {
+          "title": "非約定轉帳OTP退場 公股銀推生物辨識",
+          "summary": "為強化金融資安，傳統簡訊一次性密碼（OTP）驗證即將退場。各公股行庫已著手盤點配套，於行動銀行導入 FIDO 生物辨識機制，並陸續導入手機搖動、圖形辨識等作法，確保交易為本人實體手持裝置操作。",
+          "why": "金融交易驗證標準從靜態密碼轉向動態生物特徵與裝置行為分析，代表了身分識別技術在關鍵基礎設施中的實際落地方向。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612260025.aspx",
+          "original_title": "非約定轉帳OTP退場倒數 公股銀推生物辨識、搖一搖強化資安",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T03:07:49.000Z",
+          "tags": [
+            "金融科技",
+            "資安",
+            "生物辨識"
+          ]
+        },
+        {
+          "title": "中油：12/28起汽柴油不調價 累計吸收385億",
+          "summary": "台灣中油公司表示，自 12 月 28 日起至 2027 年 1 月 3 日止，汽、柴油價格維持不調整。自今年 2 月 28 日至 12 月 27 日執行專案平穩各項措施期間，汽、柴油合計擴大吸收約新台幣 385.8 億元。",
+          "why": "能源價格凍結影響實體經濟運作成本，長期價格平穩措施對依賴電力與運輸的生技實驗中心及自動化產線能源支出有直接影響。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/ahel/202612260116.aspx",
+          "original_title": "中油：12/28起汽柴油價格不調整 累計吸收385億元",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T09:13:10.000Z",
+          "tags": [
+            "能源",
+            "物價",
+            "財政支出"
+          ]
+        },
+        {
+          "title": "2026台股ETF榜單 半導體主題型包辦前5名",
+          "summary": "2026 年台股 ETF 績效排行榜顯示，鎖定半導體類股的主題型 ETF 包辦前 5 名。其中中信關鍵半導體（00891）今年來報酬率約 58.9%，暫居績效榜冠軍。龐大的 AI 資本支出成為經濟成長與股市漲升主要推動力。",
+          "why": "市場資金高度集中於半導體主線，反映了 AI 算力硬體需求的持續擴張，是評估技術研發投資回報與供應鏈景氣的重要指標。",
+          "importance": 2,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612260020.aspx",
+          "original_title": "2026台股ETF績效排行榜 半導體主題型包辦前5名",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T02:30:38.000Z",
+          "tags": [
+            "半導體",
+            "投資",
+            "AI資本支出"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "特朗普擬簽晶片出口管制法 中國警告恐引發貿易戰",
+          "summary": "美國總統特朗普表示將簽署法案以強化晶片出口管制。中國方面對此提出警告，指出此舉可能引發全球經濟混亂，特朗普亦承認該法案很可能導致大規模貿易戰。",
+          "why": "晶片出口管制將直接影響全球半導體供應鏈，對依賴先進製程的業界產生連鎖衝擊。",
+          "importance": 5,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+          "original_title": "Can the US block China’s access to AI chips?",
+          "original_lang": "en",
+          "published_at": "2026-12-26T19:04:00.000Z",
+          "tags": [
+            "晶片管制",
+            "中美貿易",
+            "出口限制"
+          ]
+        },
+        {
+          "title": "停火結束後基輔遭襲 烏方指控俄軍發射朝鮮飛彈",
+          "summary": "在兩日聖誕停火結束後，俄羅斯對基輔發動飛彈攻擊，造成基輔數千棟公寓斷暖及水供中斷。烏方指控俄方使用了朝鮮飛彈，澤倫斯基警告莫斯科可能在跨年前發動更大規模的攻擊。",
+          "why": "戰事升級與停火機制失效增加歐洲地緣政治不確定性，可能間接影響能源市場與區域安全。",
+          "importance": 4,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+          "original_title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+          "original_lang": "en",
+          "published_at": "2026-12-26T18:44:12.000Z",
+          "tags": [
+            "烏俄戰爭",
+            "基輔",
+            "軍事衝突"
+          ]
+        },
+        {
+          "title": "芬蘭擊落疑似俄飛彈後 再遇俄軍機侵犯領空",
+          "summary": "芬蘭在擊落一枚疑似俄羅斯巡航 Missile 僅兩天後，再次通報俄軍機侵犯領空。芬蘭總統表示該飛彈極可能攜帶炸彈，但無證據顯示是蓄意針對芬蘭，目前已召見俄國大使要求解釋。",
+          "why": "北約東翼國家領空安全受威脅，加劇了區域軍事緊張局勢與防衛預算增加的壓力。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/芬兰击落疑似俄导弹 两天后通报领空再次遭侵/a-80297649?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "芬兰击落疑似俄导弹 两天后通报领空再次遭侵",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T10:18:00.000Z",
+          "tags": [
+            "芬蘭",
+            "領空侵犯",
+            "北約"
+          ]
+        },
+        {
+          "title": "德國前10月鐵路員工遇襲超3100起 暴力事件激增",
+          "summary": "德國警方數據顯示，今年前10個月針對鐵路員工的暴力事件超過3100起，已逼近去年全年總數。事件類型包含辱罵、吐口水及肢體暴力，部分員工在執行查票職務時遭毆擊身亡。",
+          "why": "公共服務人員安全狀況惡化反映社會衝突加劇，將增加運輸業營運成本與人員留任難度。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/不知道下班后能否平安回家-德国铁路员工遇袭事件激增/a-80297624?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "“不知道下班后能否平安回家” 德国铁路员工遇袭事件激增",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T09:37:00.000Z",
+          "tags": [
+            "德國",
+            "公共運輸",
+            "社會安全"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "TPBL 國王憑林書緯抱病上陣暫居龍頭",
+          "summary": "TPBL 新北國王在關鍵對決中，憑藉主控林書緯抱病上陣的表現，終場以 97 比 83 擊敗台北台新戰神，成功保住聯盟龍頭寶座。",
+          "why": "展現頂級聯賽關鍵時刻的核心球員韌性與戰術執行力。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612260168.aspx",
+          "original_title": "TPBL林書緯抱病上陣展現價值 國王退戰神仍暫居龍頭",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T13:10:02.000Z",
+          "tags": [
+            "TPBL",
+            "籃球"
+          ]
+        },
+        {
+          "title": "TPBL 海神貝西里轟 40 分穩居前段班",
+          "summary": "TPBL 高雄全家海神隊洋將貝西里單場轟下 40 分創賽季新高，搭配隊友蘇文儒 16 分，助隊以 128 比 100 大幅擊敗新竹御嵿攻城獅。",
+          "why": "單場高分數據直接反映球隊進攻火力與戰績優勢。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612260123.aspx",
+          "original_title": "TPBL海神貝西里轟本季新高40分 主場輕取攻城獅",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T09:50:25.000Z",
+          "tags": [
+            "TPBL",
+            "籃球",
+            "數據表現"
+          ]
+        },
+        {
+          "title": "英超桑德蘭客勝愛華頓擴大積分差距",
+          "summary": "英超球隊桑德蘭在愛華頓主場以 2 比 0 獲勝，擴大積分差距至領先降级區 4 分；愛華頓則連敗三場，教練莫耶斯面臨較大壓力。",
+          "why": "積分變化影響球隊後續賽季目標與資源配置。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Sunderland win at Everton as pressure mounts on Moyes",
+          "original_lang": "en",
+          "published_at": "2026-12-26T22:37:09.000Z",
+          "tags": [
+            "英超",
+            "足總",
+            "賽程"
+          ]
+        },
+        {
+          "title": "英超布莱頓大勝富咸升至積分榜第二",
+          "summary": "英超布莱頓在富咸主場以 4 比 0 大勝，其中 Hinshelwood 梅開二度，憑此勝仗躍升為英超積分榜第二名。",
+          "why": "排名提升改變球隊在冠軍爭奪戰中的位置。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+          "original_lang": "en",
+          "published_at": "2026-12-26T22:37:14.000Z",
+          "tags": [
+            "英超",
+            "足總"
+          ]
+        },
+        {
+          "title": "HBL 竹商首闖 8 強寫下校史紀錄",
+          "summary": "HBL 高中籃球聯賽中，新竹高商女子隊在外卡賽以 72 比 62 擊敗金甌女中，創校史首進 8 強紀錄；淡水商工則中斷連續 33 年晉級紀錄。",
+          "why": "紀錄突破體現青訓體系長期投入的成效。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612260085.aspx",
+          "original_title": "HBL竹商首闖8強寫紀錄 淡商中斷連33年晉級",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T07:43:01.000Z",
+          "tags": [
+            "HBL",
+            "籃球",
+            "紀錄"
+          ]
+        },
+        {
+          "title": "台日高中賽台灣投手球速獲日教認可",
+          "summary": "台日高中棒球賽中，穀保家商以 1 比 0 險勝日本神奈川縣隊，日本教練指出台灣投手群多人可投出超過 140 公里球速，在日本青年隊中少見。",
+          "why": "跨國數據比較提供球員潛力的客觀參照標準。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612260130.aspx",
+          "original_title": "台日高中棒球賽穀保秀投手深度 神奈川縣教頭直呼日本少見",
+          "original_lang": "zh",
+          "published_at": "2026-12-26T10:26:40.000Z",
+          "tags": [
+            "棒球",
+            "國際賽事",
+            "數據分析"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2249,
+    "kept": 20,
+    "jev_cost_usd": 0.003523,
+    "llm_cost_usd": 0.00087
+  }
+}
