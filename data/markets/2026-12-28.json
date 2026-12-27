@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:41:07.233+08:00",
+  "us_market_date": "2026-12-24",
+  "market_date": "2026-12-24",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/24 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 2,
+    "bear": 1,
+    "neutral": 9
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change_pct": 0.7114,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.314,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "The S&P 500 Made All Its 2026 Gains While Most Investors Slept",
+          "url": "https://beincrypto.com/sp500-overnight-gains-stock-market-2026/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.95,
+          "side": "skip"
+        },
+        {
+          "title": "Will the S&P 500 End 2026 as a \"Bad\" Year, or a \"Normal\" Year? History Shows 1 Important Lesson for Investors.",
+          "url": "https://www.fool.com/investing/2026/12/27/will-the-s-and-p-500-end-2026-as-a-bad-year-or-a-normal-year-history-shows-1-important-lesson-for-investors/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.87,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 25187.15,
+      "change_pct": 0.632,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.092,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "The Great Rotation Into Old-Economy Stocks Is a Myth",
+          "url": "https://www.fool.com/investing/2026/12/27/the-great-rotation-into-old-economy-stocks-is-a-myth/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.66,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50539.15,
+      "change_pct": 0.8635,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9743.253,
+      "change_pct": -0.8953,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.482,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
+          "url": "https://news.cnyes.com/news/id/6705441",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
+          "url": "https://www.tikr.com/blog/microns-great-earnings-went-unrewarded-under-ai-spending-scrutiny-oracles-24-week-says-memory-is-the-real-worry?ref=yahoofinance&tlnk=yf-261226-9fh9qr69&.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.87,
+          "side": "short"
+        },
+        {
+          "title": "美國AI晶片出口管制衝擊輝達GPU市場！二手庫存難脫手、數十億美元抵押債務藏風險",
+          "url": "https://news.cnyes.com/news/id/6705607",
+          "source": "鉅亨",
+          "score": 0.85,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38040.02,
+      "change_pct": 2.06,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.171,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股外資回補助攻封關行情 連兩周買超 掃貨金控股",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%A4%96%E8%B3%87%E5%9B%9E%E8%A3%9C%E5%8A%A9%E6%94%BB%E5%B0%81%E9%97%9C%E8%A1%8C%E6%83%85-%E9%80%A3%E5%85%A9%E5%91%A8%E8%B2%B7%E8%B6%85-%E6%8E%83%E8%B2%A8%E9%87%91%E6%8E%A7%E8%82%A1-222308395.html",
+          "source": "Yahoo奇摩",
+          "score": 0.87,
+          "side": "long"
+        },
+        {
+          "title": "〈台股盤前要聞〉外資續買253億元連2買、技嘉董座葉培城：明年業績維持高成長",
+          "url": "https://news.cnyes.com/news/id/6705937",
+          "source": "鉅亨",
+          "score": 0.84,
+          "side": "long"
+        },
+        {
+          "title": "台股封關倒數 法人：跨年資金行情受矚目",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%80%92%E6%95%B8-%E6%B3%95%E4%BA%BA-%E8%B7%A8%E5%B9%B4%E8%B3%87%E9%87%91%E8%A1%8C%E6%83%85%E5%8F%97%E7%9F%9A%E7%9B%AE-213000728.html",
+          "source": "Yahoo奇摩",
+          "score": 0.83,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 553.95,
+      "change_pct": 4.15,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.054,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股封關前3劇本！小心殺千點 南電、欣興PCB止血4訊號",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%89%8D3%E5%8A%87%E6%9C%AC-%E5%B0%8F%E5%BF%83%E6%AE%BA%E5%8D%83%E9%BB%9E-%E5%8D%97%E9%9B%BB-%E6%AC%A3%E8%88%88pcb%E6%AD%A2%E8%A1%804%E8%A8%8A%E8%99%9F-042745728.html",
+          "source": "Yahoo奇摩",
+          "score": 0.82,
+          "side": "skip"
+        },
+        {
+          "title": "台股封關倒數！郭經緯揭跨年潛力股 欣興、高力入列",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C%E5%80%92%E6%95%B8-%E9%83%AD%E7%B6%93%E7%B7%AF%E6%8F%AD%E8%B7%A8%E5%B9%B4%E6%BD%9B%E5%8A%9B%E8%82%A1-%E6%AC%A3%E8%88%88-%E9%AB%98%E5%8A%9B%E5%85%A5%E5%88%97-060327951.html",
+          "source": "Yahoo奇摩",
+          "score": 0.81,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1306.13,
+      "change_pct": 2.17,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.448,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "AI晶片擠爆！台積電產能利用率衝97%、逼近滿載 明年Q1傳喊漲5%至10%",
+          "url": "https://tw.stock.yahoo.com/news/ai%E6%99%B6%E7%89%87%E6%93%A0%E7%88%86-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%94%A2%E8%83%BD%E5%88%A9%E7%94%A8%E7%8E%87%E8%A1%9D97-%E9%80%BC%E8%BF%91%E6%BB%BF%E8%BC%89-%E6%98%8E%E5%B9%B4q1%E5%82%B3%E5%96%8A%E6%BC%B25-%E8%87%B310-035500459.html",
+          "source": "Yahoo奇摩",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "AI需求引爆晶圓代工市場！Counterpoint：2026年營收估增37%、台積電包辦Q4近9成新增營收",
+          "url": "https://news.cnyes.com/news/id/6705457",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "skip"
+        },
+        {
+          "title": "台積電先進製程布局台南 成大半導體學院育才!開箱無塵室",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%85%88%E9%80%B2%E8%A3%BD%E7%A8%8B%E5%B8%83%E5%B1%80%E5%8F%B0%E5%8D%97-%E6%88%90%E5%A4%A7%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%AD%B8%E9%99%A2%E8%82%B2%E6%89%8D-%E9%96%8B%E7%AE%B1%E7%84%A1%E5%A1%B5%E5%AE%A4-051312741.html",
+          "source": "Yahoo奇摩",
+          "score": 0.79,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:AI 伺服器／電子代工",
+      "kind": "sector",
+      "market": "TW",
+      "name": "AI 伺服器／電子代工",
+      "price": 377.27,
+      "change_pct": 3.5,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.093,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股盤前要聞〉外資續買253億元連2買、技嘉董座葉培城：明年業績維持高成長",
+          "url": "https://news.cnyes.com/news/id/6705937",
+          "source": "鉅亨",
+          "score": 0.81,
+          "side": "long"
+        },
+        {
+          "title": "12月起先鴻海、國巨再晶豪科 今華邦電也遭駭客攻擊",
+          "url": "https://tw.news.yahoo.com/12%E6%9C%88%E8%B5%B7%E5%85%88%E9%B4%BB%E6%B5%B7-%E5%9C%8B%E5%B7%A8%E5%86%8D%E6%99%B6%E8%B1%AA%E7%A7%91-%E4%BB%8A%E8%8F%AF%E9%82%A6%E9%9B%BB%E4%B9%9F%E9%81%AD%E9%A7%AD%E5%AE%A2%E6%94%BB%E6%93%8A-184059852.html",
+          "source": "Yahoo奇摩",
+          "score": 0.63,
+          "side": "skip"
+        },
+        {
+          "title": "美國AI晶片出口管制衝擊輝達GPU市場！二手庫存難脫手、數十億美元抵押債務藏風險",
+          "url": "https://news.cnyes.com/news/id/6705607",
+          "source": "鉅亨",
+          "score": 0.6,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33,
+      "change_pct": -0.1625,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.131,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
+          "url": "https://news.cnyes.com/news/id/6705661",
+          "source": "鉅亨",
+          "score": 0.37,
+          "side": "skip"
+        },
+        {
+          "title": "AI投資若急凍將如何衝擊美國經濟？德銀估：GDP成長恐剩1%、Fed降息空間擴大",
+          "url": "https://news.cnyes.com/news/id/6705606",
+          "source": "鉅亨",
+          "score": 0.35,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2017,
+      "change_pct": -1.2543,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9492,
+      "change_pct": 0.1416,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.358,
+      "change_pct": 0.2108,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 903,
+    "long": {
+      "n": 449,
+      "hit": 202,
+      "avg": -0.3554
+    },
+    "short": {
+      "n": 198,
+      "hit": 100,
+      "avg": 0.5583
+    },
+    "skip": {
+      "n": 256,
+      "hit": 29
+    },
+    "base": {
+      "n": 903,
+      "hit": 441,
+      "avg": -0.0622
+    },
+    "kinds": {
+      "us": {
+        "n": 383,
+        "hit": 147
+      },
+      "index": {
+        "n": 106,
+        "hit": 55
+      },
+      "sector": {
+        "n": 266,
+        "hit": 88
+      },
+      "fx": {
+        "n": 148,
+        "hit": 41
+      }
+    },
+    "tokens": 770336,
+    "usd": 0.0231
+  },
+  "warnings": [
+    "有 2 則新聞 Kairos 沒回應，明天再試"
+  ],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
