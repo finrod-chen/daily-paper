@@ -1,0 +1,456 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T07:00:58.343+08:00",
+  "edition": 49,
+  "headline": {
+    "title": "Intel獲中國AI晶片大單，潛在金額達220億美元",
+    "summary": "路透社獨家報導指出，字節跳動、阿里巴巴和騰訊等中國科技巨頭承諾採購超過200萬顆Intel AI晶片，潛在交易金額高達220億美元。目前雙方尚未簽訂正式訂單，且美國對華晶片出口管制仍可能成為Intel拓展中國市場的障礙。",
+    "why": "若交易落實，將顯著改變中國AI晶片市場格局，影響Intel在該領域的產能分配與全球市佔率。",
+    "importance": 4,
+    "source_name": "DW 中文",
+    "source_url": "https://www.dw.com/zh/路透独家：英伟达在华受挫之际，英特尔获得中国ai芯片大额采购承诺/a-80284611?maca=chi-rss-chi-all-1127-rdf",
+    "original_title": "路透独家：英伟达在华受挫之际，英特尔获得中国AI芯片大额采购承诺",
+    "original_lang": "zh",
+    "published_at": "2026-12-27T08:19:00.000Z",
+    "tags": [
+      "晶片",
+      "AI硬體",
+      "中美貿易"
+    ]
+  },
+  "brief": "Intel 傳出獲中國 AI 晶片大單，但地緣政治風險同步升高，特朗普警告出口管制或引發對台衝突，導致台指期夜盤收跌。\n\n中國支付系統遭 AI 協助攻擊引發亞太資安警戒，與政府以 AI 對 AI 的資安攻防戰相互呼應，顯示科技雙面刃效應擴大。\n\n剛果埃博拉確診超 1.4 萬病例死亡逾五成，同時間復旦大學研發可吞服電池，全球健康危機與科技創新進展並行。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "特朗普警告晶片出口法案恐引發對台衝突",
+          "summary": "據報導，特朗普向共和黨國會議員發出警告，指出新的晶片出口管制法案可能導致對台灣的攻擊變得「不可避免」。此訊息暗示地緣政治緊張局勢與半導體供應鏈安全之間的直接關聯性。",
+          "why": "晶片出口管制政策的變動將直接影響全球半導體供應鏈的穩定性與合規成本，對依賴先進製程的業界具有重大戰略風險。",
+          "importance": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "original_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "original_lang": "en",
+          "published_at": "2026-12-27T22:15:00.000Z",
+          "tags": [
+            "晶片管制",
+            "地緣政治",
+            "供应链"
+          ]
+        },
+        {
+          "title": "Google 為 Gemini 添加防止削弱密碼學的護欄",
+          "summary": "Google 宣布將為 Gemini 模型添加護欄，以防止其被用於削弱密碼學安全機制。這是科技公司在模型能力限制與安全性之間的又一項重大決策。",
+          "why": "此舉確立了 AI 模型在攻擊性或防禦性密碼學應用上的邊界，影響開發者如何利用大型語言模型進行安全研究與漏洞挖掘。",
+          "importance": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "original_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "original_lang": "en",
+          "published_at": "2026-12-27T19:32:22.000Z",
+          "tags": [
+            "AI安全",
+            "密碼學",
+            "模型護欄"
+          ]
+        },
+        {
+          "title": "AI 協助攻擊中國支付系統，亞太區進入高資安警戒",
+          "summary": "亞太地區在 2026 年底進入高網路警戒狀態，中國支付系統遭受疑似 AI 協助的攻擊，且一連串資料外洩事件導致區域內數百萬人的個人資料面臨風險。",
+          "why": "AI 自動化攻擊的出現提升了網路威脅的規模與速度，企業需重新評估傳統防禦機制在面對智慧型對手時的效能。",
+          "importance": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "original_title": "Asia-Pacific ends 2026 on high cyber alert",
+          "original_lang": "en",
+          "published_at": "2026-12-27T17:00:00.000Z",
+          "tags": [
+            "資安",
+            "AI攻擊",
+            "數據隱私"
+          ]
+        },
+        {
+          "title": "Simon Willison：程式代理降低開發者對技術債容忍度",
+          "summary": "Simon Willison 評論 Colin Percival 關於「無法強迫人們修復問題」的訪談，指出隨著程式代理（coding agents）的使用增加，開發者對技術債的容忍度已大幅降低。",
+          "why": "自動化代理工具的普及正在改變軟體維護的經濟模型，促使團隊更頻繁地執行重構以維持程式碼品質。",
+          "importance": 2,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+          "original_title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+          "original_lang": "en",
+          "published_at": "2026-12-27T10:05:56.000Z",
+          "tags": [
+            "技術債",
+            "程式代理",
+            "軟體工程"
+          ]
+        },
+        {
+          "title": "Armin Ronacher 回顧代理式工程現狀與未來挑戰",
+          "summary": "Armin Ronacher 在年度回顧中探討當前代理式工程（agentic engineering）的狀態與未來方向。Simon Willison 分享了对該文章的思考，並擔心那些選擇退出此新技術範式的人，其寶貴的經驗與觀點正被遺忘。",
+          "why": "代理式工程正快速重塑軟體開發流程，理解其極限與社會影響對建立長期的技術治理框架至關重要。",
+          "importance": 1,
+          "source_name": "Simon Willison",
+          "source_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+          "original_title": "Endings and Beginnings",
+          "original_lang": "en",
+          "published_at": "2026-12-27T11:54:04.000Z",
+          "tags": [
+            "代理式工程",
+            "開發趨勢",
+            "回顧"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "復旦大學研發可吞服麵條電池為體內裝置供電",
+          "summary": "上海復旦大學材料科學團隊於 2026 年 12 月在《科學》期刊發表可吞服「麵條電池」，提供全新的體內供電方式。",
+          "why": "突破傳統體內裝置供電限制，可能推動無創醫療監測與治療技術的實用化。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/27/edible-battery-noodles-used-to-power-implants/",
+          "original_title": "像吃麵一樣幫體內裝置充電，復旦大學研發可吞服「麵條電池」",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T02:30:18.000Z",
+          "tags": [
+            "體內裝置",
+            "新材料",
+            "科學期刊"
+          ]
+        },
+        {
+          "title": "康乃爾團隊頸部電流刺激迷走神經減少進食",
+          "summary": "美國康乃爾大學團隊透過頸部電流刺激迷走神經，實驗顯示受試者進食量減少近一成。",
+          "why": "提供非藥物、非節食的體重控制新途徑，對代謝健康領域具有臨床潛力。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/27/scientists-discover-a-way-to-eat-less-without-medication-or-conscious-effort/",
+          "original_title": "康乃爾團隊以頸部電流刺激迷走神經，受試者進食量減少近一成",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T00:30:12.000Z",
+          "tags": [
+            "迷走神經",
+            "體重管理",
+            "神經刺激"
+          ]
+        },
+        {
+          "title": "患者自研 Juno Band 穿戴裝置語音記錄慢性症狀",
+          "summary": "牛津大學背景的研究者 Marshall Gould 針對慢性疲勞症候群，開發 AI 健康助理 Juno Band，透過穿戴裝置與語音記錄症狀。",
+          "why": "展示患者參與開發（Patient-Centric Design）在 AI 醫療工具上的具體應用與數據收集模式。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/27/an-oxford-genomic-medicine-grad-couldnt-figure-out-his-own-disabling-illness-so-he-built-the-wearable-he-needed/",
+          "original_title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T08:30:00.000Z",
+          "tags": [
+            "AI健康",
+            "慢性病",
+            "穿戴裝置"
+          ]
+        },
+        {
+          "title": "維吉尼亞理工研究視丘為靈活應變行為關鍵",
+          "summary": "美國維吉尼亞理工大學研究指出，大腦深處的視丘可能在人類規則改變時靈活調整行為中扮演關鍵角色。",
+          "why": "深化對大腦執行功能與行為彈性機制理解，為神經退行性疾病的行為障礙研究提供新方向。",
+          "importance": 1,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/27/a-tiny-structure-deep-in-the-brain-may-be-key-to-intelligent-flexible-behavior/",
+          "original_title": "大腦深處的視丘，是掌握靈活應變的關鍵？",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T07:30:00.000Z",
+          "tags": [
+            "神經科學",
+            "視丘",
+            "行為適應"
+          ]
+        },
+        {
+          "title": "研究顯示子宮內胎兒環境亮度如月光",
+          "summary": "紐西蘭懷卡托大學於《皇家學會介面期刊》發表研究，指出胎兒所處子宮環境並非漆黑一片，亮如月光。",
+          "why": "修正過去對胎兒光環境的認知，有助於進一步研究光照對胎兒晝夜節律建立的影響。",
+          "importance": 1,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2026/12/27/human-uterus-not-dark-as-we-think/",
+          "original_title": "人類子宮並非漆黑一片，研究：胎兒所處環境其實亮如「月光」",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T07:00:50.000Z",
+          "tags": [
+            "生殖科學",
+            "胎兒發育",
+            "光環境"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "資安攻防速度戰 數發部以AI對AI",
+          "summary": "數發部指出，十月至十一月政府資安通報事件較去年同期增加兩倍，主要源於駭客使用AI進行攻擊。官方將AI導入防禦系統以應對速度戰，駭客借助AI降低網路攻擊的技術門檻與成本，攻防雙方展開速度競賽。",
+          "why": "AI自動化攻擊將威脅企業關鍵基礎設施，迫使組織重新評估自動化資安工具的效能與防禦架構。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612270027.aspx",
+          "original_title": "資安攻防進入速度戰 數發部以AI對抗AI力拚打造聯防網絡",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T02:00:43.000Z",
+          "tags": [
+            "資安",
+            "AI",
+            "政府"
+          ]
+        },
+        {
+          "title": "晶片管制添變數 台指期夜盤收跌",
+          "summary": "受晶片出口管制等變數影響，台指期夜盤下跌299點，費城半導體指數收跌0.9%。投顧建議關注年底集團與法人作帳，並監測輝達相關事件及全球利率走向對半導體供應鏈的衝擊。",
+          "why": "監管環境與地緣政治波動將直接影響半導體產業鏈的成本結構與投資決策。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612270030.aspx",
+          "original_title": "美股多收高台指期夜盤跌 投顧：晶片管制添變數",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T02:14:50.000Z",
+          "tags": [
+            "半導體",
+            "股市",
+            "監管"
+          ]
+        },
+        {
+          "title": "國安局移除47處北斗定位天線",
+          "summary": "境外衛星定位業者在台設置支援北斗衛星導航系統之基準站，國安局已於25日前全數移除全台47處相關天線。調查局將進一步追查是否涉及非法金流及協力網絡，以確保衛星定位系統之安全。",
+          "why": "移除潛在不安全之衛星基準點，避免關鍵基礎設施因定位數據被竊取而產生國安風險。",
+          "importance": 3,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202612270069.aspx",
+          "original_title": "國安局：全數移除全台47處支援中共北斗衛星定位天線",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T04:04:13.000Z",
+          "tags": [
+            "國安",
+            "衛星定位",
+            "中共"
+          ]
+        },
+        {
+          "title": "境外金融中心前10月賺近30億美元",
+          "summary": "三大境外金融中心前十月稅前盈餘合計達29.84億美元，年增率逾8%。其中國際金融業務分行（OBU）因外幣債券布局及放款成長，前十月賺進29.93億美元，年增12%，成為整體獲利主力。",
+          "why": "境外金融業務成長顯示資本市場國際化趨勢，相關資金流動與投資策略將影響金融生態系。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612270148.aspx",
+          "original_title": "3大境外金融中心前10月賺近30億美元 OBU成撐場主力",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T10:22:09.000Z",
+          "tags": [
+            "金融",
+            "OBU",
+            "外資"
+          ]
+        },
+        {
+          "title": "放射師薪資停滯 醫院檢查塞車",
+          "summary": "國健署擴大推動公費癌症篩檢，導致醫事放射師人力不足，多間大型醫院電腦斷層掃描等候時間長達半年。公會呼籲政府敦促醫院加薪，以緩解第一線醫事人員流失之問題。",
+          "why": "人力短缺將降低臨床影像服務的即時性與可用性，進而影響醫療品質與患者權益。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/841837",
+          "original_title": "放射師薪資停滯掀出走潮 公會籲政府敦促醫院加薪",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T11:52:10.000Z",
+          "tags": [
+            "醫療",
+            "放射師",
+            "勞資"
+          ]
+        },
+        {
+          "title": "2027年起禁止廚餘養豬 推惜食運動",
+          "summary": "因應非洲豬瘟防疫考量，環境部將於2027年元旦起全面禁止廚餘養豬，並推動「惜食運動」從源頭減量。此舉使部分餐飲業者面臨廚餘處理費上漲之經營壓力。",
+          "why": "廢棄物處理機制之調整將改變餐飲與生技產業的後端物流與成本控制模式。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/841838",
+          "original_title": "元旦起禁止廚餘養豬 環境部推「惜食運動」促減量",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T11:51:39.000Z",
+          "tags": [
+            "環境",
+            "防疫",
+            "餐飲"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "剛果埃博拉確診超1.4萬，死亡率逾五成",
+          "summary": "剛果衛生部宣布，自5月宣布爆發以來，累計確認的埃博拉病例已超過14,000例，其中7,066人死亡。",
+          "why": "疫情規模擴大且死亡率高，對區域醫療系統造成巨大壓力，可能影響相關生物技術與疫苗研發的優先級與資源配置。",
+          "importance": 4,
+          "source_name": "NPR World",
+          "source_url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+          "original_title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+          "original_lang": "en",
+          "published_at": "2026-12-27T19:07:38.000Z",
+          "tags": [
+            "流行病",
+            "非洲",
+            "公共衛生"
+          ]
+        },
+        {
+          "title": "中國11月工業利潤增速驟降，電子業逆勢翻倍",
+          "summary": "中國11月工業企業利潤增速降至4.9%，遠低於10月的20.1%。AI熱潮推動電子製造業利潤翻倍，但汽車業利潤下滑28.5%，凸显經濟復甦不平衡。",
+          "why": "數據揭示了中國供應鏈中不同產業的表現差異，對評估全球科技硬體市場的採購需求與供應鏈穩定性具有重要參考價值。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/中国11月工业利润增速骤降：电子业利润翻倍，汽车业下滑28-5/a-80300566?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "中国11月工业利润增速骤降：电子业利润翻倍，汽车业下滑28.5%",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T10:17:00.000Z",
+          "tags": [
+            "中國經濟",
+            "工業數據",
+            "製造業"
+          ]
+        },
+        {
+          "title": "AI被用於黑客攻擊，滲透中國50家支付機構",
+          "summary": "中國財新網報導，黑客利用人工智能工具入侵與50多家第三方支付機構相關的結算賬戶，至少一家企業損失數百萬元人民幣。中國金融監管部門已發出風險提示。",
+          "why": "顯示AI技術在攻擊端的能力提升，對金融基礎設施的資安防禦系統提出新挑戰，相關安全工具的開發需求可能增加。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/ai黑客袭击中国逾50家支付机构/a-80300455?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "AI黑客袭击中国逾50家支付机构",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T09:36:00.000Z",
+          "tags": [
+            "資安",
+            "AI應用",
+            "金融"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "NBA獨行俠佛萊格41分15助攻 創史上最年輕紀錄",
+          "summary": "達拉斯獨行俠隊在第3節落後14分後完成逆轉，以117比109擊敗鳳凰城太陽隊。20歲的Cooper Flagg全場轟下41分並送出15次助攻，創下NBA史上最年輕達成此數據的紀錄。",
+          "why": "此數據確立了年輕球員在高強度職業聯賽中的極致產出基準，提供量化分析選手效率與成長潛力的客觀參考。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612270105.aspx",
+          "original_title": "獨行俠20歲佛萊格41分15助攻 創NBA史上最年輕紀錄",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T06:59:34.000Z",
+          "tags": [
+            "NBA",
+            "達拉斯獨行俠",
+            "紀錄"
+          ]
+        },
+        {
+          "title": "老虎伍茲目標2027 重返四大滿貫賽場",
+          "summary": "老虎伍茲表示，他在經歷漫長的復健歷程後，目標是參加2027年的四大滿貫賽事。他目前正致力於重回競技高水準，以便在下一年挑戰頂級高爾夫賽制。",
+          "why": "傳奇選手回歸頂級巔峰將顯著改變賽事競爭格局，並可能推動運動科技與生物力學恢復標準的產業關注。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/golf/articles/c6wyy7rp4x9yo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Woods wants to play majors in 2027 after 'long journey'",
+          "original_lang": "en",
+          "published_at": "2026-12-27T22:11:59.000Z",
+          "tags": [
+            "高爾夫",
+            "老虎伍茲",
+            "復出"
+          ]
+        },
+        {
+          "title": "英超領頭阿仙奴被水晶宮逼和 領先優勢縮減",
+          "summary": "阿仙奴在客場賽被水晶宮逼和，導致其英格蘭超級聯賽領頭優勢縮減至4分。水晶宮透過Disasi的頭球攻門得分，幫助球隊獲得了平局。",
+          "why": "頂級聯賽積分榜首的變化影響球隊戰術調整與季後賽籌劃，體現職業聯賽動態競爭的數據特徵。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
+          "original_title": "Disasi header earns Palace deserved draw against Arsenal",
+          "original_lang": "en",
+          "published_at": "2026-12-27T21:32:28.000Z",
+          "tags": [
+            "英超",
+            "阿仙奴",
+            "積分榜"
+          ]
+        },
+        {
+          "title": "英超曼聯擊敗森林 成功脫離降級區",
+          "summary": "曼聯在主場擊敗諾丁漢森林，取得本季第三場勝利。Rashford攻入關鍵入球，幫助球隊從英超降級區成功爬出。",
+          "why": "球隊脫離降級區標誌著戰力穩定與戰術執行能力的提升，反映體育數據在團隊風險管理中的實質作用。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Rashford scores stunner as Man Utd beat Forest",
+          "original_lang": "en",
+          "published_at": "2026-12-27T21:32:23.000Z",
+          "tags": [
+            "英超",
+            "曼徹斯特聯",
+            "聯賽積分"
+          ]
+        },
+        {
+          "title": "女性飛鏢選手Greaves首次闖進世界錦標賽16強",
+          "summary": "Beau Greaves以4比2擊敗Jack Drayton，成為首位闖進世界飛鏢錦標賽16強的女性選手。這場勝利為她創造了歷史性的職業成就。",
+          "why": "打破了頂尖職業體育比賽中女性選手在淘汰賽階段的歷史性天花板，推動體育競技的多元發展。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Greaves makes history with win to reach last 16",
+          "original_lang": "en",
+          "published_at": "2026-12-27T22:35:16.000Z",
+          "tags": [
+            "飛鏢",
+            "女性選手",
+            "錦標賽"
+          ]
+        },
+        {
+          "title": "TPBL夢想家客場勝海神 林俊吉30分助首勝",
+          "summary": "福爾摩沙夢想家隊在客場以107比99擊敗高雄全家海神隊，取得本季首場連勝。後衛林俊吉全場最高攻下30分並送出6次助攻。",
+          "why": "地方職業聯賽球隊戰績的穩定對區域體育市場及青訓體系具有正向帶動效應，提供本土體育發展數據。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612270137.aspx",
+          "original_title": "TPBL林俊吉30分、6助攻 夢想家宰海神本季首度連勝",
+          "original_lang": "zh",
+          "published_at": "2026-12-27T09:46:45.000Z",
+          "tags": [
+            "TPBL",
+            "福爾摩沙夢想家",
+            "台灣職籃"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2271,
+    "kept": 26,
+    "jev_cost_usd": 0.003384,
+    "llm_cost_usd": 0.00098
+  }
+}
