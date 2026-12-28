@@ -1,0 +1,430 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T06:41:12.914+08:00",
+  "us_market_date": "2026-12-28",
+  "market_date": "2026-12-28",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/28 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 0,
+    "bear": 1,
+    "neutral": 11
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7418.97,
+      "change_pct": -0.161,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.212,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.55,
+          "side": "skip"
+        },
+        {
+          "title": "Moving $500,000 From an S&P 500 Fund Into JEPQ at the End of 2022 Would Have Paid About $282,000 in Checks. The Cost So Far Is About $36,000",
+          "url": "https://247wallst.com/personal-finance/2026/12/28/moving-500000-from-an-sp-500-fund-into-jepq-at-the-end-of-2022-would-have-paid-about-282000-in-checks-the-cost-so-far-is-about-36000/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.55,
+          "side": "skip"
+        },
+        {
+          "title": "Stock market sinks after U.S. airstrikes against Cuba",
+          "url": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.54,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 25090.63,
+      "change_pct": -0.3832,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.018,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.9,
+          "side": "short"
+        },
+        {
+          "title": "輝達由賣轉租，台積電反而受惠？汎銓柳紀綸看Google、Apple自研ASIC，投片案有望增加",
+          "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E7%94%B1%E8%B3%A3%E8%BD%89%E7%A7%9F-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8F%8D%E8%80%8C%E5%8F%97%E6%83%A0-%E6%B1%8E%E9%8A%93%E6%9F%B3%E7%B4%80%E7%B6%B8%E7%9C%8Bgoogle-apple%E8%87%AA%E7%A0%94asic-%E6%8A%95%E7%89%87%E6%A1%88%E6%9C%89%E6%9C%9B%E5%A2%9E%E5%8A%A0-151856589.html",
+          "source": "Yahoo奇摩",
+          "score": 0.62,
+          "side": "skip"
+        },
+        {
+          "title": "Cathie Wood Buys $9 Million in TSMC Stock, Trims Tesla and Nvidia",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-buys-9-million-182942915.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.61,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 50481.92,
+      "change_pct": -0.1132,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.14,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "The Worst Stock Of The Year: Nike",
+          "url": "https://247wallst.com/investing/2026/12/28/the-worst-stock-of-the-year-nike/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.74,
+          "side": "skip"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Rise Monday Afternoon",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-185911865.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.3,
+          "side": "skip"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Rise Late Afternoon",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205310631.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.28,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9825.074,
+      "change_pct": 0.8398,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.614,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "輝達落榜、目標價遭砍36%！美銀2027年五大首選晶片股有哪些？",
+          "url": "https://news.cnyes.com/news/id/6707175",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "short"
+        },
+        {
+          "title": "Chip stocks are booming, but are they predictable?",
+          "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.9,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 37870.34,
+      "change_pct": -0.45,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.109,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股量縮震盪逾千點 外資小買14億、三大法人買超26.31億元",
+          "url": "https://news.cnyes.com/news/id/6706500",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "台股大震盪失守3萬8！國家隊重金護盤4檔金融股「南亞、正新強勢入列」最新掃貨榜出爐",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E9%9C%87%E7%9B%AA%E5%A4%B1%E5%AE%883%E8%90%AC8-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E9%87%8D%E9%87%91%E8%AD%B7%E7%9B%A44%E6%AA%94%E9%87%91%E8%9E%8D%E8%82%A1-%E5%8D%97%E4%BA%9E-%E6%AD%A3%E6%96%B0%E5%BC%B7%E5%8B%A2%E5%85%A5%E5%88%97-%E6%9C%80%E6%96%B0%E6%8E%83%E8%B2%A8%E6%A6%9C%E5%87%BA%E7%88%90-102411669.html",
+          "source": "Yahoo奇摩",
+          "score": 0.89,
+          "side": "short"
+        },
+        {
+          "title": "台股封關4萬點無望？外資暗中掃貨「4檔殺低股」 元月反彈名單曝",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%B0%81%E9%97%9C4%E8%90%AC%E9%BB%9E%E7%84%A1%E6%9C%9B-%E5%A4%96%E8%B3%87%E6%9A%97%E4%B8%AD%E6%8E%83%E8%B2%A8-4%E6%AA%94%E6%AE%BA%E4%BD%8E%E8%82%A1-%E5%85%83%E6%9C%88%E5%8F%8D%E5%BD%88%E5%90%8D%E5%96%AE%E6%9B%9D-180500224.html",
+          "source": "Yahoo奇摩",
+          "score": 0.79,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1301.71,
+      "change_pct": -0.34,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.133,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股盤前要聞〉景氣燈號連12紅惟明年需觀察三大變數、00929換血聚焦半導體",
+          "url": "https://news.cnyes.com/news/id/6707040",
+          "source": "鉅亨",
+          "score": 0.85,
+          "side": "skip"
+        },
+        {
+          "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除",
+          "url": "https://news.cnyes.com/news/id/6706734",
+          "source": "鉅亨",
+          "score": 0.84,
+          "side": "skip"
+        },
+        {
+          "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
+          "url": "https://news.cnyes.com/news/id/6707111",
+          "source": "鉅亨",
+          "score": 0.84,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:金融保險",
+      "kind": "sector",
+      "market": "TW",
+      "name": "金融保險",
+      "price": 2897.21,
+      "change_pct": -1.49,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.169,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "外資上週買超台股704.85億元 金控股包辦前3名",
+          "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%87%E4%B8%8A%E9%80%B1%E8%B2%B7%E8%B6%85%E5%8F%B0%E8%82%A1704-85%E5%84%84%E5%85%83-%E9%87%91%E6%8E%A7%E8%82%A1%E5%8C%85%E8%BE%A6%E5%89%8D3%E5%90%8D-090847421.html",
+          "source": "Yahoo奇摩",
+          "score": 0.93,
+          "side": "long"
+        },
+        {
+          "title": "台股大震盪失守3萬8！國家隊重金護盤4檔金融股「南亞、正新強勢入列」最新掃貨榜出爐",
+          "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E9%9C%87%E7%9B%AA%E5%A4%B1%E5%AE%883%E8%90%AC8-%E5%9C%8B%E5%AE%B6%E9%9A%8A%E9%87%8D%E9%87%91%E8%AD%B7%E7%9B%A44%E6%AA%94%E9%87%91%E8%9E%8D%E8%82%A1-%E5%8D%97%E4%BA%9E-%E6%AD%A3%E6%96%B0%E5%BC%B7%E5%8B%A2%E5%85%A5%E5%88%97-%E6%9C%80%E6%96%B0%E6%8E%83%E8%B2%A8%E6%A6%9C%E5%87%BA%E7%88%90-102411669.html",
+          "source": "Yahoo奇摩",
+          "score": 0.63,
+          "side": "short"
+        },
+        {
+          "title": "〈台股風向球〉提前卡位元月行情的買盤 力抗三大不確定因素",
+          "url": "https://news.cnyes.com/news/id/6706054",
+          "source": "鉅亨",
+          "score": 0.32,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電機機械",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電機機械",
+      "price": 455.09,
+      "change_pct": -1.37,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.037,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "跨年封關倒數計時、資安漲多整理、網通及機器人接棒大漲",
+          "url": "https://news.cnyes.com/news/id/6706681",
+          "source": "鉅亨",
+          "score": 0.31,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.062,
+      "change_pct": 0.0251,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.171,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "外資休長假、台股失守38k！新台幣緊守33字頭 拉出連三紅",
+          "url": "https://tw.news.yahoo.com/%E5%A4%96%E8%B3%87%E4%BC%91%E9%95%B7%E5%81%87-%E5%8F%B0%E8%82%A1%E5%A4%B1%E5%AE%8838k-%E6%96%B0%E5%8F%B0%E5%B9%A3%E7%B7%8A%E5%AE%8833%E5%AD%97%E9%A0%AD-%E6%8B%89%E5%87%BA%E9%80%A3%E4%B8%89%E7%B4%85-102025160.html",
+          "source": "Yahoo奇摩",
+          "score": 0.87,
+          "side": "skip"
+        },
+        {
+          "title": "〈台幣〉交投清淡收33.031元 升值1.2分",
+          "url": "https://news.cnyes.com/news/id/6706641",
+          "source": "鉅亨",
+          "score": 0.84,
+          "side": "skip"
+        },
+        {
+          "title": "比中國、俄羅斯更危險！川普痛批Fed是美國頭號敵人 市場估1月升息機率達85%",
+          "url": "https://news.cnyes.com/news/id/6707216",
+          "source": "鉅亨",
+          "score": 0.36,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.201,
+      "change_pct": -1.597,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.056,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "日元貶至5個月新低 日銀警告匯率走弱推升通膨風險",
+          "url": "https://news.cnyes.com/news/id/6706455",
+          "source": "鉅亨",
+          "score": 0.31,
+          "side": "short"
+        },
+        {
+          "title": "日銀12月會議紀要：日元貶值與物價壓力升溫 驅動今年第三次升息",
+          "url": "https://news.cnyes.com/news/id/6706413",
+          "source": "鉅亨",
+          "score": 0.28,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9517,
+      "change_pct": 0.2247,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.321,
+      "change_pct": 0.1059,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 921,
+    "long": {
+      "n": 441,
+      "hit": 180,
+      "avg": -0.5747
+    },
+    "short": {
+      "n": 212,
+      "hit": 104,
+      "avg": 0.5038
+    },
+    "skip": {
+      "n": 268,
+      "hit": 28
+    },
+    "base": {
+      "n": 921,
+      "hit": 411,
+      "avg": -0.2578
+    },
+    "kinds": {
+      "us": {
+        "n": 389,
+        "hit": 132
+      },
+      "index": {
+        "n": 112,
+        "hit": 54
+      },
+      "sector": {
+        "n": 281,
+        "hit": 92
+      },
+      "fx": {
+        "n": 139,
+        "hit": 34
+      }
+    },
+    "tokens": 742144,
+    "usd": 0.0223
+  },
+  "warnings": [
+    "有 2 則新聞 Kairos 沒回應，明天再試"
+  ],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
