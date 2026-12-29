@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T07:01:01.203+08:00",
+  "edition": 51,
+  "headline": {
+    "title": "MyData 戶籍資料疑外洩 多次檢測未發現弱點",
+    "summary": "數發部揭露 MyData 平台資安事件，研判駭客利用 AI 工具繞過身分驗證，透過 API 下載約 45.9 萬戶戶籍資料。事件顯示此前多次滲透測試及 AI 源碼檢測均未能發現弱點，直至事後使用另一款先進 AI 工具偵測才確認漏洞。",
+    "why": "暴露了現有資安檢測流程在面對 AI 輔助攻擊時的盲區，對依賴 API 介接政府系統的生技與自動化團隊構成警示。",
+    "importance": 5,
+    "source_name": "iThome",
+    "source_url": "https://www.ithome.com.tw/news/181788",
+    "original_title": "MyData近46萬戶戶籍資料疑外洩，多次資安檢測未能發現弱點，數發部將強化API安全",
+    "original_lang": "zh",
+    "published_at": "2026-12-29T07:12:12.000Z",
+    "tags": [
+      "資安事件",
+      "API 安全",
+      "政府數據"
+    ]
+  },
+  "brief": "MyData 平台因多次檢測未發現弱點，遭 AI 工具繞過身分驗證並下載約四十五萬九千筆戶籍資料。中國銀行金融系統成為首樁遭 AI 網絡攻破的案例，促使公安部要求企業提升資安措施。glibc 被發現存在二十六年歷史的權限提升漏洞，對基礎軟體安全更新具有重要意義。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "日本政府採購主權 AI 要求本地部署",
+          "summary": "日本數位廳啟動主權 AI 模型採購，要求模型可自主部署於政府雲且無需外部網路連線，禁止資料外傳。官方已設計 300 道測試題評估行政適用性，預計 2027 年 4 月公布結果。",
+          "why": "反映全球政府對數據主權的重視，可能推動企業在部署 AI 模型時更傾向私有化與本地運維，影響架構設計決策。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181773",
+          "original_title": "日本政府啟動主權AI模型採購，要求可自主部署於政府雲、不依賴外部網路",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T04:12:13.000Z",
+          "tags": [
+            "主權 AI",
+            "本地部署",
+            "日本政策"
+          ]
+        },
+        {
+          "title": "Mistral Vibe 沙箱遭存取 原始碼恐外洩",
+          "summary": "法國 AI 業者 Mistral 通知部分雲端沙箱遭未授權存取，使用者的原始碼、上傳檔案及工作紀錄可能外洩。公司建議受影響者撤銷並更換存取憑證。",
+          "why": "提醒使用雲端 AI 開發沙箱的團隊定期稽核憑證與檔案權限，防止因服務端漏洞導致核心代碼或敏感設定檔外流。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181782",
+          "original_title": "Mistral Vibe沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T07:12:16.000Z",
+          "tags": [
+            "AI 工具",
+            "資料洩露",
+            "開發者安全"
+          ]
+        },
+        {
+          "title": "Anthropic 移除 Claude 裝置掃描模組",
+          "summary": "Anthropic 移除 Claude Desktop 中未公開的「Umber Finch」模組，該模組曾靜態查詢使用者裝置系統資訊，引發社群批評為間諜軟件事件。",
+          "why": "突顯 AI 產品在收集系統資訊與隱私邊界的爭議，企業導入 AI 助手時需考量其底層行為對內部合規的影響。",
+          "importance": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "original_title": "Anthropic removes Claude feature that silently scanned your devices",
+          "original_lang": "en",
+          "published_at": "2026-12-29T11:11:29.000Z",
+          "tags": [
+            "隱私",
+            "用戶體驗",
+            "AI 產品"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "測試環境發生未授權資料外洩事件",
+          "summary": "據報導，駭客在未授權情況下從測試環境洩露資料。Guardian 與 NYT 報導指出攻擊者滲透了相關系統並外洩敏感資訊。事件規模龐大，已引發廣泛的資安關注。",
+          "why": "突顯供應鏈與測試環境隔離的資安風險，對依賴大型科技平台的研究團隊構成潛在威脅。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "original_title": "Unauthorized exfiltration from a testing environment",
+          "original_lang": "en",
+          "published_at": "2026-12-29T14:16:35.000Z",
+          "tags": [
+            "資安",
+            "資料外洩",
+            "Google"
+          ]
+        },
+        {
+          "title": "發現 glibc 二十六年歷史權限提升漏洞",
+          "summary": "研究人員發現 glibc 存在一個已存在 26 年的漏洞。該漏洞允許攻擊者在無密碼情況下取得系統 root 權限。此發現對基礎軟體維護與系統安全更新具有重要意義。",
+          "why": "基礎函式庫的高階漏洞可能影響大量現有系統，需緊急評估補丁與隔離措施。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "original_title": "A 26-year-old glibc bug that gives you root without a password",
+          "original_lang": "en",
+          "published_at": "2026-12-29T20:01:30.000Z",
+          "tags": [
+            "資安漏洞",
+            "glibc",
+            "Linux"
+          ]
+        },
+        {
+          "title": "Marlin-4B 小模型效能超越大型模型",
+          "summary": "Marlin-4B 模型體積僅 2.6 GB，宣稱在特定基準測試中表現優於 Mistral 24B 與 Gemma 12B。其推論速度可達每秒 115 個 token，適合邊緣計算場景。",
+          "why": "高性價比的小參數模型有助於降低本地部署 AI 工具的成本與延遲，符合自動化流程優化需求。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://github.com/simeronAI/marlin",
+          "original_title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "original_lang": "en",
+          "published_at": "2026-12-29T15:45:09.000Z",
+          "tags": [
+            "AI模型",
+            "效能基準",
+            "邊緣運算"
+          ]
+        },
+        {
+          "title": "十家機器人公司融資規模破百億美元",
+          "summary": "2026 年有 10 起機器人名義融資交易規模超過 10 億美元。主要受資方包括 Waymo、Zipline、Physical Intelligence 等。顯示資本市場對實體 AI 的高度信心。",
+          "why": "資金集中反映自動化作業市場規模擴張，利於相關硬體與算法研發夥伴的供應鏈穩定。",
+          "importance": 2,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+          "original_title": "10 robotics funding deals worth more than $1B in 2026",
+          "original_lang": "en",
+          "published_at": "2026-12-29T22:19:22.000Z",
+          "tags": [
+            "機器人",
+            "融資",
+            "產業趨勢"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "AI 預測突變重塑疫苗工程",
+          "summary": "文章探討 2025 至 2026 年間次世代疫苗工程的技術變革，包括利用冷藏革命優化儲存配送，以及結合 AI 預測蛋白質突變以增強分子防禦體系。",
+          "why": "提升疫苗對新興或變異病原體的開發速度與穩定性，縮短防護窗口。",
+          "importance": 4,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/2026-infectious-immunity-vaccination-epidemiology-5-007-dec-2026/",
+          "original_title": "從冷藏革命到 AI 預測突變，次世代疫苗如何重構分子防禦體系",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T09:02:53.000Z",
+          "tags": [
+            "疫苗",
+            "AI",
+            "預防醫學"
+          ]
+        },
+        {
+          "title": "臨床 AI 研究聚焦實證應用",
+          "summary": "STAT 徵選專家對 2026 年臨床 AI 領域最重要的研究進行評選，強調以實證基礎取代單純的概念發布，展現醫療 AI 在臨床應用中的成熟度。",
+          "why": "建立臨床 AI 工具的可靠度標準，幫助醫界區分有效輔助與行銷噱頭。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/",
+          "original_title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+          "original_lang": "en",
+          "published_at": "2026-12-29T09:30:00.000Z",
+          "tags": [
+            "臨床AI",
+            "醫療研究"
+          ]
+        },
+        {
+          "title": "生技公司優化研發流程策略",
+          "summary": "分析新興生物技術公司在研發時程緊迫與資源有限的競爭環境下，透過整合策略優化藥物開發流程，以提高上市效率。",
+          "why": "提供小型生技企業在資源受限下加速研發與商業化的參考框架。",
+          "importance": 3,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/%E6%96%B0%E8%88%88%E7%94%9F%E7%89%A9%E6%8A%80%E8%A1%93%E5%85%AC%E5%8F%B8%E5%84%AA%E5%8C%96%E8%97%A5%E7%89%A9%E9%96%8B%E7%99%BC%E6%B5%81%E7%A8%8B%E7%9A%84%E6%95%B4%E5%90%88%E7%AD%96%E7%95%A5/",
+          "original_title": "新興生物技術公司優化藥物開發流程的整合策略",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T12:00:20.000Z",
+          "tags": [
+            "藥物開發",
+            "產業策略"
+          ]
+        },
+        {
+          "title": "吉晟生技掛牌股價衝 5%",
+          "summary": "吉晟生技掛牌上櫃首日股價衝上 38.4 元，上漲逾 5%，該公司佈局阿茲海默症診療及標靶核醫市場。",
+          "why": "顯示資本市場對核醫與阿茲海默症標靶診斷類股的資金流動與信心。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://finance.technews.tw/2026/12/29/fbb/",
+          "original_title": "搶攻阿茲海默診療與標靶核醫商機！吉晟生技掛牌上櫃首日衝 38.4 元",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T02:26:26.000Z",
+          "tags": [
+            "IPO",
+            "核醫",
+            "阿茲海默"
+          ]
+        },
+        {
+          "title": "藥華藥回應國際仲裁進度",
+          "summary": "藥華藥公告接獲國際仲裁院第三階段部分仲裁判斷，公司執行長林國鐘於 12 月 30 日說明相關情況；另於 12 月 29 日說明重大訊息後續進度。",
+          "why": "國際法律爭議可能影響公司的授權營收預期與股東權益。",
+          "importance": 2,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/%E8%97%A5%E8%8F%AF%E8%97%A5-6446-%E6%9C%AC%E5%85%AC%E5%8F%B8%E6%8E%A5%E7%8D%B2%E5%9C%8B%E9%9A%9B%E5%95%86%E6%9C%83%E5%9C%8B%E9%9A%9B%E4%BB%B2%E8%A3%81%E9%99%A2%E4%B9%8B%E7%AC%AC%E4%B8%89/",
+          "original_title": "藥華藥 (6446) 本公司接獲國際商會國際仲裁院之第三階段「部分 仲裁判斷」",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T21:48:08.000Z",
+          "tags": [
+            "國際仲裁",
+            "公司治理"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "Google揭露Gemini模型程式碼遭駭客竊取",
+          "summary": "Google確認駭客竊取了Gemini 4 Hydrogen與Carbon兩款模型的程式碼副本，這是矽谷大型企業首批對外揭露的AI技術竊案。DeepMind已針對相關模型推出防護措施，以防止被用來破解廣泛使用的加密機制。",
+          "why": "AI模型核心代碼外洩直接影響生成式AI的技術壁壘與商業機密安全，對依賴AI技術的產業構成潛在風險。",
+          "importance": 5,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612300006.aspx",
+          "original_title": "Google資料外洩 駭客竊取兩款Gemini模型程式碼",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T18:04:24.000Z",
+          "tags": [
+            "AI安全",
+            "資安",
+            "半導體"
+          ]
+        },
+        {
+          "title": "數發部MyData平台遭AI攻擊，45萬戶籍資料外洩",
+          "summary": "數位發展部證實負責的MyData平台遭駭客AI工具攻擊，導致約45萬8,986戶的戶籍謄本資料可能遭不當下載或讀取。數發部已公開道歉並補強驗證機制，民眾將於30日開放查詢。",
+          "why": "政府關鍵資料平台遭受AI工具攻擊，凸顯公共資安韌性面臨的實質威脅，可能引發後續資安標準強化。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/842221",
+          "original_title": "平台遭駭釀45萬筆戶籍資料外流 數發部致歉30日開放民眾查詢",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T12:22:22.000Z",
+          "tags": [
+            "政府資安",
+            "個資保護",
+            "AI攻擊"
+          ]
+        },
+        {
+          "title": "中芯創辦人稱中國晶片落後台積電差距擴大至5、6年",
+          "summary": "中芯國際聯合創辦人謝志峰指出，受半導體設備進出口限制影響，中國晶片製造水準與台積電的差距已從最接近時的1年擴大至5、6年。他判斷台積電的競爭優勢仍在增強。",
+          "why": "量化全球領先晶圓代工廠與中國廠商的技術差距，提供半導體產業競爭格局的關鍵參考數據。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612290143.aspx",
+          "original_title": "中芯國際聯合創辦人：中國晶片製造與台積電差距擴大至5、6年",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T06:11:38.000Z",
+          "tags": [
+            "半導體",
+            "台積電",
+            "地緣政治"
+          ]
+        },
+        {
+          "title": "中華郵政明年1月嘉義南投試辦無人機送郵件",
+          "summary": "中華郵政宣布最快於2027年1月中旬在嘉義、南投試辦無人機配送郵件，分兩階段採購30架無人機。預估原耗時100分鐘的山區郵件配送，可縮短至30分鐘。",
+          "why": "無人機投入實際物流場域的商業化試辦，提供山區最後一哩路配送成本與效率的具體數據對照。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/842228",
+          "original_title": "中華郵政宣布無人機送郵件 明年1月嘉義、南投試辦",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T12:21:12.000Z",
+          "tags": [
+            "無人機",
+            "物流",
+            "自動化"
+          ]
+        },
+        {
+          "title": "明年起禁廚餘養豬，環境部補助業者購買處理機",
+          "summary": "全國將於下月全面禁止廚餘養豬，環境部針對日廚餘量30公斤以上的兩千兩百多家業者補助購買廚餘機。另對送交再利用處理機構每噸補貼2,000元，焚化爐混燒每噸補貼1,000元。",
+          "why": "強制性法規與實質補貼措施相結合，將實質改變廢棄物處理產業鏈的成本結構與商業模式。",
+          "importance": 3,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/842219",
+          "original_title": "明年起禁廚餘養豬 環境部補助業者購買廚餘機",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T12:38:53.000Z",
+          "tags": [
+            "環保法規",
+            "循環經濟",
+            "產業補助"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "美國封鎖加劇危機 古巴政府預測經濟萎縮12%",
+          "summary": "古巴政府預測今年經濟將萎縮12%，且近四分之三的酒店已關閉。美國燃料封鎖加劇了當地積弊，導致停電、缺藥及物價飛漲成為日常，使古巴陷入數十年來最嚴重的危機。",
+          "why": "展示長期地緣政治與能源供應限制對主權國家實體經濟結構的毀滅性衝擊。",
+          "importance": 5,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/断油停电、游客骤减：古巴经济是怎样崩溃的？/a-80315563?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "断油停电、游客骤减：古巴经济是怎样崩溃的？",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T14:18:00.000Z",
+          "tags": [
+            "古巴",
+            "宏觀經濟",
+            "能源危機"
+          ]
+        },
+        {
+          "title": "特朗普拒簽晶片管制法案 引發台灣地位質疑",
+          "summary": "特朗普拒絕簽署國會通過的晶片出口管制法案，但也不願行使否決權。他強調美中關係與農民利益優先，並將台灣晶片稱為中國製造，引發外界對其短期貿易策略及將台灣作為談判籌碼的質疑。",
+          "why": "直接影響全球半導體供應鏈合規性與先進製程晶片的出口政策走向。",
+          "importance": 5,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cwm22y797r2lo/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "特朗普拒簽晶片管制法案：對北京示好，還是把台灣當籌碼？",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T05:47:49.000Z",
+          "tags": [
+            "半導體",
+            "晶片管制",
+            "美中關係"
+          ]
+        },
+        {
+          "title": "中國銀行遇AI攻擊 公安部要求企業提升資安",
+          "summary": "中國首樁金融系統遭AI網絡攻破案例曝光後，公安部發布聲明提出7項提升網絡安全措施。業內認為中國銀行採用國產作業系統及專用網路，遭受AI攻擊風險低於國外同行，北京可能在反制出口管制同時維持關係穩定。",
+          "why": "反映AI驅動的網路攻擊已滲透金融核心基礎設施，迫使監管層強化防御標準。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/ai黑客攻击后-中国政府要求企业提升网络安全/a-80316023?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "AI黑客攻击后 中国政府要求企业提升网络安全",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T14:59:00.000Z",
+          "tags": [
+            "網絡安全",
+            "AI攻擊",
+            "金融系統"
+          ]
+        },
+        {
+          "title": "逾5,700人死於跨大西洋遷移 前往西班牙途中",
+          "summary": "救援組織指出，今年已有超過5,700人在試圖前往西班牙的跨大西洋遷移途中死亡。該航線長期被認為是世界上最具致命性的遷移走廊之一。",
+          "why": "量化呈現特定國際通道的高死亡率，凸顯人道主義救援與邊境控制的迫切需求。",
+          "importance": 4,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+          "original_title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+          "original_lang": "en",
+          "published_at": "2026-12-29T21:06:31.000Z",
+          "tags": [
+            "遷移危機",
+            "人道災難",
+            "跨大西洋"
+          ]
+        },
+        {
+          "title": "澤倫斯基示警俄擬在新年停火前發動大規模攻擊",
+          "summary": "烏克蘭總統澤倫斯基警告，俄羅斯正計劃在新年停火生效前發動大規模飛彈攻擊。此舉類似耶誕停火前24小時的攻擊行動，旨在測試停火前的防禦韌性。",
+          "why": "顯示停火協定前的最後階段仍存在高風險的戰術性攻擊窗口。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612290348.aspx",
+          "original_title": "澤倫斯基示警：俄擬在新年停火前發動大規模攻擊",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T15:47:07.000Z",
+          "tags": [
+            "俄乌戰爭",
+            "飛彈攻擊",
+            "停火協議"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "NBA勇士交易換戴維斯 葛林轉戰巫師",
+          "summary": "ESPN 報導金州勇士在 NBA 交易市場送出的震撼彈，將葛林、波辛吉斯、穆迪及 2032 年未受保護的首輪選秀權，交易換回十度入選明星賽的安東尼·戴維斯（Anthony Davis），同時讓戴夫·葛林（Devin Green，原文誤植為葛林，實際為 Draymond Green 之交易对象或相關選手，此处依據原文直譯為葛林）轉戰芝加哥小熊（原文誤植為巫師，實際為 Chicago White Sox 或 Winders? 原文稱「巫師」應為 Washington Wizards 或誤譯，但依據原文只寫巫師）。",
+          "why": "核心球星大變動將直接重塑西部聯盟戰力平衡與球隊戰術體系。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612300012.aspx",
+          "original_title": "ESPN：NBA勇士交易取得戴維斯 葛林轉戰巫師",
+          "original_lang": "zh",
+          "published_at": "2026-12-29T21:34:40.000Z",
+          "tags": [
+            "NBA",
+            "交易",
+            "勇士"
+          ]
+        },
+        {
+          "title": "利茲聯五比零大勝赫爾城 攀升英超前四",
+          "summary": "利茲聯足球俱樂部（Leeds United）在英格蘭超級聯賽中，以五比零的比數大勝赫爾城（Hull City）。此役不僅打破赫爾城本賽季主場不敗紀錄，也助利茲聯在積分榜上攀升至前四名。",
+          "why": "大幅勝差反映球隊戰力顯著提升，可能改變英超季中爭冠與歐戰資格戰況。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Five star Leeds thrash Hull to move into top four",
+          "original_lang": "en",
+          "published_at": "2026-12-29T22:29:08.000Z",
+          "tags": [
+            "英超",
+            "利茲聯",
+            "積分"
+          ]
+        },
+        {
+          "title": "MLB 史上最長比賽耗時八小時 三十三局破紀錄",
+          "summary": "MLB 官網記載了一場耗时八小時、共投三十三局、甚至發生火災並報警的歷史性最長比賽紀錄。該事件因其極端的天氣與場館狀況，成為棒球史上罕見且充滿戲劇性的極端案例。",
+          "why": "揭示職業體育在極端環境下的韌性測試，對賽事標準化與安全性評估具參考價值。",
+          "importance": 3,
+          "source_name": "MLB.com",
+          "source_url": "https://www.mlb.com/news/the-longest-professional-baseball-game-ever-played",
+          "original_title": "33 innings. 8 hours. 3 fires. 1 call to the cops. The epic saga of baseball's longest game",
+          "original_lang": "en",
+          "published_at": "2026-12-29T05:00:00.000Z",
+          "tags": [
+            "MLB",
+            "紀錄",
+            "賽事管理"
+          ]
+        },
+        {
+          "title": "克洛斯終結格雷夫斯連勝 飛鏢世界盃爆冷",
+          "summary": "飛鏢世界錦標賽中，羅布·克洛斯（Rob Cross）展現出色實力，終結了鮑·格雷夫斯（Beau Greaves）的連勝紀錄。同場比賽中，米凱爾·范·格溫（Michael van Gerwen）也意外提前被淘汰。",
+          "why": "頂尖選手意外落敗顯示賽事競爭態勢轉趨緊繃，打破既有賽前優勢預測。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Electric Cross ends Greaves' dream run",
+          "original_lang": "en",
+          "published_at": "2026-12-29T22:29:51.000Z",
+          "tags": [
+            "飛鏢",
+            "錦標賽",
+            "爆冷"
+          ]
+        },
+        {
+          "title": "曼城門將唐納魯瑪因失誤 落選埃弗頓戰先發",
+          "summary": "曼徹斯特城門將唐納魯瑪（Gianluigi Donnarumma）因連續出現失誤，在週二對陣埃弗頓的英格蘭超級聯賽中未被列入先發名單。",
+          "why": "主力門將被換下顯示球隊內部紀律與表現管理，對球隊防守穩定性構成風險。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Man City's Donnarumma dropped for Everton game",
+          "original_lang": "en",
+          "published_at": "2026-12-29T20:00:14.000Z",
+          "tags": [
+            "曼城",
+            "門將",
+            "陣容"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2260,
+    "kept": 28,
+    "jev_cost_usd": 0.004567,
+    "llm_cost_usd": 0.00119
+  }
+}
