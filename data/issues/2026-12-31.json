@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T07:01:01.136+08:00",
+  "edition": 52,
+  "headline": {
+    "title": "MyData 遭 AI 繞過驗證，45 萬戶戶籍資料外洩",
+    "summary": "數發部證實駭客利用 AI 工具繞過 MyData 身分驗證，並透過內政部戶籍資料庫介接 API，讀取約 45.9 萬戶戶籍謄本欄位資料。此事件佔全國戶數約 4.6%，且此前多次資安檢測未能發現該弱點，數發部將啟動強化 API 安全機制。",
+    "why": "此事件暴露依賴 AI 自動化工具進行身分驗證的系統性風險，顯示即使定期檢測仍可能遺漏高層級的邏輯漏洞，對所有整合第三方 API 的系統設計具有警示作用。",
+    "importance": 5,
+    "source_name": "INSIDE",
+    "source_url": "https://www.inside.com.tw/article/43286-moda-mydata-ai-bypass-authentication-458986-households-registry-api-leak-december-29",
+    "original_title": "數發部證實 MyData 遭 AI 工具繞過身分驗證，45.9 萬戶戶籍謄本欄位恐遭下載",
+    "original_lang": "zh",
+    "published_at": "2026-12-30T17:19:00.000Z",
+    "tags": [
+      "資安",
+      "政府",
+      "AI"
+    ]
+  },
+  "brief": "MyData 平台遭駭客利用 AI 工具繞過驗證導致 45.9 萬戶戶籍資料外洩，內政部已宣布提供免費換證服務並移交調查局偵辦。FBI 同時介入調查 Google Gemini 模型程式碼遭竊事件，顯示 AI 基礎設施面臨嚴峻資安威脅。在此背景下，輝達因大客戶轉向對手機型而市占鬆動，AI 晶片競爭格局正產生變化。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "FBI 介入調查 Gemini 模型程式碼遭竊事件",
+          "summary": "FBI 正調查 Google 遭到駭客入侵事件，攻擊者竊取了近期發布的 Gemini 4 Hydrogen 與 Carbon 兩個模型的部分程式碼。Google 正在與 FBI 合作解決此事件，目前尚未說明竊取的程式碼範圍及是否涉及模型權重。",
+          "why": "大模型開發環境的安全漏洞一旦被滲透，可能導致核心資產外洩，顯示 AI 基礎設施需具備更嚴格的環境隔離與存取控制機制。",
+          "importance": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "original_title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "original_lang": "en",
+          "published_at": "2026-12-30T14:28:47.000Z",
+          "tags": [
+            "Google",
+            "資安",
+            "Gemini"
+          ]
+        },
+        {
+          "title": "iCIMS 遭入侵暫停服務，部分客戶恐一月無法使用",
+          "summary": "美國雲端人才招募系統業者 iCIMS 證實內部網路遭入侵，自 12 月 17 日起暫停所有服務。該公司預計明年 1 月上旬才開始分批恢復服務，部分客戶可能長達一個月無法使用招募系統，求職者個資是否外洩仍在調查中。",
+          "why": "此事件顯示 SaaS 供應商遭受攻擊時，其客戶端業務中斷的時間長度與資料外洩的風險，突顯了企業評估第三方服務供應商連續性計畫的重要性。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181804",
+          "original_title": "企業招募平臺iCIMS遭入侵，部分客戶恐長達一個月無法使用",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T03:12:31.000Z",
+          "tags": [
+            "iCIMS",
+            "資安",
+            "SaaS"
+          ]
+        },
+        {
+          "title": "Claude Desktop 被挖出監控模組，Anthropic 證實已關閉",
+          "summary": "獨立研究專案 LiteLoaderCC 逆向 Claude Desktop，發現內附加密的 Umber Finch 模組，離線執行會跑 153 次系統查詢並產出 136 個欄位的報告。Anthropic 工程師證實這是針對部分帳號的測試，目的是抓帳號農場與轉售，現已關閉。",
+          "why": "桌面端 AI 工具內的隱藏監控機制引發用戶對隱私與軟體透明度的疑慮，顯示企業在使用封閉源 AI 工具時需審查其系統層級行為。",
+          "importance": 3,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43284-claude-desktop-umber-finch-device-check-module-reverse-engineering-anthropic-test-turned-off",
+          "original_title": "Claude Desktop 被挖出監控使用者電腦，Anthropic 稱是反帳號農場測試且已關閉",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T04:20:00.000Z",
+          "tags": [
+            "Claude",
+            "Anthropic",
+            "監控"
+          ]
+        },
+        {
+          "title": "Meta 與 AMD 改良 PyTorch，訓練時間縮短近一成",
+          "summary": "Meta 與 AMD 開發團隊 12 月 29 日公布 PyTorch 在 AMD GPU 上的效能最佳化成果，改良推薦模型訓練時加總梯度的演算法，減少 GPU 執行緒爭用。在實際運作的部分模型測試中，每個訓練步驟所需的時間縮短 5% 至 8%。",
+          "why": "此優化對需要大量 GPU 資源訓練推薦系統的團隊具直接經濟價值，顯示底層框架與硬體協同調優能顯著降低運算成本與訓練週期。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181811",
+          "original_title": "Meta與AMD改良PyTorch梯度運算，部分模型單步訓練時間縮短近一成",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T05:12:54.000Z",
+          "tags": [
+            "PyTorch",
+            "AMD",
+            "效能最佳化"
+          ]
+        },
+        {
+          "title": "Telegram TinyASR 改為 Apache 2.0，支援離線轉錄",
+          "summary": "通訊軟體業者 Telegram 於 12 月 29 日將旗下語音辨識程式庫與模型 TinyASR 的開源授權從 GPLv3 改為 Apache 2.0。TinyASR 支援 75 種語言，使用者下載模型後即可在手機上離線轉錄語音，無須上傳至雲端伺服器。",
+          "why": "授權模式的轉變允許開發者將該模型整合至專有軟體中，對希望在行動端實作隱私保護型離線語音轉錄功能的團隊提供了更具靈活性的工具選項。",
+          "importance": 2,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181815",
+          "original_title": "Telegram語音辨識模型TinyASR改採Apache 2.0授權，支援手機離線轉錄",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T07:12:51.000Z",
+          "tags": [
+            "TinyASR",
+            "開源",
+            "語音辨識"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "Anyware 推出物理 AI 部署引擎",
+          "summary": "Anyware Robotics 結合基礎模型、Instinct 記憶系統與 Pixmo 機器人，旨在將僅有 90% 成功率的 AI 演示轉化為可靠度達 99.9% 的工業勞動。該部署引擎解決了物理 AI 從展示走向實際商業應用的關鍵瓶頸。",
+          "why": "提供將高不確定性 AI 模型導入嚴苛工業環境的具體架構，降低實體自動化專案的風險。",
+          "importance": 4,
+          "source_name": "The Robot Report",
+          "source_url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+          "original_title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+          "original_lang": "en",
+          "published_at": "2026-12-30T21:19:04.000Z",
+          "tags": [
+            "機器人",
+            "物理AI",
+            "部署"
+          ]
+        },
+        {
+          "title": "SpaceX 採用 Anthropic AI 訓練 Grok",
+          "summary": "報導指出 SpaceX 使用 Anthropic 的 AI 技術來訓練 Grok 模型，此舉涉及跨公司的 AI 模型訓練合作。該新聞在 Hacker News 上引發大量討論，顯示出大型科技公司在 AI 基礎建設與模型訓練上的複雜互動關係。",
+          "why": "揭示 AI 基礎模型開發領域的資源共享與戰略合作趨勢，影響 AI 工具與模型的市場格局。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "original_title": "SpaceX used Anthropic AI to train Grok",
+          "original_lang": "en",
+          "published_at": "2026-12-30T18:09:34.000Z",
+          "tags": [
+            "太空X",
+            "Anthropic",
+            "AI訓練"
+          ]
+        },
+        {
+          "title": "加州立法確保民眾可與人類客服溝通",
+          "summary": "加州將立法賦予消費者與人類客服人員溝通的權利，此舉回應了日益普遍的自動化客服系統所引發的客戶不滿。該法案旨在確保在關鍵或複雜情境下，民眾能選擇獲得真人協助。",
+          "why": "對企業部署全自動化客服系統提出法規限制，可能影響客服流程設計與人工資源配置策略。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+          "original_title": "'I'd like to speak to a human.' In California, that will soon be a right",
+          "original_lang": "en",
+          "published_at": "2026-12-30T14:15:09.000Z",
+          "tags": [
+            "客服",
+            "監管",
+            "加州"
+          ]
+        },
+        {
+          "title": "LLM 運作原理直觀視覺指南",
+          "summary": "Jonathan Huang 發布了一份關於大型語言模型運作原理的直覺性視覺指南。該內容旨在以簡明圖表解釋 LLM 的內部機制，幫助開發者與研究者建立對模型行為的直觀理解。",
+          "why": "提供清晰的技術參考，有助於開發團隊快速理解模型限制與優化方向，提升 AI 工具開發效率。",
+          "importance": 2,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.jonathanlhuang.com/llms/",
+          "original_title": "How LLMs work, an intuitive and visual guide",
+          "original_lang": "en",
+          "published_at": "2026-12-30T16:38:29.000Z",
+          "tags": [
+            "LLM",
+            "教學",
+            "視覺化"
+          ]
+        },
+        {
+          "title": "Ladybird 瀏覽器登上 Windows 平台",
+          "summary": "Ladybird 瀏覽器正式推出 Windows 版 Alpha 測試版。這款注重隱私與性能的瀏覽器現在可讓 Windows 使用者體驗其核心功能，標誌著其跨平台策略的重要進展。",
+          "why": "擴大開源瀏覽器的市場覆蓋率，為對隱私與性能有高要求的自動化或開發環境提供新選擇。",
+          "importance": 2,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://ladybird.org/posts/windows-alpha/",
+          "original_title": "Ladybird is now available for Windows",
+          "original_lang": "en",
+          "published_at": "2026-12-30T16:50:14.000Z",
+          "tags": [
+            "瀏覽器",
+            "Windows",
+            "開源"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "台生醫三雄營收雙雙破 200 億",
+          "summary": "根據公開資訊觀測站 2026 年前 11 個月統計，台灣「生技製藥三雄」美時、藥華藥與保瑞營收雙雙衝破 200 億大關。",
+          "why": "營收規模擴張反映本土生技產業鏈的成熟與資本市場的關注，為後續研發投資與併購活動提供基礎。",
+          "importance": 4,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/twse-and-tpex-listed-biopharma-companies-revenue-top-15-annual-007-dec-2026/",
+          "original_title": "2026 台灣上市櫃生醫營收 15 強揭曉：「製藥三雄」首度雙雙衝破 200 億大關",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T09:11:49.000Z",
+          "tags": [
+            "生技營收",
+            "台資生醫",
+            "上市櫃"
+          ]
+        },
+        {
+          "title": "莫德納勝訴專利案年漲 751%",
+          "summary": "莫德納在專利官司中勝訴，股價今年漲幅達 751%，在標普 500 中表現最佳。此前其個人化癌症疫苗臨床試驗也已傳出捷報。",
+          "why": "專利保護確立與股價劇烈波動顯示 mRNA 平台在腫瘤領域的商業價值與法律風險仍深刻影響市場定價。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://finance.technews.tw/2026/12/30/moderna-wins-u-s-appeal-avoids-1-3-billion-payment-in-arbutus-patent-settlement/",
+          "original_title": "莫德納專利官司勝訴、漲幅冠標普 500 今年飆 751%",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T01:30:05.000Z",
+          "tags": [
+            "莫德納",
+            "mRNA",
+            "股票表現"
+          ]
+        },
+        {
+          "title": "研究解析纖維化縱隔炎肺高壓機制",
+          "summary": "研究聚焦於纖維化縱隔炎合併肺高壓之免疫特徵與病理機制，該疾病屬罕見且嚴重，常伴隨肺高壓。",
+          "why": "闡明罕病複雜的免疫與病理機制，有助於未來發展針對性的診斷工具或治療策略。",
+          "importance": 3,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/%E7%BA%96%E7%B6%AD%E5%8C%96%E7%B8%B1%E9%9A%94%E7%82%8E%E5%90%88%E4%BD%B5%E8%82%BA%E9%AB%98%E5%A3%93%E4%B9%8B%E5%85%8D%E7%96%AB%E7%89%B9%E5%BE%B5%E8%88%87%E7%97%85%E7%90%86%E6%A9%9F%E5%88%B6%E7%A0%94/",
+          "original_title": "纖維化縱隔炎合併肺高壓之免疫特徵與病理機制研究",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T09:59:54.000Z",
+          "tags": [
+            "罕病",
+            "免疫學",
+            "病理機制"
+          ]
+        },
+        {
+          "title": "AAMC 倡議制定醫用 AI 驗證標準",
+          "summary": "美國醫學院協會（AAMC）領導者指出，醫療與健康專業教育者必須採用新方法，以確定人工智能在特定情境、對象下的有效性。",
+          "why": "推動醫療界建立嚴謹的 AI 效能評估框架，確保技術在臨床部署前的安全與有效性驗證。",
+          "importance": 3,
+          "source_name": "STAT News",
+          "source_url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/",
+          "original_title": "Opinion: How the U.S. medical school association thinks about AI",
+          "original_lang": "en",
+          "published_at": "2026-12-30T09:30:00.000Z",
+          "tags": [
+            "醫療教育",
+            "人工智慧",
+            "標準制定"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "MyData 個資外洩 內政部推免費換證",
+          "summary": "數位發展部 MyData 平台遭駭導致個資外洩，內政部宣布受害民眾可免費換發身分證及戶口名簿，並申請變更身分證字號。平台開放查詢系統讓民眾確認個資影響，全案已移請調查局偵辦。",
+          "why": "重大資安事件暴露政府數位平台風險，免費換證措施降低民眾驗證與生活行政成本。",
+          "importance": 5,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/842420",
+          "original_title": "MyData遭駭民眾個資外洩 內政部：免費換身分證、戶口簿",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T12:50:06.000Z",
+          "tags": [
+            "資安",
+            "個資保護",
+            "數位發展部"
+          ]
+        },
+        {
+          "title": "輝達市占鬆動 客戶轉投對手機型",
+          "summary": "路透報導指出，輝達面對部分大客戶轉向對手的趨勢，市場對其 AI 晶片掌控力產生疑慮。業界人士透露，客戶已願意考慮採用對手晶片，Google 等競爭者有望從中受惠。",
+          "why": "AI 硬體市場從單邊壟斷轉向多元競爭，影響晶片供給鏈策略與產品定價。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612300028.aspx",
+          "original_title": "黃仁勳風波未平 路透：輝達對AI市場掌控力鬆動",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T01:14:20.000Z",
+          "tags": [
+            "AI晶片",
+            "半導體",
+            "市場競爭"
+          ]
+        },
+        {
+          "title": "SpaceX 規画月球通訊網 605 衛星",
+          "summary": "SpaceX 尋求美國政府核准部署 605 枚衛星，建立名為 Lunarlink 的月球通訊網路。該網路旨在支援月球表面作業及地月間往返太空船的通訊服務，布局未來太空任務。",
+          "why": "專責的深空通訊基礎建設將降低未來月球探測與實驗任務的資料傳輸成本。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612300095.aspx",
+          "original_title": "SpaceX布局月球通訊網 605枚衛星支援未來太空任務",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T04:34:45.000Z",
+          "tags": [
+            "太空技術",
+            "衛星通訊",
+            "SpaceX"
+          ]
+        },
+        {
+          "title": "甲骨文借債 157 億採購 OpenAI 晶片",
+          "summary": "The Information 報導，甲骨文向博通借款近 160 億美元，用於採購 OpenAI 自研的客製化 Jalapeño 晶片。這標誌著 OpenAI 首度採用此類融資安排來加速自研硬體的部署。",
+          "why": "自研 AI 晶片開始進入商業融資循環，顯示硬體自主化對 AI 基礎建設的影響力提升。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612300107.aspx",
+          "original_title": "資訊報：甲骨文向博通借款157億美元 買OpenAI自研晶片",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T05:00:11.000Z",
+          "tags": [
+            "AI基礎設施",
+            "自研晶片",
+            "企業融資"
+          ]
+        },
+        {
+          "title": "微軟主管預測 2027 年恐 AI 失控",
+          "summary": "微軟 AI 部門執行長蘇雷曼預測，2027 年可能發生嚴重的 AI 失控事件。他同時預期醫療領域將迎來重大突破，並呼籲 AI 實驗室與各國政府將安全置於一切之上。",
+          "why": "高層對 AI 風險的具體預警，將加速監管標準的建立與安全驗證機制的發展。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202612310013.aspx",
+          "original_title": "微軟人工智慧主管預測：2027年恐發生嚴重AI失控事件",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T21:32:49.000Z",
+          "tags": [
+            "AI安全",
+            "醫療AI",
+            "風險管理"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "Snapchat同意支付5億美元兒童安全和解",
+          "summary": "Snapchat母公司同意支付高達5億美元，以解決美國兒童安全訴訟。該公司承諾將在一些美國州份為青少年引入每日螢幕時間限制等功能。",
+          "why": "此和解協議可能成為其他社交平台針對未成年人使用規制的先例，影響產品功能設計。",
+          "importance": 5,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "original_lang": "en",
+          "published_at": "2026-12-30T18:02:06.000Z",
+          "tags": [
+            "監管",
+            "科技",
+            "美國"
+          ]
+        },
+        {
+          "title": "民調：近六成美國人反對川普對古巴動武",
+          "summary": "《華盛頓郵報》民調顯示，近6成美國民眾反對美國對古巴實施軍事行動。此結果反映出美國選民對長期衝突感到疲憊，不願捲入新的海外衝突。",
+          "why": "民意的強烈反彈可能影響美國未來的軍事決策與外交策略，改變拉美地區的地緣政治格局。",
+          "importance": 4,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612310008.aspx",
+          "original_title": "川普下令攻擊古巴 華郵民調：近6成美國人反對",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T18:55:36.000Z",
+          "tags": [
+            "地緣政治",
+            "民調",
+            "美國"
+          ]
+        },
+        {
+          "title": "紐時披露Megaspeed涉嫌AI晶片輸中",
+          "summary": "紐時報導指出，新加坡企業Megaspeed被指成為美國AI晶片流向中國的管道。過去兩年半內，該公司與NVIDIA執行長黃仁勳會面後，往往隨後發生晶片交易。",
+          "why": "AI晶片是關鍵戰略物資，其供應鏈漏洞可能影響全球科技競爭及國家安全政策。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202612300324.aspx",
+          "original_title": "黃樂搭上黃仁勳拓展AI晶片輸中管道 紐時披露2年半交易內幕",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T15:06:11.000Z",
+          "tags": [
+            "AI晶片",
+            "供應鏈",
+            "國安"
+          ]
+        },
+        {
+          "title": "烏俄進入第二次48小時停火協議",
+          "summary": "烏克蘭與俄羅斯之間的第二次48小時停火协议生效，持續至1月1日傍晚。此前雙方均進行了致命打擊。克里姆林宮表示希望在1月舉行新的和談。",
+          "why": "戰事暫緩為國際社會介入外交談判提供窗口，影響歐洲能源市場及供應鏈穩定。",
+          "importance": 3,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "original_lang": "en",
+          "published_at": "2026-12-30T21:03:27.000Z",
+          "tags": [
+            "戰爭",
+            "外交",
+            "烏克蘭"
+          ]
+        },
+        {
+          "title": "中國養老院關閉速度加劇，日均五家",
+          "summary": "中國研究者測算，2026年上半年平均每天有五家養老院關閉。主要原因之一是許多老年人無法支付養老院的價格。",
+          "why": "人口老齡化導致的養老機構生存危機，預示未來醫療與長照服務市場結構的劇烈變化。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/中国人口老龄化-为何养老院接二连三关闭？/a-80322117?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "中国人口老龄化 为何养老院接二连三关闭？",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T14:57:00.000Z",
+          "tags": [
+            "人口統計",
+            "中國",
+            "醫療"
+          ]
+        },
+        {
+          "title": "希臘1月起禁止15歲以下使用社交媒體",
+          "summary": "希臘將於1月1日起對15歲以下未成年人實施社交媒體禁令。包括澳洲、英國、義大利、法國和挪威在內的多個國家已採用或宣布類似禁令。",
+          "why": "多國同步監管趨勢將促使科技公司全球性調整青少年用戶的產品功能與隱私保護措施。",
+          "importance": 2,
+          "source_name": "Al Jazeera",
+          "source_url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+          "original_title": "Greece to enforce social media ban for under-15s from January 1",
+          "original_lang": "en",
+          "published_at": "2026-12-30T20:35:04.000Z",
+          "tags": [
+            "監管",
+            "歐洲",
+            "青少年"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "詹姆斯42歲寫下最老大三元紀錄",
+          "summary": "NBA費城76人老將詹姆斯在42歲生日前夕，於客場對國王戰役中繳出16分、10籃板、11助攻的大三元，創下史上最年長大三元紀錄。76人最終以128比85大勝對手。",
+          "why": "刷新職業籃球紀錄，具歷史意義。",
+          "importance": 4,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612300211.aspx",
+          "original_title": "詹姆斯42歲生日前刷新最老大三元紀錄 率76人宰國王",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T08:48:58.000Z",
+          "tags": [
+            "NBA",
+            "詹姆斯",
+            "紀錄"
+          ]
+        },
+        {
+          "title": "游泳選手籲增腦癌研究經費",
+          "summary": "英聯邦運動會游泳選手Archie Goodburn因腦癌 advocacy 獲頒MBE勳章，他表示感到五味雜陳。他22歲時診斷出不適手術的腦腫瘤，近期呼籲增加研究經費。",
+          "why": "凸顯罕見疾病研究經費不足，影響患者醫療資源分配。",
+          "importance": 3,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Swimmer Archie Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
+          "original_lang": "en",
+          "published_at": "2026-12-30T22:30:39.000Z",
+          "tags": [
+            "腦癌",
+            "研究經費",
+            "醫療"
+          ]
+        },
+        {
+          "title": "Buehrle連14季投滿200局",
+          "summary": "MLB名人堂投手Mark Buehrle連續14個球季投滿200局，是史上僅有8名達成此成就的投手之一。報導肯定其職業生涯的耐用性與穩定表現。",
+          "why": "提供運動耐力與表現穩定性的極端數據案例。",
+          "importance": 3,
+          "source_name": "MLB.com",
+          "source_url": "https://www.mlb.com/news/mark-buehrle-durability-hall-of-fame-ballot",
+          "original_title": "Hall of Famer or not, Mark Buehrle was extraordinary",
+          "original_lang": "en",
+          "published_at": "2026-12-30T05:00:22.000Z",
+          "tags": [
+            "MLB",
+            "投手",
+            "數據"
+          ]
+        },
+        {
+          "title": "戰神林庭謙歸隊助終3連敗",
+          "summary": "TPBL台北台新戰神在洋將馬利貢獻28分17籃板、林庭謙歸隊拿下15分帶領下，以108比96擊敗新竹攻城獅，終止3連敗。",
+          "why": "反映台灣職業籃球本土與洋將搭配策略成效。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612300323.aspx",
+          "original_title": "TPBL林庭謙歸隊貢獻15分 戰神退攻城獅止3連敗",
+          "original_lang": "zh",
+          "published_at": "2026-12-30T15:01:07.000Z",
+          "tags": [
+            "TPBL",
+            "戰神",
+            "攻城獅"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2263,
+    "kept": 30,
+    "jev_cost_usd": 0.00465,
+    "llm_cost_usd": 0.00119
+  }
+}
