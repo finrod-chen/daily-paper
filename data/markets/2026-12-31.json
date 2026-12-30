@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:41:11.431+08:00",
+  "us_market_date": "2026-12-30",
+  "market_date": "2026-12-30",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/30 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 1,
+    "bear": 1,
+    "neutral": 10
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7331.44,
+      "change_pct": -0.838,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.584,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "The S&P 500 Is Ending 2026 5% Below Its Record. Should You Sell Before 2027?",
+          "url": "https://www.trefis.com/stock/spy/articles/639884/the-s-p-500-is-ending-2026-5-below-its-record-should-you-sell-before-2027/2026-12-30?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.96,
+          "side": "long"
+        },
+        {
+          "title": "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street",
+          "url": "https://www.fool.com/investing/2026/12/30/the-s-and-p-500-may-have-cooled-off-in-recent-months-but-one-of-warren-buffett-s-favorite-market-indicators-is-still-sending-an-ominous-warning-to-wall-street/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.9,
+          "side": "skip"
+        },
+        {
+          "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+          "url": "https://finance.yahoo.com/video/us-stocks-fall-third-day-212436391.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.89,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24729.818,
+      "change_pct": -0.8282,
+      "decimals": 2,
+      "call": "bear",
+      "net": -0.392,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Nasdaq's Record 15-Year Streak Faces a Major Test",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaqs-record-15-streak-faces-154220269.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.92,
+          "side": "short"
+        },
+        {
+          "title": "Stocks Turn Lower Amid Chipmaker Weakness",
+          "url": "https://www.barchart.com/story/news/9481366/stocks-turn-lower-amid-chipmaker-weakness?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.82,
+          "side": "short"
+        },
+        {
+          "title": "〈美股盤後〉Fed會議紀錄曝鷹訊！道瓊跌近500點失守5萬點大關 輝達挫逾2%",
+          "url": "https://news.cnyes.com/news/id/6709348",
+          "source": "鉅亨",
+          "score": 0.8,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 49962.51,
+      "change_pct": -0.9779,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.076,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Stocks Inch Higher in Thin Holiday Trade",
+          "url": "https://www.barchart.com/story/news/9480089/stocks-inch-higher-in-thin-holiday-trade?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.81,
+          "side": "skip"
+        },
+        {
+          "title": "〈美股盤後〉Fed會議紀錄曝鷹訊！道瓊跌近500點失守5萬點大關 輝達挫逾2%",
+          "url": "https://news.cnyes.com/news/id/6709348",
+          "source": "鉅亨",
+          "score": 0.76,
+          "side": "short"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Lower in Late Afternoon Trading",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-lower-afternoon-210746612.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.28,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9491.351,
+      "change_pct": -1.4889,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.178,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "輝達、Google明年恐包辦全球75% HBM需求！美光產能全數售罄",
+          "url": "https://news.cnyes.com/news/id/6708502",
+          "source": "鉅亨",
+          "score": 0.9,
+          "side": "long"
+        },
+        {
+          "title": "The Best Artificial Intelligence (AI) Chip Stocks to Buy With $1,000 Right Now",
+          "url": "https://www.fool.com/investing/2026/12/30/the-best-artificial-intelligence-ai-chip-stocks-to-buy-with-1000-right-now/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.89,
+          "side": "short"
+        },
+        {
+          "title": "Cathie Wood's ARK boosts TSMC stake while halving Nvidia holding",
+          "url": "https://www.proactiveinvestors.com/companies/news/1104146/cathie-wood-s-ark-boosts-tsmc-stake-while-halving-nvidia-holding-1104146.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.85,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 39075.91,
+      "change_pct": 0.78,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.283,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股量能不繼 外資終結連4買轉賣超164億元三大法人齊買這兩檔",
+          "url": "https://news.cnyes.com/news/id/6709258",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "台股無量上漲 外資翻空提款164億、三大法人賣超85.44億元",
+          "url": "https://news.cnyes.com/news/id/6709085",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "short"
+        },
+        {
+          "title": "〈台股盤前要聞〉台股量縮外資終結連四買、今起新增兩檔處置股、MLCC明年首季豪約價漲幅分歧",
+          "url": "https://news.cnyes.com/news/id/6709575",
+          "source": "鉅亨",
+          "score": 0.83,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1343.63,
+      "change_pct": 1.31,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.137,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "美對中晶片禁令將殃及台灣？北京警告半導體供應鏈難逃衝擊",
+          "url": "https://news.cnyes.com/news/id/6709437",
+          "source": "鉅亨",
+          "score": 0.81,
+          "side": "short"
+        },
+        {
+          "title": "稀土還不是最大王牌？中國醞釀反擊美晶片禁令 有人提議從台積電下手",
+          "url": "https://news.cnyes.com/news/id/6709502",
+          "source": "鉅亨",
+          "score": 0.72,
+          "side": "skip"
+        },
+        {
+          "title": "【台股強彈背後藏重磅】OpenAI讓AI自己做晶片！2027最看好的是這4+1族群",
+          "url": "https://news.cnyes.com/news/id/6708671",
+          "source": "鉅亨",
+          "score": 0.71,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:資訊服務",
+      "kind": "sector",
+      "market": "TW",
+      "name": "資訊服務",
+      "price": 311.47,
+      "change_pct": 7.7,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.146,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台灣大策略結盟伊藤忠商事 拓展日本、東南亞及美國市場跨境ICT服務",
+          "url": "https://news.cnyes.com/news/id/6709255",
+          "source": "鉅亨",
+          "score": 0.77,
+          "side": "long"
+        },
+        {
+          "title": "台股4萬?凌晨有變數?!提前卡位主流股?!",
+          "url": "https://news.cnyes.com/news/id/6709256",
+          "source": "鉅亨",
+          "score": 0.25,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "SEC:電子零組件",
+      "kind": "sector",
+      "market": "TW",
+      "name": "電子零組件",
+      "price": 588.19,
+      "change_pct": -0.47,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.275,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股收復3萬9！ABF載板3雄僅它逆勢漲 外資揭「這2大關鍵」",
+          "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E6%94%B6%E5%BE%A93%E8%90%AC9-abf%E8%BC%89%E6%9D%BF3%E9%9B%84%E5%83%85%E5%AE%83%E9%80%86%E5%8B%A2%E6%BC%B2-%E5%A4%96%E8%B3%87%E6%8F%AD-%E9%80%992%E5%A4%A7%E9%97%9C%E9%8D%B5-190500383.html",
+          "source": "Yahoo奇摩",
+          "score": 0.91,
+          "side": "long"
+        },
+        {
+          "title": "非紅供應鏈加速擴張！投審會拍板鴻海、緯創、台達電等大廠對外投資逾459億",
+          "url": "https://news.cnyes.com/news/id/6709370",
+          "source": "鉅亨",
+          "score": 0.65,
+          "side": "long"
+        },
+        {
+          "title": "〈台股盤後〉多方就是要硬拉指數 收盤站上39K報39075.91點但OTC收黑",
+          "url": "https://news.cnyes.com/news/id/6709035",
+          "source": "鉅亨",
+          "score": 0.29,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.045,
+      "change_pct": -0.0475,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.03,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄",
+          "url": "https://news.cnyes.com/news/id/6708556",
+          "source": "鉅亨",
+          "score": 0.38,
+          "side": "skip"
+        },
+        {
+          "title": "〈紐約匯市〉美元維持漲勢 Fed會議紀錄釋鷹派訊號",
+          "url": "https://news.cnyes.com/news/id/6709388",
+          "source": "鉅亨",
+          "score": 0.37,
+          "side": "skip"
+        },
+        {
+          "title": "升息1碼還不夠？Fed會議紀要曝兩官員曾考慮升2碼 四大重點一次看",
+          "url": "https://news.cnyes.com/news/id/6709690",
+          "source": "鉅亨",
+          "score": 0.31,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2013,
+      "change_pct": -0.9994,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9631,
+      "change_pct": 0.2505,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.076,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "人民幣兌美元中間價突破6.7關卡 創逾4年新高",
+          "url": "https://news.cnyes.com/news/id/6709026",
+          "source": "鉅亨",
+          "score": 0.34,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 35.07,
+      "change_pct": -0.5947,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 962,
+    "long": {
+      "n": 453,
+      "hit": 182,
+      "avg": -0.5871
+    },
+    "short": {
+      "n": 230,
+      "hit": 113,
+      "avg": 0.469
+    },
+    "skip": {
+      "n": 279,
+      "hit": 31
+    },
+    "base": {
+      "n": 962,
+      "hit": 415,
+      "avg": -0.3055
+    },
+    "kinds": {
+      "us": {
+        "n": 405,
+        "hit": 138
+      },
+      "index": {
+        "n": 116,
+        "hit": 58
+      },
+      "sector": {
+        "n": 295,
+        "hit": 95
+      },
+      "fx": {
+        "n": 146,
+        "hit": 35
+      }
+    },
+    "tokens": 776095,
+    "usd": 0.0233
+  },
+  "warnings": [],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
