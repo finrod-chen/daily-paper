@@ -1,0 +1,430 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:41:12.126+08:00",
+  "us_market_date": "2026-12-31",
+  "market_date": "2026-12-31",
+  "sector_mode": "turnover",
+  "sector_note": "依證交所 12/31 成交值×漲跌幅挑前 3",
+  "counts": {
+    "bull": 4,
+    "bear": 0,
+    "neutral": 8
+  },
+  "items": [
+    {
+      "key": "US:^GSPC",
+      "kind": "us",
+      "market": "US",
+      "name": "S&P 500",
+      "price": 7265.61,
+      "change_pct": -0.8979,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.58,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "S&P 500 Ends 2026 With Weekly, Monthly Drops; Finishes Year Higher",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-ends-2026-weekly-214503595.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.96,
+          "side": "skip"
+        },
+        {
+          "title": "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years",
+          "url": "https://nypost.com/2026/12/31/business/stocks-slide-to-end-a-bumpy-2026-as-sp-500-marks-worst-return-in-three-years/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.93,
+          "side": "skip"
+        },
+        {
+          "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.81,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "US:^IXIC",
+      "kind": "us",
+      "market": "US",
+      "name": "那斯達克",
+      "price": 24493.168,
+      "change_pct": -0.957,
+      "decimals": 2,
+      "call": "neutral",
+      "net": 0.038,
+      "news_count": 2,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "輝達2027年新武器？專家看好自家免費AI模型叫板OpenAI、Anthropic",
+          "url": "https://news.cnyes.com/news/id/6710859",
+          "source": "鉅亨",
+          "score": 0.73,
+          "side": "skip"
+        },
+        {
+          "title": "BC-Select Stock Indices",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223015423.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.39,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^DJI",
+      "kind": "us",
+      "market": "US",
+      "name": "道瓊",
+      "price": 49520.78,
+      "change_pct": -0.8841,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.054,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Stocks Retreat as Crude Prices and Bond Yields Jump",
+          "url": "https://www.barchart.com/story/news/9494879/stocks-retreat-as-crude-prices-and-bond-yields-jump?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.82,
+          "side": "short"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Edge Lower Thursday Afternoon",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-182526779.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.27,
+          "side": "skip"
+        },
+        {
+          "title": "Sector Update: Energy Stocks Mixed Late Afternoon",
+          "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.26,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "US:^SOX",
+      "kind": "us",
+      "market": "US",
+      "name": "費城半導體",
+      "price": 9339.921,
+      "change_pct": -1.5954,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.256,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "Evercore示警半導體股漲勢進入後半場！估2027年底現庫存修正",
+          "url": "https://news.cnyes.com/news/id/6707679",
+          "source": "鉅亨",
+          "score": 0.91,
+          "side": "short"
+        },
+        {
+          "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html?.tsrc=rss",
+          "source": "Yahoo Finance",
+          "score": 0.9,
+          "side": "short"
+        },
+        {
+          "title": "AI下一個戰場是CPU？SemiAnalysis看好超微2027年稱霸 力壓輝達、英特爾",
+          "url": "https://news.cnyes.com/news/id/6710858",
+          "source": "鉅亨",
+          "score": 0.88,
+          "side": "short"
+        }
+      ]
+    },
+    {
+      "key": "IDX:^TWII",
+      "kind": "index",
+      "market": "TW",
+      "name": "加權指數",
+      "price": 38835.27,
+      "change_pct": -0.62,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.468,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "台股2026封關收黑 外資續砍214億、投信翻空 三大法人賣超214.15億元",
+          "url": "https://news.cnyes.com/news/id/6710227",
+          "source": "鉅亨",
+          "score": 0.94,
+          "side": "long"
+        },
+        {
+          "title": "成績公布！台股去年漲9871點！外資狂賣3.5兆",
+          "url": "https://tw.news.yahoo.com/%E6%88%90%E7%B8%BE%E5%85%AC%E5%B8%83-%E5%8F%B0%E8%82%A1%E5%8E%BB%E5%B9%B4%E6%BC%B29871%E9%BB%9E-%E5%A4%96%E8%B3%87%E7%8B%82%E8%B3%A33-5%E5%85%86-210500101.html",
+          "source": "Yahoo奇摩",
+          "score": 0.93,
+          "side": "skip"
+        },
+        {
+          "title": "台股封關日外資大舉調節金融股 由買轉賣台積電3617張",
+          "url": "https://news.cnyes.com/news/id/6710708",
+          "source": "鉅亨",
+          "score": 0.93,
+          "side": "long"
+        }
+      ]
+    },
+    {
+      "key": "SEC:通信網路",
+      "kind": "sector",
+      "market": "TW",
+      "name": "通信網路",
+      "price": 246.22,
+      "change_pct": 2.88,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.515,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈2026封關〉網通廠AI、低軌、資安三大引擎齊發 智邦漲停封關年漲58.2% 啟碁飆190.9%",
+          "url": "https://news.cnyes.com/news/id/6710399",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "long"
+        },
+        {
+          "title": "〈焦點股〉智邦美國出口管制警報解除 股價跳空大漲重返1800元",
+          "url": "https://news.cnyes.com/news/id/6709967",
+          "source": "鉅亨",
+          "score": 0.9,
+          "side": "long"
+        },
+        {
+          "title": "〈2026封關〉台股2026年劇烈波動 電信三雄成資金避風港今年同創歷史新天價",
+          "url": "https://news.cnyes.com/news/id/6710483",
+          "source": "鉅亨",
+          "score": 0.87,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:半導體",
+      "kind": "sector",
+      "market": "TW",
+      "name": "半導體",
+      "price": 1331.33,
+      "change_pct": -0.92,
+      "decimals": 2,
+      "call": "bull",
+      "net": 0.303,
+      "news_count": 4,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈2026封關〉成熟製程掀漲價潮 聯電年漲68.5% 贏過台積電",
+          "url": "https://news.cnyes.com/news/id/6710385",
+          "source": "鉅亨",
+          "score": 0.95,
+          "side": "skip"
+        },
+        {
+          "title": "〈2026封關〉AI ASIC需求爆發 創意飆逾220%登股后 聯發科大漲逾1.6倍",
+          "url": "https://news.cnyes.com/news/id/6710492",
+          "source": "鉅亨",
+          "score": 0.92,
+          "side": "long"
+        },
+        {
+          "title": "日月光半導體廠領先全球 高雄廠直取IEC 62443-2-4 ML3國際流程認證",
+          "url": "https://news.cnyes.com/news/id/6710241",
+          "source": "鉅亨",
+          "score": 0.65,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "SEC:資訊服務",
+      "kind": "sector",
+      "market": "TW",
+      "name": "資訊服務",
+      "price": 330.68,
+      "change_pct": 6.17,
+      "decimals": 2,
+      "call": "neutral",
+      "net": -0.122,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈台股盤後〉台股2026封關不給力 下跌240點收38835點、全年仍飆漲近萬點",
+          "url": "https://news.cnyes.com/news/id/6710172",
+          "source": "鉅亨",
+          "score": 0.53,
+          "side": "short"
+        },
+        {
+          "title": "〈2026封關〉台股2026年劇烈波動 電信三雄成資金避風港今年同創歷史新天價",
+          "url": "https://news.cnyes.com/news/id/6710483",
+          "source": "鉅亨",
+          "score": 0.29,
+          "side": "skip"
+        },
+        {
+          "title": "迎接2027年CES展登場下，主流股已浮現?!",
+          "url": "https://news.cnyes.com/news/id/6710238",
+          "source": "鉅亨",
+          "score": 0.22,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:USD/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "美元／台幣",
+      "price": 33.114,
+      "change_pct": 0.3272,
+      "decimals": 4,
+      "call": "neutral",
+      "net": -0.083,
+      "news_count": 3,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈2026封關〉〈台幣〉央行封關日放手貶破33元心理關卡 全年貶逾5%",
+          "url": "https://news.cnyes.com/news/id/6710408",
+          "source": "鉅亨",
+          "score": 0.9,
+          "side": "skip"
+        },
+        {
+          "title": "大多頭Tom Lee喊標普衝8900點 科技股與降息預期成焦點",
+          "url": "https://news.cnyes.com/news/id/6710503",
+          "source": "鉅亨",
+          "score": 0.37,
+          "side": "skip"
+        },
+        {
+          "title": "〈紐約匯市〉美元創10多年來最佳年度表現 市場評估升息次數",
+          "url": "https://news.cnyes.com/news/id/6710704",
+          "source": "鉅亨",
+          "score": 0.35,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:JPY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "日圓／台幣",
+      "price": 0.2013,
+      "change_pct": -0.7548,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    },
+    {
+      "key": "FX:CNY/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "人民幣／台幣",
+      "price": 4.9733,
+      "change_pct": 0.1793,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0.009,
+      "news_count": 1,
+      "fx_hint": "",
+      "news": [
+        {
+          "title": "〈陸股盤後〉市場不甩中國製造業活動連三個月萎縮 三大指數走高",
+          "url": "https://news.cnyes.com/news/id/6709317",
+          "source": "鉅亨",
+          "score": 0.36,
+          "side": "skip"
+        }
+      ]
+    },
+    {
+      "key": "FX:EUR/TWD",
+      "kind": "fx",
+      "market": "TW",
+      "name": "歐元／台幣",
+      "price": 34.949,
+      "change_pct": -0.3647,
+      "decimals": 4,
+      "call": "neutral",
+      "net": 0,
+      "news_count": 0,
+      "fx_hint": "",
+      "news": []
+    }
+  ],
+  "scorecard": {
+    "days": 30,
+    "horizon_hours": 24,
+    "graded": 924,
+    "long": {
+      "n": 432,
+      "hit": 167,
+      "avg": -0.646
+    },
+    "short": {
+      "n": 240,
+      "hit": 123,
+      "avg": 0.476
+    },
+    "skip": {
+      "n": 252,
+      "hit": 30
+    },
+    "base": {
+      "n": 924,
+      "hit": 378,
+      "avg": -0.3418
+    },
+    "kinds": {
+      "us": {
+        "n": 389,
+        "hit": 136
+      },
+      "index": {
+        "n": 112,
+        "hit": 58
+      },
+      "sector": {
+        "n": 282,
+        "hit": 90
+      },
+      "fx": {
+        "n": 141,
+        "hit": 36
+      }
+    },
+    "tokens": 747992,
+    "usd": 0.0224
+  },
+  "warnings": [
+    "有 1 則新聞 Kairos 沒回應，明天再試"
+  ],
+  "disclaimer": "非投資建議。偏多／偏空只代表 Kairos 依新聞判斷的方向，不考慮你的財務狀況；本流程不會下單。"
+}
