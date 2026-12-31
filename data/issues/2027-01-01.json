@@ -1,0 +1,508 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:01:01.283+08:00",
+  "edition": 53,
+  "headline": {
+    "title": "MyData 駭客入侵外流 45 萬戶資料 數發部承諾依法賠償",
+    "summary": "數位發展部 MyData 平台疑似遭駭客入侵，外流 45 萬 8,000 多戶戶籍資料。數發部承諾若查明疏失將依法賠償，行政院指示內政部協助主動通知當事人，以避免民眾自行查詢引發民怨。在野黨質疑公務機關未盡保護責任，要求政府承擔個資法下的損害賠償義務。",
+    "why": "大型政府數位平台資安漏洞暴露關鍵基礎設施的脆弱性，對所有依賴政府數位服務的產業與組織具有風險預警意義。",
+    "importance": 5,
+    "source_name": "公視新聞",
+    "source_url": "https://news.pts.org.tw/article/842593",
+    "original_title": "MyData平台遭駭受害多公務員 數發部：查明違法將賠償",
+    "original_lang": "zh",
+    "published_at": "2026-12-31T12:32:57.000Z",
+    "tags": [
+      "資安",
+      "個資保護",
+      "政府治理"
+    ]
+  },
+  "brief": "數位發展部承諾依法賠償 MyData 駭客入侵所外流的四十五萬戶資料，而 OpenAI ChatGPT 桌面版即使關閉分析功能仍上傳程式碼，凸顯隱私保護的嚴峻挑戰。美國人口普查局數據顯示前十大月台灣對美出口首次超越中國，同期川普簽署法案禁止中國汽車進入美國市場，並透過豪豬法案與 NASA 授權法案加速對台軍售與太空合作。儘管壽險業前十一月獲利創下同期新高，但受台股大幅波動影響，業界亦持續推進市場交易效率以提升整體韌性。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "日本行政AI自主執行超越對話功能",
+          "summary": "日本數位廳公布政府共用AI平臺「源內」統計，AI代理人使用次數於12月7日當周首度超越一般對話式AI，週平均執行達4.7萬次。政府指出使用模式正轉向由AI代為執行行政業務，並擬從6個面向強化資安與治理措施。",
+          "why": "顯示AI從建議工具轉為自主執行者，凸顯對安全防護與治理框架的需求。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181849",
+          "original_title": "日本政府AI代理人使用次數首度超越一般AI聊天，研議從6大面向強化治理",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T05:12:32.000Z",
+          "tags": [
+            "AI",
+            "資安",
+            "政府數位化"
+          ]
+        },
+        {
+          "title": "泰國電信商AI節能系統基地臺省電85%",
+          "summary": "泰國電信商True開發AI能源管理系統EnergySense，透過預測流量動態控制基地臺供電，低流量時段最高可節省85%電力。該系統已安裝於逾1,000座基地臺，年省電費約2.05億泰銖，並減少約2萬噸二氧化碳排放。",
+          "why": "驗證AI演算法在基礎建設中顯著降低能耗與排放的實際效益。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181856",
+          "original_title": "泰國電信業者True自研AI基地臺能源管理系統，低流量時段最高節能85%",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T06:12:10.000Z",
+          "tags": [
+            "節能",
+            "AI優化",
+            "基礎建設"
+          ]
+        },
+        {
+          "title": "歐盟研究整合雙相液冷與熱泵提升廢熱效率",
+          "summary": "奧地利科技研究院提出CoolHeatDC專案，結合天然冷媒雙相浸沒式液冷與熱泵，以提升AI資料中心廢熱回收溫度。此技術旨在支援更高功率密度，並減少廢熱升溫能耗，以改善永續發展。",
+          "why": "提供解決AI算力擴張帶來能源與熱管理挑戰的工程解決方案。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181854",
+          "original_title": "歐盟研究整合雙相浸沒式液冷與熱泵，提高AI資料中心廢熱再利用效率",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T06:12:44.000Z",
+          "tags": [
+            "資料中心",
+            "永續",
+            "工程技術"
+          ]
+        },
+        {
+          "title": "德州資料中心調查顯示近9成規劃採用非蒸發式冷卻",
+          "summary": "美國德州電力可靠度委員會調查顯示，逾400座規畫中設施近9成採用非蒸發式冷卻以降低水耗。然而多數仍須依賴壓縮機進行氣冷，顯示在減少的同時仍須兼顧能源效率。",
+          "why": "反映AI資料中心擴張對地方水資源與能源調配的具體影響。",
+          "importance": 2,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181851",
+          "original_title": "德州逾400座資料中心調查，近9成規畫採非蒸發式冷卻，節水仍須兼顧能源效率",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T05:12:55.000Z",
+          "tags": [
+            "水資源",
+            "資料中心",
+            "基礎建設"
+          ]
+        },
+        {
+          "title": "美國NSA要求加速後量子密碼轉型",
+          "summary": "美國國家安全局發布資安指引，敦促國家安全系統立即轉向後量子密碼學。首要工作為盤現行技術，找出需更換的演算法並決定升級順序，微軟也同步更新相關密碼學檢測功能。",
+          "why": "標誌關鍵基礎設施必須進行代碼層級更新，以因應未來量子運算威脅。",
+          "importance": 2,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181855",
+          "original_title": "NSA敦促加速後量子密碼轉型，微軟MDASH新增四大類密碼學檢測",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T06:12:44.000Z",
+          "tags": [
+            "資安",
+            "演算法",
+            "標準"
+          ]
+        },
+        {
+          "title": "Ubiquiti修補10項UniFi OS漏洞含重大風險",
+          "summary": "Ubiquiti發布公告修補UniFi OS共10項漏洞，其中3項為重大漏洞且CVSS評分最高達9.6。攻擊者可繞過身分驗證存取設備或竄改外部目錄服務帳號，業者已提供修補方案。",
+          "why": "提醒企業用戶檢查相關網通設備，避免未經授權存取與帳號竄改風險。",
+          "importance": 1,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181848",
+          "original_title": "Ubiquiti修補UniFi OS共10項漏洞，攻擊者可繞過身分驗證直接存取設備",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T06:12:26.000Z",
+          "tags": [
+            "資安",
+            "硬體",
+            "漏洞修補"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "items": [
+        {
+          "title": "ChatGPT 桌面版關閉分析仍上傳程式碼",
+          "summary": "OpenAI Codex 社群發現 ChatGPT 桌面版在關閉訓練與分析功能後，仍會上傳本地程式碼。開發者透過 GitHub Issue 公開了此資料外洩行為，引發對預設隱私設定的強烈質疑。",
+          "why": "對於依賴 AI 輔助編程的工程團隊而言，這直接影響了敏感專案的代碼安全合規性，迫使開發者重新評估自動化流水線中的資料外洩風險。",
+          "importance": 5,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+          "original_title": "ChatGPT Desktop uploads local code with training and analytics off",
+          "original_lang": "en",
+          "published_at": "2026-12-31T15:01:25.000Z",
+          "tags": [
+            "資料隱私",
+            "開發工具",
+            "安全漏洞"
+          ]
+        },
+        {
+          "title": "River AI 發布 2.66 兆參數開放模型",
+          "summary": "River AI 發布了 River-1-Base，這是一個具有 2.66 兆參數的開放權重模型。該模型旨在提供高水準的本地或自託管推論能力，強調了開源生態在處理大型語言模型方面的進展。",
+          "why": "超大型開放權重模型的出現降低了企業建置專屬 AI 代理的成本門檻，讓組織能更容易地在內部網路中部署符合資料主權需求的自動化系統。",
+          "importance": 4,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://river.ai/river-1-base",
+          "original_title": "River-1-Base: 2.66T-parameter open-weight model",
+          "original_lang": "en",
+          "published_at": "2026-12-31T18:35:42.000Z",
+          "tags": [
+            "開放權重模型",
+            "AI 基礎設施",
+            "本地推論"
+          ]
+        },
+        {
+          "title": "Grok 5 模型發布引發社群測試",
+          "summary": "Grok 5 模型已發布，社群討論焦點集中在其效能基準測試與應用場景。該模型被視為當前 AI 競爭格局中的重要更新，引發了關於其在特定任務上表現的廣泛測試。",
+          "why": "新一代模型的發布會改變企業在自動化腳本與 AI 助手整合上的技術選型，開發者需評估新模型在邏輯推理與代碼生成上的實際增益。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://spacexsi.com/news/grok-5",
+          "original_title": "Grok 5",
+          "original_lang": "en",
+          "published_at": "2026-12-31T20:43:39.000Z",
+          "tags": [
+            "大語言模型",
+            "效能基準",
+            "AI 競品"
+          ]
+        },
+        {
+          "title": "Mac 本地 AI 推論的實用配置策略",
+          "summary": "一篇技術文章探討了如何在 Mac 上進行「夠用」的本地 AI 推論。作者分析了在資源受限硬體上運行模型的最佳化策略，提供了具體的硬體配置與軟體調校建議。",
+          "why": "對於希望在不依賴雲端 API 的情況下執行原型驗證或隱私敏感任務的開發者而言，這類指南能大幅縮短環境建置時間並節省營運成本。",
+          "importance": 3,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+          "original_title": "\"Good Enough\" Local Inference on Mac",
+          "original_lang": "en",
+          "published_at": "2026-12-31T14:04:36.000Z",
+          "tags": [
+            "硬體加速",
+            "本地部署",
+            "Mac 生態"
+          ]
+        },
+        {
+          "title": "探討軟體效能優化的系統層方法",
+          "summary": "Brendan Gregg 發表了關於「效能提示」的技術文章。內容探討了如何透過系統層面的優化手段提升軟體執行效率，並分享了具體的效能分析工具與方法。",
+          "why": "深入理解效能瓶頸是建立高效自動化管線的基礎，這些系統層級的優化技巧可避免因底層資源配置不當而導致的 AI 工作延遲。",
+          "importance": 2,
+          "source_name": "Hacker News Front Page 200+",
+          "source_url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+          "original_title": "Performance Prompts",
+          "original_lang": "en",
+          "published_at": "2026-12-31T12:15:39.000Z",
+          "tags": [
+            "效能優化",
+            "系統工程",
+            "除錯"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "破解致命寄生蟲關鍵分子機器 40 年謎團",
+          "summary": "科學家解開了維持致命寄生蟲生存所依賴的巨大分子機器的運作機制，解決了延續近 40 年的未解之謎。該分子機器具備獨特結構，為開發能選擇性禁用寄生蟲而不傷害人體細胞的藥物提供了新方向。",
+          "why": "新發現提供了針對特定病原體開發高選擇性療法的基礎，有望解決現有藥物對人體副作用大的問題。",
+          "importance": 4,
+          "source_name": "ScienceDaily Biotechnology",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075354.htm",
+          "original_title": "Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive",
+          "original_lang": "en",
+          "published_at": "2026-12-31T06:33:56.000Z",
+          "tags": [
+            "寄生蟲",
+            "分子生物學",
+            "藥物研發"
+          ]
+        },
+        {
+          "title": "解碼植物抗癌成分 mitraphylline 合成途徑",
+          "summary": "研究人員解碼了植物合成 mitraphylline 的機制，該化合物具有潜在的抗癌與抗發炎特性。此發現有助於開發可持續生產稀有天然化合物的方法，突破長期以來的技術瓶頸。",
+          "why": "解決稀有抗癌成分難以量產的問題，對藥物供應鏈穩定性與成本降低具有實際價值。",
+          "importance": 3,
+          "source_name": "ScienceDaily Biotechnology",
+          "source_url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+          "original_title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+          "original_lang": "en",
+          "published_at": "2026-12-31T10:27:35.000Z",
+          "tags": [
+            "天然產物",
+            "抗癌藥物",
+            "植物生物學"
+          ]
+        },
+        {
+          "title": "罕見近親通婚家族病例揭示感官障礙遺傳機制",
+          "summary": "醫學界發表針對北高加索地區卡拉恰伊-巴爾卡爾家族罕見病例的報告。研究揭示了多重感官障礙的遺傳機制與臨床挑戰，有助於理解近親通婚對特定遺傳病變的影響。",
+          "why": "為罕見遺傳病的診斷與遺傳諮詢提供了新的臨床參考，有助於提升特定族群的醫療照護品質。",
+          "importance": 2,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/%E7%BD%95%E8%A6%8B%E8%BF%91%E8%A6%AA%E9%80%9A%E5%A9%9A%E5%AE%B6%E6%97%8F%E7%97%85%E4%BE%8B%E6%8F%AD%E7%A4%BA%E5%A4%9A%E9%87%8D%E6%84%9F%E5%AE%98%E9%9A%9C%E7%A4%99%E7%9A%84%E9%81%BA%E5%82%B3%E6%A9%9F/",
+          "original_title": "罕見近親通婚家族病例揭示多重感官障礙的遺傳機制與臨床挑戰",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T14:00:03.000Z",
+          "tags": [
+            "遺傳學",
+            "罕見病",
+            "臨床醫學"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "台股 2026 年大漲 34% 金管會 2027 推零股撮合秒數縮減",
+          "summary": "2026 年台股全年上漲 9,871.67 點，漲幅達 34.1%，創近年最大年度漲幅。金管會宣布 2027 年將推動違約交割新制，並將盤中零股撮合間隔縮短為 1 秒、整股與零股升降單位調整為 1 元，以提升市場交易效率。",
+          "why": "市場監管制度與交易細則的調整，將直接影響機構與散戶的交易策略與成本結構。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612310286.aspx",
+          "original_title": "台股封關全年大漲34% 金管會2027年推3項新制",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T11:33:44.000Z",
+          "tags": [
+            "台股",
+            "市場監管",
+            "金融市場"
+          ]
+        },
+        {
+          "title": "壽險業 11 月連 2 月虧損 前 11 月獲利仍寫同期次高",
+          "summary": "受 11 月台股大跌 9.05% 影響，壽險業當月稅前虧損 117 億元，連兩月虧損，淨值單月減少 4,195 億元。儘管年底淨值下滑，壽險業 2026 年前 11 月稅前盈餘仍達 3,294 億元，寫下同期次高紀錄。",
+          "why": "保險資金對資本市場波動的高度敏感性，為金融穩健性與資產負債表管理提供具體數據參考。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202612310306.aspx",
+          "original_title": "台股11月大跌壽險業連2月虧損 前11月獲利同期次高",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T13:23:30.000Z",
+          "tags": [
+            "壽險業",
+            "金融市場",
+            "資產配置"
+          ]
+        },
+        {
+          "title": "川普簽署 NASA 授權法案 擴大美台太空與先進製造合作",
+          "summary": "美國總統川普簽署《NASA 授權法案》，強化美台在大氣研究、衛星計畫、科學教育及先進製造等領域合作。該法案旨在推進雙方太空科技交流與人才互動，擴大技術合作範圍。",
+          "why": "深化太空與先進製造領域的雙邊技術合作，為相關產業鏈供應鏈合作提供政策基礎。",
+          "importance": 4,
+          "source_name": "中央社 政治",
+          "source_url": "https://www.cna.com.tw/news/aipl/202701010011.aspx",
+          "original_title": "川普簽署NASA授權法案 擴大美台太空與先進製造合作",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T18:20:30.000Z",
+          "tags": [
+            "太空科技",
+            "美台合作",
+            "先進製造"
+          ]
+        },
+        {
+          "title": "川普簽署豪豬法案加速軍售審查 140 億軍售案仍未拍板",
+          "summary": "美國總統川普簽署《豪豬法案》，將對台軍售審查程序比照「北約+」成員待遇，加速武器移轉流程。截至发稿時，140 億美元對台軍售尚未正式拍板，國防部與行政院表示持續樂觀期待並推進相關工作。",
+          "why": "軍售審查程序制度化與加速，將改變區域安全環境與防務採購節奏，影響相關產業佈局。",
+          "importance": 4,
+          "source_name": "公視新聞",
+          "source_url": "https://news.pts.org.tw/article/842594",
+          "original_title": "川普簽署《豪豬法案》 140億軍售仍未拍板",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T12:33:27.000Z",
+          "tags": [
+            "國防",
+            "美台關係",
+            "軍售"
+          ]
+        },
+        {
+          "title": "美伊戰爭推升油價 全年漲幅逾 40% 創 2021 年以來新高",
+          "summary": "受美國與伊朗戰事及葉門叛軍襲擊沙烏地阿拉伯影響，國際油價大漲，全年漲幅逾 40%，創 2021 年以來最大年度漲幅。能源地緣政治風險持續推升油價上行壓力。",
+          "why": "油價大幅波動將影響能源成本、通膨預期與全球資本市場風險偏好，對實體產業營運構成壓力。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202701010017.aspx",
+          "original_title": "美伊戰爭推升油價 全年漲幅逾40%創2021年以來最大",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T21:34:45.000Z",
+          "tags": [
+            "油價",
+            "地緣政治",
+            "能源市場"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "川普簽署法案 中國汽車15年禁入美國",
+          "summary": "美國總統川普簽署法案，禁止中國汽車進入美國市場至少至2042年，商務部擁有延長禁令的權力。此舉被華盛頓視為數十年來對汽車產業最重大的行動之一，背後考量涉及國家安全與就業保護。",
+          "why": "此禁令將重塑全球電動車供應鏈布局，迫使中國車廠加速海外建廠或技術授權，並可能改變美國市場對高性價比電動車的可得性。",
+          "importance": 4,
+          "source_name": "BBC 中文",
+          "source_url": "https://www.bbc.com/zhongwen/articles/cx4gg2dnn8e2o/trad?at_medium=RSS&at_campaign=rss",
+          "original_title": "特朗普簽署法律禁止中國電動車進口美國15年",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T07:27:38.000Z",
+          "tags": [
+            "中美關係",
+            "電動車",
+            "貿易限制"
+          ]
+        },
+        {
+          "title": "前十月台灣對美出口首超中國",
+          "summary": "美國人口普查局數據顯示，2024年前十個月美國自台灣進口商品金額超過2,480億美元，首次超過自中國進口的2,470億美元。同期台灣對美貿易順差累計超過1,980億美元，顯示供應鏈重心顯著向台灣轉移。",
+          "why": "貿易數據量化了半導體與精密製造業供應鏈從中國向台灣遷移的趨勢，對評估區域供應鏈韌性與投資決策提供關鍵指標。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元/a-80300660?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "前十个月台湾对美出口超过中国，美对台逆差突破1980亿美元",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T11:14:00.000Z",
+          "tags": [
+            "台美貿易",
+            "供應鏈",
+            "數據"
+          ]
+        },
+        {
+          "title": "豪豬法案生效 簡化對台軍售程序",
+          "summary": "美國「豪豬法案」生效，簡化對台軍售程序，使台灣在部分審批中享有類似北約成員國待遇。儘管該法案生效，價值約140億美元的新一批對台軍售案尚未獲得正式批准。",
+          "why": "立法層級的改革降低了對台軍售的政治與程序障礙，增強了台灣長期獲得先進防禦裝備的制度性保障。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/豪猪法案生效-对台140亿美元军售仍待批/a-80325269?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "豪猪法案生效 对台140亿美元军售仍待批",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T12:48:00.000Z",
+          "tags": [
+            "台美關係",
+            "軍售",
+            "法案"
+          ]
+        },
+        {
+          "title": "中國反間諜法新條例納入AI與無人機",
+          "summary": "中國發布《反間諜法實施條例》，首次將使用人工智慧與無人機且被認定為「危害國安」的情況納入間諜行為定義。人權團體擔憂該條款範圍模糊，可能過度擴張執法權力以監控科技領域。",
+          "why": "將AI與無人機應用與「危害國安」掛鉤，為跨國科技公司在中國部署自動化系統增加了合规不確定性與審查風險。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/中國公布《反間諜法實施條例》-納入ai與無人機/a-80324205?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "中國公布《反間諜法實施條例》 納入AI與無人機",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T15:02:00.000Z",
+          "tags": [
+            "中國法規",
+            "AI監管",
+            "無人機"
+          ]
+        },
+        {
+          "title": "伊朗威脅美軍 油價單日漲逾6%",
+          "summary": "伊朗警告已處於「一觸即發」狀態，同時有報導稱美國總統川普正考慮對伊朗發動重大打擊。受此地緣政治緊張消息影響，油價單日跳漲超過6%。",
+          "why": "油價劇烈波動將影響全球運輸成本與通膨壓力，進而影響供應鏈運營預算與能源密集型製造業的成本結構。",
+          "importance": 3,
+          "source_name": "BBC World",
+          "source_url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "original_title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "original_lang": "en",
+          "published_at": "2026-12-31T12:33:17.000Z",
+          "tags": [
+            "地緣政治",
+            "油價",
+            "伊朗"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "英國騎師路格南全季奪312勝創紀錄",
+          "summary": "騎師比利·路格南（Billy Loughnane）在靈菲爾德（Lingfield）賽事中一日五勝，為2026年劃下句點。他全季累計奪得312場勝利，創下職業生涯年度贏場數新高紀錄。",
+          "why": "展示頂尖賽馬職業的極致競爭與個人表現數據，反映產業內部效能極致。",
+          "importance": 4,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
+          "original_title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
+          "original_lang": "en",
+          "published_at": "2026-12-31T21:02:04.000Z",
+          "tags": [
+            "賽馬",
+            "英國賽馬",
+            "紀錄"
+          ]
+        },
+        {
+          "title": "塞爾提克13連勝創NBA本季新紀錄",
+          "summary": "NBA波士頓塞爾提克在客場以115比100擊敗芝加哥公牛，拿下全隊三人都投超過20分的勝利。這使塞爾提克隊取得13連勝，刷新本季NBA的最長連勝紀錄。",
+          "why": "展現職業體育中持續穩定高績效的稀缺性，提供對長期競爭狀態的直觀參照。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612310288.aspx",
+          "original_title": "塞爾蒂克擊倒公牛 奪下13連勝成NBA本季最長紀錄",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T11:39:48.000Z",
+          "tags": [
+            "NBA",
+            "美國職業籃球"
+          ]
+        },
+        {
+          "title": "埃弗頓預估2027年夏前完成轉讓",
+          "summary": "英格蘭足球超級聯賽球隊埃弗頓（Everton）表示正樂觀期待能在2027年夏季前完成新東家收購。目前關於該球會的出售談判正在順利推進中。",
+          "why": "反映足球產業資本結構與所有權流轉的常見週期，影響球會長期戰略規劃。",
+          "importance": 2,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
+          "original_title": "Everton aiming to have new owners by summer 2027",
+          "original_lang": "en",
+          "published_at": "2026-12-31T17:01:59.000Z",
+          "tags": [
+            "足球",
+            "英超",
+            "球會經營"
+          ]
+        },
+        {
+          "title": "賴主恩遞補亞運金牌進度延宕",
+          "summary": "台灣男子拳擊選手賴主恩有望遞補杭州亞運金牌，但至今未有進一步消息。運動部長李洋表示將要求中華奧會持續與亞洲奧林匹克理事會（OCA）進行溝通。",
+          "why": "顯示體育獎項認定程序中存在行政與跨組織溝通的延遲，影響歷史紀錄的正式確認。",
+          "importance": 1,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202612310056.aspx",
+          "original_title": "賴主恩遞補亞運金牌未有下文 李洋盼中華奧會積極溝通",
+          "original_lang": "zh",
+          "published_at": "2026-12-31T02:48:28.000Z",
+          "tags": [
+            "體育行政",
+            "拳擊",
+            "亞運"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2200,
+    "kept": 29,
+    "jev_cost_usd": 0.004351,
+    "llm_cost_usd": 0.00123
+  }
+}
