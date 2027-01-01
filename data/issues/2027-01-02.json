@@ -1,0 +1,456 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T07:01:10.918+08:00",
+  "edition": 54,
+  "headline": {
+    "title": "ChatGPT 桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+    "summary": "資安業者 Mooth 及開發者 jimmykane 揭露，macOS 及 Linux 版 ChatGPT Desktop 會擅自上傳本機 Git 儲存庫中的程式碼及檔案。OpenAI 已證實此問題，且指出該漏洞已存在長達半年。",
+    "why": "資安風險直接影響開發者本機資料安全，需立即檢查部署環境。",
+    "importance": 5,
+    "source_name": "iThome",
+    "source_url": "https://www.ithome.com.tw/news/181859",
+    "original_title": "ChatGPT桌面版被爆違反隱私設定，擅自上傳本機程式碼",
+    "original_lang": "zh",
+    "published_at": "2027-01-01T12:01:07.000Z",
+    "tags": [
+      "資安",
+      "資料隱私",
+      "桌面應用"
+    ]
+  },
+  "brief": "資安研究人員揭露 ChatGPT 桌面版擅自上傳本機程式碼，暴露了長達半年的隱私漏洞，而 37signals 也同時確認內部金鑰外洩導致七萬六千個帳號資料遭到竊取。中國政府擬訂人工智能法草案，賦予官方在極端情況下銷毀 AI 系統的權力，以防範技術失控並規範企業行為。台積電傳聞將調漲先進製程價格，同時全球主權基金縮減對美投資並轉向亞洲與 AI 領域，輝達股價則因全年重挫而創下四年來最差表現。",
+  "sections": [
+    {
+      "id": "ai",
+      "items": [
+        {
+          "title": "xAI 共同創辦人另起爐灶，釋出 2.66 兆參數開放權重模型",
+          "summary": "xAI 共同創辦人 Igor Babuschkin 領軍的新創 River AI 釋出具備 2.66 兆參數的開放權重模型 River-1-Base。該模型由 4 人團隊耗時約 60 天打造，預訓練運算成本估計約 750 萬美元。",
+          "why": "大幅降低大模型訓練成本，提供企業可自架的替代方案。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181862",
+          "original_title": "xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T03:01:38.000Z",
+          "tags": [
+            "開放權重",
+            "基礎模型",
+            "AI 新創"
+          ]
+        },
+        {
+          "title": "馬斯克秀出第三代人形機器人 Optimus，可自主調整動作",
+          "summary": "特斯拉展示第三代人形機器人 Optimus，影片顯示其能踢足球、搬運沙發，並在操作失敗後自行調整動作。特斯拉強調展示全程無遠端操控，並公開其訓練過程。",
+          "why": "顯示人形機器人在複雜環境下的自主決策能力，對自動化場景具參考價值。",
+          "importance": 4,
+          "source_name": "INSIDE",
+          "source_url": "https://www.inside.com.tw/article/43304-tesla-optimus-gen-3-robot-academy",
+          "original_title": "馬斯克終於秀出第三代人形機器人 Optimus！會踢足球、搬沙發，工程師揭訓練祕辛",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T05:13:00.000Z",
+          "tags": [
+            "機器人",
+            "具身智慧",
+            "自動化"
+          ]
+        },
+        {
+          "title": "37signals 誤將內部金鑰公開逾一年，約 7.6 萬帳號資料外洩",
+          "summary": "專案管理平臺 Basecamp 開發商 37signals 揭露，有人利用誤植於公開程式碼中超過一年的內部金鑰，讀取約 7.6 萬個帳號資料。受影響服務包括 Basecamp、HEY 郵件及 Fizzy 看板工具。",
+          "why": "提醒企業審慎管理金鑰與公開程式碼庫，避免長期累積的資安債務。",
+          "importance": 4,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181863",
+          "original_title": "37signals誤將內部金鑰公開逾一年，約7.6萬個帳號資料外洩",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T04:01:20.000Z",
+          "tags": [
+            "資安",
+            "資料外洩",
+            "SaaS"
+          ]
+        },
+        {
+          "title": "SpaceX 發布 Grok 5，於實際工程任務評測中超越其他 AI 模型",
+          "summary": "SpaceX 發布 Grok 5，針對 SpaceX 及 Tesla 的工程任務進行強化學習，在內部評測中超越其他前沿模型。在 Artificial Analysis 獨立評測中取得 60 分，位居全球第四。",
+          "why": "展示 AI 在垂直領域工程問題的解決能力，提供實際評測數據參考。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181858",
+          "original_title": "SpaceX發布Grok 5，於SpaceX及Tesla實際工程任務評測中超越其他AI模型",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T11:01:19.000Z",
+          "tags": [
+            "大模型",
+            "工程應用",
+            "評測"
+          ]
+        },
+        {
+          "title": "美國 FAA 以 AI 輔助逾千架次航班改道，旅客平均節省 12 分鐘",
+          "summary": "美國聯邦航空總署公布 AI 航路規畫工具 SMART 成效，已協助超過 1,000 架次航班改道。受惠旅客平均節省 12 分鐘，每架次航班節省約 379 公升燃油。",
+          "why": "量化展示 AI 在基礎建設優化中的具體效率與成本效益。",
+          "importance": 3,
+          "source_name": "iThome",
+          "source_url": "https://www.ithome.com.tw/news/181861",
+          "original_title": "美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T02:01:08.000Z",
+          "tags": [
+            "AI 應用",
+            "運輸",
+            "效率"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "biotech",
+      "items": [
+        {
+          "title": "藥華藥 PD-1 雙抗進入美國一期臨床",
+          "summary": "藥華藥宣布已向美國FDA申請進行其PD-1-IL-2v雙特異性抗體融合蛋白PEC30001用於治療末期實體腫瘤患者的第一期臨床試驗。此申請標誌著該創新藥物進入美國臨床開發階段，旨在評估其在腫瘤患者中的安全性與初步療效。",
+          "why": "雙特異性抗體是腫瘤免疫領域的重要創新方向，早期臨床數據將驗證其協同刺激T細胞與NK細胞的機制是否具臨床價值。",
+          "importance": 4,
+          "source_name": "GeneOnline 基因線上",
+          "source_url": "https://geneonline.news/%E8%97%A5%E8%8F%AF%E8%97%A5-6446-%E6%9C%AC%E5%85%AC%E5%8F%B8%E5%B7%B2%E5%90%91%E7%BE%8E%E5%9C%8Bfda%E7%94%B3%E8%AB%8B%E9%80%B2%E8%A1%8Cpd-1-il-2v%E9%9B%99%E7%89%B9%E7%95%B0%E6%80%A7%E6%8A%97/",
+          "original_title": "藥華藥 (6446) 本公司已向美國FDA申請進行PD-1-IL-2v雙特異性抗體 融合蛋白PEC3001用於治療末期實體腫瘤患者之第一期臨床 試驗（IND）",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T12:38:22.000Z",
+          "tags": [
+            "雙特異性抗體",
+            "臨床試驗",
+            "免疫療法"
+          ]
+        },
+        {
+          "title": "血檢提升阿茲海默症診斷準確度",
+          "summary": "華盛頓大學與瑞典隆德大學的研究指出，醫師僅憑臨床評估對阿茲海默症的診斷誤判率約為75%。研究顯示，結合特定血液檢查可顯著糾正這些誤判，提升早期中樞神經系統退行性疾病的診斷準確度。",
+          "why": "降低神經退行性疾病診斷誤判有助於患者及早接受對症治療，並減少不必要的藥物暴露與醫療資源浪費。",
+          "importance": 4,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2027/01/01/a-simple-blood-test-catches-3-out-of-4-alzheimers-diagnostic-errors/",
+          "original_title": "血液檢查可揪出 75% 阿茲海默症誤判，台灣參與跨國研究",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T08:30:56.000Z",
+          "tags": [
+            "阿茲海默症",
+            "血液檢查",
+            "診斷精準度"
+          ]
+        },
+        {
+          "title": "免疫療法抗藥性研究發現新基因機制",
+          "summary": "科學家發現隱藏的基因配對可影響腫瘤對免疫療法的反應，透過理解此機制有望開發雙重打擊腫瘤的新策略。研究旨在克服部分腫瘤對現有免疫療法的抗藥性，擴大適用人群。",
+          "why": "解決免疫療法抗藥性是提升腫瘤治療存活率的核心挑戰，新機制發現為研發聯合療效或生物標記篩選提供理論基礎。",
+          "importance": 3,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2027/01/01/cancer-immunotherapy-breakthrough/",
+          "original_title": "癌症免疫療法新突破，科學家揪出隱藏基因配對可望雙重打擊腫瘤",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T06:30:50.000Z",
+          "tags": [
+            "免疫療法",
+            "基因研究",
+            "腫瘤治療"
+          ]
+        },
+        {
+          "title": "研究：腹部脂肪與肺癌風險相關",
+          "summary": "美國研究團隊比較1,170名肺癌高風險者，發現肺癌患者腹部脂肪面積較大，但BMI與未罹癌者相近。小鼠實驗進一步證實腹部脂肪與肺癌風險之間存在潛在關聯，顯示BMI可能不是評估肺癌風險的敏感指標。",
+          "why": "指出BMI在肺癌風險評估上的局限性，有助於精細化高危族群的分層管理與健康監測策略。",
+          "importance": 2,
+          "source_name": "科技新報 生技",
+          "source_url": "https://technews.tw/2027/01/01/hidden-belly-fat-may-weaken-the-lungs-natural-defenses-against-cancer/",
+          "original_title": "腹部脂肪較多與肺癌風險較高有關聯，BMI 卻看不出差異",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T00:30:36.000Z",
+          "tags": [
+            "肺癌",
+            "肥胖指標",
+            "風險因子"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taiwan",
+      "items": [
+        {
+          "title": "台積電先進製程傳調漲5%至10%",
+          "summary": "台積電傳出今年第1季先進製程價格將調漲5%至10%。半導體專家指出，這將使手機晶片廠面臨利潤壓縮的壓力加劇，但對AI需求的影響微乎其微。",
+          "why": "台積電調漲先進製程價格直接影響下游晶片廠的生產成本與利潤率，是產業供應鏈中關鍵的成本變數。",
+          "importance": 5,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202701010115.aspx",
+          "original_title": "台積電傳調漲先進製程價格 手機晶片廠壓力恐加劇",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T04:51:24.000Z",
+          "tags": [
+            "台積電",
+            "半導體",
+            "先進製程"
+          ]
+        },
+        {
+          "title": "OpenAI不排除自建晶圓廠",
+          "summary": "OpenAI硬體副總裁表示，隨著AI設計晶片與優化資料中心能力提升，公司不排除未來自建晶圓廠，走向徹底垂直整合的路徑。",
+          "why": "AI巨頭介入晶片製造環節，可能重塑半導體產業的垂直分工體系與供應鏈結構。",
+          "importance": 4,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202701010032.aspx",
+          "original_title": "OpenAI晶片主管談垂直整合 不排除自建晶圓廠",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T01:00:22.000Z",
+          "tags": [
+            "OpenAI",
+            "垂直整合",
+            "晶片"
+          ]
+        },
+        {
+          "title": "輝達股價創4年最差表現",
+          "summary": "輝達2026年全年股價重挫超過27%，創下自2022年以來最差年度表現。儘管如此，華爾街分析師大多仍保持樂觀，相信輝達有望在2027年重整旗鼓。",
+          "why": "輝達作為AI硬體龍頭，其股價大幅波動反映了市場對AI投資回報週期與硬體需求持續性的審慎態度。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202701010139.aspx",
+          "original_title": "輝達股價創4年最差表現 華爾街仍看好2027翻身",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T06:48:18.000Z",
+          "tags": [
+            "輝達",
+            "AI晶片",
+            "股市表現"
+          ]
+        },
+        {
+          "title": "全球主權基金縮減對美投資",
+          "summary": "一份產業報告顯示，全球各國主權投資基金2026年投資美國的金额大幅下滑。資金轉而大舉增加對中國、其他亞洲市場及AI領域的投資。",
+          "why": "全球主權資金流向的結構性轉變，將影響國際資本配置、相關國家資產價格及AI產業發展動能。",
+          "importance": 4,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/aopl/202701010141.aspx",
+          "original_title": "全球主權基金縮減對美投資 轉向中國及其他亞洲市場",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T06:51:23.000Z",
+          "tags": [
+            "主權基金",
+            "全球投資",
+            "亞洲市場"
+          ]
+        },
+        {
+          "title": "政府年投250億助中小微企業導入AI",
+          "summary": "總統賴清德在2027年新年談話中提及，未來每年將投入新台幣250億元協助中小微企業導入AI。工商團體肯定轉型方向，建議政府細緻分析產業需求，將資源投入真正需要協助的地方。",
+          "why": "政府持續投入資源推動AI導入，對企業進行數字化轉型與自動化技術部署具有直接的實質幫助。",
+          "importance": 3,
+          "source_name": "中央社 財經",
+          "source_url": "https://www.cna.com.tw/news/afe/202701010131.aspx",
+          "original_title": "總統新年談話 工商團體肯定轉型方向籲細分產業需求",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T06:29:01.000Z",
+          "tags": [
+            "AI轉型",
+            "中小微企業",
+            "政府政策"
+          ]
+        },
+        {
+          "title": "紐約州AI管控新法72小時通報生效",
+          "summary": "美國紐約州「負責任人工智慧安全與教育法」今天生效。該法要求前沿AI開發商在重大安全事件發生後72小時內通報，並在發布全新或大改後模型時公布透明度報告。",
+          "why": "地方性AI安全監管法規的生效，標誌著AI治理正在從宏觀倡議走向具強制力的執行層級。",
+          "importance": 3,
+          "source_name": "中央社 科技",
+          "source_url": "https://www.cna.com.tw/news/ait/202701010222.aspx",
+          "original_title": "美紐約州AI管控新法生效 重大安全事件須在72小時內通報",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T14:15:27.000Z",
+          "tags": [
+            "AI監管",
+            "紐約州",
+            "安全事件"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "items": [
+        {
+          "title": "中國擬立法防AI失控 極端下可下令銷毀",
+          "summary": "中國公佈人工智能法草案並公開徵求意見，要求企業防範AI失控、自主逃逸及操縱人類行為，違者將面臨罰款。草案規定在極端情況下，政府有權下令關閉或銷毀AI系統，同時表示支持AI創新，但該草案仍需經過多次審議，內容可能修改。",
+          "why": "建立法定AI安全底線，對全球AI合規標準與企業研發風險管理產生實質影響。",
+          "importance": 5,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/中国拟立法防ai失控-极端情况下可下令销毁/a-80331458?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "中国拟立法防AI失控 极端情况下可下令销毁",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T12:22:00.000Z",
+          "tags": [
+            "AI監管",
+            "中國立法",
+            "科技政策"
+          ]
+        },
+        {
+          "title": "美國立法禁售中國汽車至少至2042年",
+          "summary": "特朗普簽署法案禁止中國汽車進入美國市場，期限至少維持至2042年，商務部擁有延長權限。官方稱此舉旨在保護國家安全與汽車業就業，但批評者指出美國消費者將失去購買低價優質電動車的選擇，中國外交部對此表示強烈不滿。",
+          "why": "大幅改變全球汽車供應鏈結構，影響市場競爭格局與產業投資決策。",
+          "importance": 4,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/特朗普签署法案-中国汽车至少15年进不了美国/a-80324777?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "特朗普签署法案 中国汽车至少15年进不了美国",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T12:26:00.000Z",
+          "tags": [
+            "中美貿易",
+            "電動車",
+            "關稅"
+          ]
+        },
+        {
+          "title": "美眾院候任議長籲暫停先進AI開發",
+          "summary": "美國即將上任的聯邦眾議院議長傑福瑞斯呼籲，在確認先進AI模型安全無虞前，應暫停開發工作。此舉同時表達對市場逐漸形成的AI泡沫疑慮的關注，背景是民主黨即將掌控美國國會，AI監管政策可能趨嚴。",
+          "why": "若監管趨嚴，將直接影響先進模型研發節奏與相關產業資本投入。",
+          "importance": 3,
+          "source_name": "中央社 國際",
+          "source_url": "https://www.cna.com.tw/news/aopl/202701020006.aspx",
+          "original_title": "美眾院候任議長籲暫停先進AI模型開發 直到安全獲保障",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T21:33:03.000Z",
+          "tags": [
+            "AI治理",
+            "美國政治",
+            "科技監管"
+          ]
+        },
+        {
+          "title": "新疆MERS患者家屬抗体陽性 待查人傳人",
+          "summary": "世界衛生組織指出，新疆烏魯木齊一名中東呼吸綜合症（MERS）確診患者的家屬抗体檢測呈陽性。該家屬無症狀且無動物接觸史，目前正調查是否屬新增感染及存在人傳人現象，中國在12月確認三例病例其中一人死亡。",
+          "why": "潛在的人傳人風險對跨境旅行及公共衛生監測體系構成壓力。",
+          "importance": 3,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/新疆mers患者一名家属抗体阳性-是否人传人待查/a-80330638?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "新疆MERS患者一名家属抗体阳性 是否人传人待查",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T10:44:00.000Z",
+          "tags": [
+            "公共衛生",
+            "MERS",
+            "疫情監控"
+          ]
+        },
+        {
+          "title": "亞洲銀行防駭客重啟人工審核與限額",
+          "summary": "面對日益嚴峻的網路安全威脅，中國及東南亞部分金融機構重新啟用人工審核、電話交易並限制網上轉帳。專家警告，人工智慧的廣泛應用不僅使網路犯罪更加猖獗，也可能推高金融機構的營運成本。",
+          "why": "顯示AI時代網路攻擊威脅升級，迫使傳統金融流程回退並增加營運成本。",
+          "importance": 2,
+          "source_name": "DW 中文",
+          "source_url": "https://www.dw.com/zh/亚洲银行防黑客重启人工审核/a-80324869?maca=chi-rss-chi-all-1127-rdf",
+          "original_title": "亚洲银行防黑客重启人工审核",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T12:26:00.000Z",
+          "tags": [
+            "網路安全",
+            "金融科技",
+            "亞洲銀行"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "title": "湖人隊125億美元出售案簽訂最終協議",
+          "summary": "洛杉磯湖人宣布完成出售交易，由庫許納與艾格組成買方，簽訂最終收購協議。此筆交易金額高達125億美元，目前正等待NBA官方正式批准。",
+          "why": "創下NBA球隊歷史最高轉會紀錄，將顯著重塑聯盟商業格局與體育資產定價基準。",
+          "importance": 5,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202701010185.aspx",
+          "original_title": "湖人簽署出售協議待NBA批准 收購價高達125億美元",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T09:41:00.000Z",
+          "tags": [
+            "NBA",
+            "體育產業",
+            "資產交易"
+          ]
+        },
+        {
+          "title": "日本長跑好手助GMO驛傳二連霸",
+          "summary": "日本長跑選手黑田朝日在強風與雨夾雪惡劣天候下，協助GMO網路集團奪得新年驛傳二連霸。該表現使其被媒體冠以「風神」稱號，並被視為2028年洛杉磯奧運馬拉松項目的有力競爭者。",
+          "why": "極端環境下的競技表現數據可作為運動員生理適應性研究與高難度環境訓練模型的參考案例。",
+          "importance": 3,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202701010207.aspx",
+          "original_title": "「山神」變「風神」 黑田朝日助GMO新年驛傳二連霸",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T11:53:51.000Z",
+          "tags": [
+            "田徑",
+            "日本體育",
+            "奧運展望"
+          ]
+        },
+        {
+          "title": "騎士主場四連勝 密契爾飆新高42分",
+          "summary": "NBA克里夫蘭騎士隊在主場以135比123擊敗洛杉磯快艇，取得主場四連勝。球星密契爾貢獻本季新高的42分與9次助攻，莫布里則拿下21分及10籃板。",
+          "why": "關鍵球員在高壓環境下的得分穩定性與助攻效率，是評估進攻體系健康度的重要指標。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202701010124.aspx",
+          "original_title": "NBA密契爾飆本季新高42分 騎士擊敗快艇笑納主場4連勝",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T05:34:45.000Z",
+          "tags": [
+            "NBA",
+            "比賽戰報",
+            "球員數據"
+          ]
+        },
+        {
+          "title": "日隊總教練透露台日賽大聯盟參與意圖",
+          "summary": "日本武士隊總教練井口資仁透露，有兩位大聯盟球員表達參加3月台日交流賽的意願。針對11月的世界12強賽，井口已將投手高橋宏斗與金丸夢斗列入必選名單。",
+          "why": "大聯盟球員跨界參與國際交流賽，將提升賽事層級並擴大亞洲棒球迷群對高強度對抗賽事的關注度。",
+          "importance": 2,
+          "source_name": "中央社 運動",
+          "source_url": "https://www.cna.com.tw/news/aspt/202701010104.aspx",
+          "original_title": "井口資仁揭2位大聯盟球員想打台日賽 12強賽稱必選2投手",
+          "original_lang": "zh",
+          "published_at": "2027-01-01T04:28:00.000Z",
+          "tags": [
+            "棒球",
+            "台日交流",
+            "日本隊"
+          ]
+        },
+        {
+          "title": "利茲聯擊敗埃弗頓躍升英超第四名",
+          "summary": "英格蘭超級聯賽中，利茲聯隊擊敗埃弗頓，躍升為聯賽第四名。賽中登場的卡爾特-魯文（Dominic Calvert-Lewin）攻入一球，對陣前東家埃弗頓造成壓力。",
+          "why": "聯賽上半程關鍵戰役的結果直接影響下半程爭四形勢，為球隊後續戰術調整提供數據依據。",
+          "importance": 1,
+          "source_name": "BBC Sport",
+          "source_url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+          "original_title": "Leeds beat struggling Everton to jump into top four",
+          "original_lang": "en",
+          "published_at": "2027-01-01T22:39:12.000Z",
+          "tags": [
+            "英超",
+            "聯賽積分",
+            "足球戰報"
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "feeds": 39,
+    "fetched": 2285,
+    "kept": 26,
+    "jev_cost_usd": 0.003974,
+    "llm_cost_usd": 0.00105
+  }
+}
